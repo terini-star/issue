@@ -1,150 +1,99 @@
 {
   "language": "en",
-  "last_updated": 1796072816.3756363,
+  "last_updated": 1796121317.0724907,
   "count": 40,
   "trends": [
     {
-      "word": "Look",
+      "word": "Trump",
+      "count": 4,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+          "source": "Google News",
+          "published": "Mon, 30 Nov 2026 23:56:00 GMT"
+        },
+        {
+          "title": "First lady Melania Trump unveils White House Christmas decorations - PBS",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0ZSSGIxZTZ6WFpCSlZ1dFl6dEJxQWtlMHVZYmtzb2VkRUZ2MTRudDRrTzIyY0VUOWx3WlRzMDJXOUxkMTNoZk02NFYwSlVMV2VibVpycExQcmpkSElXUUNfX2JZbkctSnNvelR0WlQ4ZzVSRUtmaDF4bFk3Y0JGU3RxR1lpc2Y1dkZFVUFrQWJwRFNWTk1oLWNwZ2t0N3JJM3fSAacBQVVfeXFMTzJESkdrWEgwYmtXZTVlVC03ajg4QXlGYVZoWWZYZi1JZ0xYcVdScUlURTRldm8tZlFDNnJYbzJxcUpTblJsY1c4cDZoVVZJVFdTTGF6T3A4UmhMRTJtMVFyNUZpb0o4OWE4ZGNHSEhRcTh6RXdnSEJUbUwwN3ZtZnd3dkFzTWFEbjMzR0tnWURFWnlTc3dUTkFnUEZaSTZ6OG9lQUdBejQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 30 Nov 2026 19:40:39 GMT"
+        },
+        {
+          "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right - AP News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 05:00:00 GMT"
+        },
+        {
+          "title": "We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding. - HuffPost",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2fSAYwBQVVfeXFMTTlwYjF5VXJMbXBxQ3NuelY2MUlVUWd5YnlQVS1hTWhxUUZPX1dUUmFSbk81ZFRrOXVPVld5SDZ4MDN3bVNRc3R0T2dHMEpkNm92c3JrOUFXaDZhbzNVN0pQbDN3UUtDbjNXT29SbzVtX2xObHhtWUQxN1otdG5XeExuS1NmQXBIU2JLREI?oc=5",
+          "source": "Google News",
+          "published": "Mon, 30 Nov 2026 21:43:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "December",
       "count": 3,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
+          "title": "Horoscope for Tuesday, December 01, 2026 - Chicago Sun-Times",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnlLQlFMc0NNUHB3cXF1aFEtckVSdWF2OTcyWDNFQnRlRVdrME1uaFRGV19mMGNzVFdNUFVLYVpXaThnWnBuM3czbTdMTnhhVkZXV0NsQlBKVTFfRDZfSUhPbWc0N3RjeTQycnV2U1FmVVFaWlZraHFJdGExdWwwTVZSbktwZURnNVZwYmtSTGhmMzczTjZz?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
+          "published": "Tue, 01 Dec 2026 06:01:00 GMT"
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+          "title": "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact - NASA Science (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0hsYWxNX0c2UFVKeVM0N2Z2eEpCNWpUQnBHS19RVUtWbGdFRW1UejJpSVFKYy1lSGF4VEpGbTMzcm5MSXNqcEVOaUo1RWdqT3BpSUk0TThfNk1BQUNqb1M5UTJYNXVjQzJfVTFMeGhNbzJnM1JqZ0QwUTZ1RGlheThybzRtZG1QWlppQTJ5SzhRQlcta3NWX18wZ25vUUJOZDZrbmJMQks?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:59:40 GMT"
+          "published": "Tue, 01 Dec 2026 05:05:00 GMT"
         },
         {
-          "title": "Last Chance To See The ‘Planet Parade’ — When To Look This Weekend - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUldaMC1LOFp1eDJGakNPNVhtb3RVV21NNTZWT3FLVmx0MEZqc0p0M3RtQS1lTXV5Qnp6SUZVcTNjRGF5cW1CeVJGYV95d3c0TlBBdEhraVA0T0VfREdaVWk0QlM0cnFtSENjX1FRa01pMUhpWUdKeXotZzVCY1Q1X3JubzNNUkV2SVdPUmxIVEJwdWxFWXdVdVo4enYtM1BZOHNid0JMMUNEeFUwMEtfU0dNTXUtUC10OG5mcXctNUU?oc=5",
+          "title": "The long, dark nights of December bring one of the best meteor showers of the year - Gothamist",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2IxdXFHeGplM2dyNVNGS3NKTzFjTklGTnpZc1JMOG1GNWdVek9sMDNhcThaREtOLXhOdnNFamRtbmNzQ3hKRkw3QXgyc3lQU2pja0h4OU5lNXhuVEFMZ1JhTFp4aFdFc2lYQ0dvaHJFNFhRaENDVzBzQ29MWklWSGxwVFhJM1hNOVRWZ3pKNTZUb09hV1NsdXd1TlZqZmx0dWZBN09MaVdUWHhP?oc=5",
           "source": "Google News",
-          "published": "Sun, 29 Nov 2026 05:15:00 GMT"
+          "published": "Mon, 30 Nov 2026 18:25:00 GMT"
         }
       ]
     },
     {
-      "word": "Week",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:59:40 GMT"
-        },
-        {
-          "title": "Forbes Is Revealing Its 2027 30 Under 30 Class All Week — And This Year’s Cohort Is The Highest-Funded Yet - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRk9hQVg4bnh5VmJZajJtX1diWHlsTFZmTHprcjV6anNobDZ6Qlc4c2N2OGVxS0VCdThMLTJvR1FYTEFnaUc2SU52TU1ya0xWOW9Mcy1lZ213STJJeXpEdExjN0RzWVZSTGdXWjRDZWRfNUc0T1lDdnVxbDRjbk14Sm1pdTNQZko3VE93R2N5LVNNUk12bHQxNW15T0l3QURXbENHN0owTEh6alIxLTN6ajlybkNJMTdMNFVwbWxvUkE0cy15LWVnZm5zR2VNaGcycWYtUWtDZnhISm4tb1lxN1Vudw?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 14:06:09 GMT"
-        },
-        {
-          "title": "NFL Week 12 Winners and Losers: John Harbaugh has transformed the Giants in his first season - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVluRXc1ek82YnpwcUNKT2YxVU1TalpVVWlwOVpfOFI5MHk1c055bG1uN3NqNDJtS0tVVkg5YW1rUzV4bFZJc01CWXdWLW1JejNUVm5JaWZ0NnFScDJnUjdpNl9KYmt1ZjdiR0Zpb2hBQWcyazRXWGhick9sX2VhdHl5aGJBenpqQmdQdzlndmlET2t1QlRxUTZlVHcza202dm9udXFEZVVnTWw5WlB4bHUwSHFXcGdqT0V1Si1vcUNtOHIyaEFtMWd0QkR3QVdLaEt6b1A1X2pUU1k?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 00:36:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Live",
+      "word": "Likely",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         },
         {
-          "title": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
+          "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 17:40:00 GMT"
+          "published": "Mon, 30 Nov 2026 19:21:15 GMT"
         }
       ]
     },
     {
-      "word": "Southern",
+      "word": "Bring",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "6.8-magnitude earthquake strikes southern Mexico - CNN",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DaTdyM0JzTE00SmI3LXVzXzZwVzd0ZHFPdkxubzBYNUE4QkkwUkRDTUpCbzAyWGhtb0l1d0pmM0pIMV9hUHZYSUhMWWRsaU0wZ1VnZ1NWaHZiZDRMU2lxdjhpMTVKS3V2bjdfRGJPUi1pSVZ1R0dlT1F3?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 13:55:01 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         },
         {
-          "title": "Middle–Late Pleistocene Denisovans and unresolved Homo in southern China - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jVDB4Y3dFX3FkWHR1YkxoZXVFbGVMZ2FOajJLU0s4Y0x0dG1SN002VVhIcmdwZEE3MzdJVWFhWWFDQjJYVTJ3NURoUkU3T2F1MnZFd1daYUFEV3RTSFlv?oc=5",
+          "title": "The long, dark nights of December bring one of the best meteor showers of the year - Gothamist",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2IxdXFHeGplM2dyNVNGS3NKTzFjTklGTnpZc1JMOG1GNWdVek9sMDNhcThaREtOLXhOdnNFamRtbmNzQ3hKRkw3QXgyc3lQU2pja0h4OU5lNXhuVEFMZ1JhTFp4aFdFc2lYQ0dvaHJFNFhRaENDVzBzQ29MWklWSGxwVFhJM1hNOVRWZ3pKNTZUb09hV1NsdXd1TlZqZmx0dWZBN09MaVdUWHhP?oc=5",
           "source": "Google News",
-          "published": "Wed, 25 Nov 2026 22:10:56 GMT"
-        }
-      ]
-    },
-    {
-      "word": "State",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Budweiser six-pack pushed state to seize pilot’s plane, now he’s tapping Supreme Court for help - Fox News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR2dKWjZMbDlhZFpUZTA0N1U2Yko3UUFTbFZmclhwRng0Q284a1R6ZVdvVGs1UDZwRVVOVkZ3RDBlZmFoVW5ZLWxSMFR3dm5scGx0OWllRXgyT29LZzljNml5UGo4bVJ1cEI0MG1Jak5yUGlIVDUxeGxZYkNNUUZuaWdBTFRTOGVWOHdoZ0lES1VqRlFDaU1BOWVWVW81M1h1LV80RWVyMG02dkZmMk5tU05n0gG3AUFVX3lxTE01aUxKVnQtWmhWeUJZcGdwUmJkRmhRUHVZdzVEaF9iNUh0Um14TDRhUkJ1X0FWeFc1cjYxUExQUG9UMnh3dndBY01hMS0wNmZEU1ZHczUxSzBUWkVNc2pMVzBtNlNRcDRCcHAyRDFaZEF6Y3otMUNKSlkyWldFa0N5QndBLW1uczEwcVNreG40RTRGRWkyYkZxLWt5Nklhbm8xWXBSc2JRR1RDZENnT1lheERFajhMZw?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:24:27 GMT"
-        },
-        {
-          "title": "Kim Jong Un to make first state visit to China - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzdsQTNYMVMyZ3hwZXEwZXFoM3Y0eWwtdjF3SWdxVVlJcFdRTnVqd09yNVdRTWVma0pxdFVCLTRDbDhVSmI0VlBuVG5QdUNYU1Ixa2FCREg1WGpmUFY3VHlCNE9vZXZfNzBkZFExQXpjZlZQQTVkU1dsNHVxYW9rUUxqT0RuT3VyZ3NtSmUxNmg3QTA?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:32:46 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Face",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEpHcnlIdmZ3a2tiVGhhRS1xTFdxb25BX1RsSkhTSjllREdGeUZoLUFfSndvbi04QVpmZW5WMHE1TTgxbGpueHljVlRNb29KWEw5TFEzdFI4UFFLMkt6S0RsUU1UWExHTk1zdmhVNGJNS3JWaWtHVHU2Smx0MzRFRmsxWHVxTlgyT0UtZzVGQkx5WWNmRURrakktWExrY0lfSW5fQXBTZUswZw?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:00:00 GMT"
-        },
-        {
-          "title": "Transcript: Former CDC director Mandy Cohen on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026 - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTy13Um0wLUpHTWdMYVFGYVVEaW1rRmFMdDhvTUgwbHJSUktIakJtVnNTQlVhT1ljSThUUlcxT2JPOV9UYUh3aC0tOW9Ld3M1ck1jUDNUSTkzZnVRTFRvUXNiakg1N1R6d0YtS2RpS2ktYUhDQXdBYW1wRFpoSjVJZ1lUb1E1bFVrYndWN2R2TTBtajBQTmg4SUhxUjYtZlox?oc=5",
-          "source": "Google News",
-          "published": "Sun, 29 Nov 2026 17:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Market",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Video shows man dragged out of Lamont market amid reported ICE activity across Kern County - 23ABC News Bakersfield",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSzZHYVlfTkpfdEFuVUMyMGZUS0R3RXB1cGRfMXFieXZnVE9aR3l6bTRIZlhXSjZibVZCamstQmxVOXpYb1dFSlpXWGxBYTgtRXdCdlpRSVVyUVdHck1xMWdMcFhMdFVqSlktbHltVENvQko3ajVMQ3AzOG51c3U2ZHRwTHVwRlhuWWVZZ2lLY0pFckpsaGlKZE9OcTZiM3N3ekw2SXZqNnZrNWRvQVdBaWxDSXZiS184YzBkVkQ5RmdNMnRxN043X3VWbm1yNnBkN0lKUWVrZHNVZ2g0bW5Gc3FxUmxVNVFsYVE?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 02:26:00 GMT"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:59:40 GMT"
+          "published": "Mon, 30 Nov 2026 18:25:00 GMT"
         }
       ]
     },
@@ -154,382 +103,226 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Kim Jong Un to make first state visit to China - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzdsQTNYMVMyZ3hwZXEwZXFoM3Y0eWwtdjF3SWdxVVlJcFdRTnVqd09yNVdRTWVma0pxdFVCLTRDbDhVSmI0VlBuVG5QdUNYU1Ixa2FCREg1WGpmUFY3VHlCNE9vZXZfNzBkZFExQXpjZlZQQTVkU1dsNHVxYW9rUUxqT0RuT3VyZ3NtSmUxNmg3QTA?oc=5",
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:32:46 GMT"
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
         },
         {
-          "title": "Middle–Late Pleistocene Denisovans and unresolved Homo in southern China - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jVDB4Y3dFX3FkWHR1YkxoZXVFbGVMZ2FOajJLU0s4Y0x0dG1SN002VVhIcmdwZEE3MzdJVWFhWWFDQjJYVTJ3NURoUkU3T2F1MnZFd1daYUFEV3RTSFlv?oc=5",
+          "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
           "source": "Google News",
-          "published": "Wed, 25 Nov 2026 22:10:56 GMT"
+          "published": "Mon, 30 Nov 2026 23:56:00 GMT"
         }
       ]
     },
     {
-      "word": "Death",
+      "word": "Warns",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iranian woman sentenced to death after sharing photo of missile impact site, rights groups say - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmV6c1BSdF9FY21xcS1PYkx4Y0NqOHlIa1RMR0VLUVE0SVpNNS1saExfc0NJOEVUdFFYNlYyaDZuTGQ4VUU1dE5uSnVPTi1KT3FhZnpncG83clAwZmNkVU9jekllMGNEZ0pLWWxRZ09sUXBhcU9lcHNLX2thWF80c2RORHpmLXRBZlNOZWpRMGlXTV91bzB1U2dB?oc=5",
+          "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 17:30:00 GMT"
+          "published": "Mon, 30 Nov 2026 23:56:00 GMT"
         },
         {
-          "title": "Ebola death toll in Congo exceeds 6,000 as health workers endure attacks - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
+          "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oWkRXWnI0RUk5cnBUQWU2SzFMVlBKX1l1YjR4ZjBjVlVBVm04RF82M1BpUUVnNFFNdVowanF0X3V3R3dPdW05SEctNjVVN182QjlIUG51WVdHSUU?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:05:00 GMT"
+          "published": "Tue, 01 Dec 2026 01:21:27 GMT"
         }
       ]
     },
     {
-      "word": "Last",
+      "word": "Risks",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+          "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:59:40 GMT"
+          "published": "Mon, 30 Nov 2026 23:56:00 GMT"
         },
         {
-          "title": "Last Chance To See The ‘Planet Parade’ — When To Look This Weekend - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUldaMC1LOFp1eDJGakNPNVhtb3RVV21NNTZWT3FLVmx0MEZqc0p0M3RtQS1lTXV5Qnp6SUZVcTNjRGF5cW1CeVJGYV95d3c0TlBBdEhraVA0T0VfREdaVWk0QlM0cnFtSENjX1FRa01pMUhpWUdKeXotZzVCY1Q1X3JubzNNUkV2SVdPUmxIVEJwdWxFWXdVdVo4enYtM1BZOHNid0JMMUNEeFUwMEtfU0dNTXUtUC10OG5mcXctNUU?oc=5",
+          "title": "Alaska wildlife disease discoveries show new risks for people - Anchorage Daily News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDJrVnVfUG5iWEk1WkJYcjF1R3dZRkJsMjhaWDNKc0EyQi1McjdUSFdjV3JxemNEZnJsWjRSbXQzN3U1WktFMGlEa1JDbG5iUVBvZjZlSXRWMm0tNUtaVEVhdnBud0Y2LW1MbTYyampRU1BPWGpHNFVfQl9NclFLeGE0SUZ1WXRZTnRwSnpUc3ZqQTRqVklnYlBPdUNNOFNnWk1uWDRYenE?oc=5",
           "source": "Google News",
-          "published": "Sun, 29 Nov 2026 05:15:00 GMT"
+          "published": "Sun, 29 Nov 2026 22:12:29 GMT"
         }
       ]
     },
     {
-      "word": "Release",
+      "word": "Democrats",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5",
+          "title": "Senate Democrats set to select leaders as Van Hollen takes on Schumer - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPelV3WlgxUDlKdTlLSG1EVk1GdHlKUExWZDVzdEhyTDRHUVZNc0gzdmM3WWx4dTRIc3VrXzBMR285dWVvODZHRWlaOTJYYUdtQ0lZMk15VDNVZGp2YjZ1bWYwbUZwcGNIU1FhZVpqTTN2QjZQVVl0THYwaURpNXZvXzVrX20xbmY0azVR?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:28:09 GMT"
+          "published": "Mon, 30 Nov 2026 19:56:00 GMT"
         },
         {
-          "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027 - Variety",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlFGWklKMW5WZFYteGQwb2p0WE52RVpiaHp4dGdWWFRmOFU2SVVLb3pRdzEzTmM4Q0hwU2hVZy1sWTlTQTdEeTc5TmF1YVFkUGw5bXUwb2U5ZjNfS2tjeGp6Xzk4QVVmcHJRUG9EMjBOOU94dFE3MXVrZXQ0bXF1U1F5LXNrbWp6cjV3STVEdjRVMFpkSk55S2VfRVdvSkFPWjVsb3ZZR0g?oc=5",
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUhXbnY3YmNRem9td1ZkMlZvZG53dm93M2hiZHpBazZSM3g1M0YyQzRzb1Y1aVdBM3FKQ24xRzMyRTFOaDZHRkpuZTh4SVZrTWxnckxsdkJOV1FERTk0OXp3bmlFbDNZa0ZRNHpsM0ZEb0E3dVFTQS02TkpVOC1BX3ZRT3FHUWNZ?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 14:00:00 GMT"
+          "published": "Tue, 01 Dec 2026 02:44:32 GMT"
         }
       ]
     },
     {
-      "word": "Transcript",
+      "word": "Cause",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5",
+          "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says - CNN",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMlpPSE8zdGg5RFdGbjNyS1JLRUwtMjJMdmthUVVSN0VkNU52UTRKMENjTFp4cEVfdlo1S1hJTmtKT1JZMFEtV3NTOXNYazhpWU1OeEpuMFY5eFdjWFVSd1NPcHZvdWhhNjNJ?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:28:09 GMT"
+          "published": "Tue, 01 Dec 2026 01:44:00 GMT"
         },
         {
-          "title": "Transcript: Former CDC director Mandy Cohen on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026 - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTy13Um0wLUpHTWdMYVFGYVVEaW1rRmFMdDhvTUgwbHJSUktIakJtVnNTQlVhT1ljSThUUlcxT2JPOV9UYUh3aC0tOW9Ld3M1ck1jUDNUSTkzZnVRTFRvUXNiakg1N1R6d0YtS2RpS2ktYUhDQXdBYW1wRFpoSjVJZ1lUb1E1bFVrYndWN2R2TTBtajBQTmg4SUhxUjYtZlox?oc=5",
+          "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5",
           "source": "Google News",
-          "published": "Sun, 29 Nov 2026 17:21:00 GMT"
+          "published": "Mon, 30 Nov 2026 19:21:15 GMT"
         }
       ]
     },
     {
-      "word": "Cyber",
+      "word": "Lead",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Best Buy’s Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3pkS0d4bG5IMU5maEJNY0llMnl6a0V0dnU1Y3UxNTBDSDVJcjJVNDZQcXJWY1ZlaU0yekN4bDVBU0tVajJLajg4c2Mxd0haeC0teWZGQS1ac19MS2tMcmxzcjF3ZmFWNVk4djhidno2dnRGaXYxNVBPU1JFQXljNmt2bUcxWnM?oc=5",
+          "title": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa? - Snopes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUNoNXdGbGktRmdKWC1vVF9fYVp6dGJjV25BSzdjbWJEQUtxY0xqRU5zbXA2MElpb1FwVEdKTVhUcUlkQ3BuWDhBYlVJWE4yYnNIZWMxaGhZT2hCUmNPdEpZM0pITVJMX3hCRDJtQzljSGhMMGNBSXNxYkhNOERWZkJKZEphWDhq?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:08:00 GMT"
+          "published": "Mon, 30 Nov 2026 21:40:08 GMT"
         },
         {
-          "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGVuQ2lPOU1TTkw0WjVfMjBDTFJobmRHdlZSV3dUWmtxc1RWUE1FdWZITXVCWS1YSEU5X3RFZElMZGoyd3dsb2EtMTBJTThRQUo0N0pHalpJQ05FSVRYX05TMEJhOE9kMVpoak9XanRRaGY1ZWNUU09RdmxZNHMyTVRmT3FKQlA3NzNVT0FGcUhMWm8?oc=5",
+          "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU44cmUyR08yTGZvM1hLamRfb2tzZndYY0E0WEplbmN5MzBPd2JMTVNSX3FXdnI0R2hidUhBR2poZ3dPUWNqUnZfSVVfeFRQTTRJVU9Qb3kwN1JWdjhCUE5Pa3FOSlVTa2VmNXJRNTRKZEdtOFI5dzlTXzhLcWYyN0lSajVWRXFISkFTdmYzZk1YZ1Q1T1YtaVVLeFN4LXBPMzl2OUdhODM2dw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:02:55 GMT"
+          "published": "Tue, 01 Dec 2026 07:13:00 GMT"
         }
       ]
     },
     {
-      "word": "Monday",
+      "word": "House",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Best Buy’s Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3pkS0d4bG5IMU5maEJNY0llMnl6a0V0dnU1Y3UxNTBDSDVJcjJVNDZQcXJWY1ZlaU0yekN4bDVBU0tVajJLajg4c2Mxd0haeC0teWZGQS1ac19MS2tMcmxzcjF3ZmFWNVk4djhidno2dnRGaXYxNVBPU1JFQXljNmt2bUcxWnM?oc=5",
+          "title": "First lady Melania Trump unveils White House Christmas decorations - PBS",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0ZSSGIxZTZ6WFpCSlZ1dFl6dEJxQWtlMHVZYmtzb2VkRUZ2MTRudDRrTzIyY0VUOWx3WlRzMDJXOUxkMTNoZk02NFYwSlVMV2VibVpycExQcmpkSElXUUNfX2JZbkctSnNvelR0WlQ4ZzVSRUtmaDF4bFk3Y0JGU3RxR1lpc2Y1dkZFVUFrQWJwRFNWTk1oLWNwZ2t0N3JJM3fSAacBQVVfeXFMTzJESkdrWEgwYmtXZTVlVC03ajg4QXlGYVZoWWZYZi1JZ0xYcVdScUlURTRldm8tZlFDNnJYbzJxcUpTblJsY1c4cDZoVVZJVFdTTGF6T3A4UmhMRTJtMVFyNUZpb0o4OWE4ZGNHSEhRcTh6RXdnSEJUbUwwN3ZtZnd3dkFzTWFEbjMzR0tnWURFWnlTc3dUTkFnUEZaSTZ6OG9lQUdBejQ?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:08:00 GMT"
+          "published": "Mon, 30 Nov 2026 19:40:39 GMT"
         },
         {
-          "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGVuQ2lPOU1TTkw0WjVfMjBDTFJobmRHdlZSV3dUWmtxc1RWUE1FdWZITXVCWS1YSEU5X3RFZElMZGoyd3dsb2EtMTBJTThRQUo0N0pHalpJQ05FSVRYX05TMEJhOE9kMVpoak9XanRRaGY1ZWNUU09RdmxZNHMyTVRmT3FKQlA3NzNVT0FGcUhMWm8?oc=5",
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUhXbnY3YmNRem9td1ZkMlZvZG53dm93M2hiZHpBazZSM3g1M0YyQzRzb1Y1aVdBM3FKQ24xRzMyRTFOaDZHRkpuZTh4SVZrTWxnckxsdkJOV1FERTk0OXp3bmlFbDNZa0ZRNHpsM0ZEb0E3dVFTQS02TkpVOC1BX3ZRT3FHUWNZ?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:02:55 GMT"
+          "published": "Tue, 01 Dec 2026 02:44:32 GMT"
         }
       ]
     },
     {
-      "word": "Deals",
+      "word": "Best",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Best Buy’s Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3pkS0d4bG5IMU5maEJNY0llMnl6a0V0dnU1Y3UxNTBDSDVJcjJVNDZQcXJWY1ZlaU0yekN4bDVBU0tVajJLajg4c2Mxd0haeC0teWZGQS1ac19MS2tMcmxzcjF3ZmFWNVk4djhidno2dnRGaXYxNVBPU1JFQXljNmt2bUcxWnM?oc=5",
+          "title": "The best last-minute deals to grab for Cyber Monday - The Verge",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUsxRHllTFQ5aGtOSG1OTzRBU0dHbEhVeWRhUURqRWNxUHFaR0ZwdXp4YUZVbFFsNEthQXQzdDlwNXJ6c2tQOU9YZTRnMmt3MEJWRWlaQWE2QTVTQy1QOUVCUDB2YVJPbGs2LWViR0M2al81Rk1IdlZSNF9ydXVBZk5pOGtZRzRZY0RYSkhRMDlHUk0xcGE3Uw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 18:08:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:00:00 GMT"
         },
         {
-          "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGVuQ2lPOU1TTkw0WjVfMjBDTFJobmRHdlZSV3dUWmtxc1RWUE1FdWZITXVCWS1YSEU5X3RFZElMZGoyd3dsb2EtMTBJTThRQUo0N0pHalpJQ05FSVRYX05TMEJhOE9kMVpoak9XanRRaGY1ZWNUU09RdmxZNHMyTVRmT3FKQlA3NzNVT0FGcUhMWm8?oc=5",
+          "title": "The long, dark nights of December bring one of the best meteor showers of the year - Gothamist",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2IxdXFHeGplM2dyNVNGS3NKTzFjTklGTnpZc1JMOG1GNWdVek9sMDNhcThaREtOLXhOdnNFamRtbmNzQ3hKRkw3QXgyc3lQU2pja0h4OU5lNXhuVEFMZ1JhTFp4aFdFc2lYQ0dvaHJFNFhRaENDVzBzQ29MWklWSGxwVFhJM1hNOVRWZ3pKNTZUb09hV1NsdXd1TlZqZmx0dWZBN09MaVdUWHhP?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 19:02:55 GMT"
+          "published": "Mon, 30 Nov 2026 18:25:00 GMT"
         }
       ]
     },
     {
-      "word": "Apple",
+      "word": "Dies",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more - 9to5Mac",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1RIMUhWUWlVVFltaGctcnNiaWJqSDJXem43RDUtMGNZclM0VXdrc19TUElhTWJxeGVRTUdiRXNaRFIwbkplbnhlZXB4SHRnRWZCbmpSdWh3YnZZeWExZXBpaUFZdEJpQU1wTHFfSjM3c094YnNYSkxxOHV1N2FOaGVvSzVGLVc1ZEwxUE0xVHJPZEVUeG4yMndPUnVqQV9iVlZqNlExSXBIMUk?oc=5",
+          "title": "Pop icon who founded legendary group dies at 67: ‘Will miss him very much’ - PennLive.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQlVRMHV1dlAtVS10TW52bWpFMDZBc1FYLWdoUFFqQ2p0S1BlcU85UDRhS1prajNxUjJNWGpQOXVpSm9GbnVMTGJzTFFsZDlZRUhxU3ZfTmZnMzlFeVB2MW1UU2NuUXV1ZGczTTNWOWZ0M3Q1a0UtRGtaTVozeW5tNEtvaDVwZlFTMGNXZVlXNHpHOVJySXRMOHBJYlM4TVVmWm1fbjgzMGtmYjl1WnM0Z2tOc3BWSzYwWFdmVVhHYjLSAdQBQVVfeXFMT1NWb0NWR2dyMnlhS0ZoT0lHc0J2aFk3OGN1VE9YNEItM1F0dUNSeFVmeHZxOTJrSGNteC0zY29DZG8ySHlKanhMamxKOWZ6N2N4TllyQ0FqNG50WExYNjc4MWZMUHNkMEtIMGRYa2JkMkkzWGJWZWg4bm5JbDBoTlJTYTd4bVJmZXk4dTFDbEFLTEp3UHp2V3BWMGVjZGdoNVdTb0hSLTlSYU90WnRwcFdJS2lTQXc2VnNzSHFmMEtwelBfSlotTWFZcC10T0lSSnFBc1Q?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 13:19:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Summer",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027 - Variety",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlFGWklKMW5WZFYteGQwb2p0WE52RVpiaHp4dGdWWFRmOFU2SVVLb3pRdzEzTmM4Q0hwU2hVZy1sWTlTQTdEeTc5TmF1YVFkUGw5bXUwb2U5ZjNfS2tjeGp6Xzk4QVVmcHJRUG9EMjBOOU94dFE3MXVrZXQ0bXF1U1F5LXNrbWp6cjV3STVEdjRVMFpkSk55S2VfRVdvSkFPWjVsb3ZZR0g?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 14:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Return",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Colorado announces Deion Sanders will return for 2027 - NBC Sports",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaDlPRFBpcElNMjNjNG41YWxBVDVFbl9VZkliQ1BEcEF1MlkyVU1ENldGcDNiN2I3aUhBa0ZBZTZyUHJscHpaZEQ5NWVjZnhuLS1iQWJxWUhIaVZxbExWY2tJNkVGX0NrZUphWFZMZXJWYkVsQjVPWEx1ZV9hLXRrd3lFRlRXdzVMajlsejlOdGtpZlZ4TklPcDBhbnVEeVpraUNpMHo0TVZiV2U3T3U2b3liZlE5UQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 16:46:36 GMT"
+          "published": "Mon, 30 Nov 2026 21:11:00 GMT"
         },
         {
-          "title": "Sunday Aftermath: Sam Darnold’s struggles, Anthony Richardson’s return, and more - NBC Sports",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzNUU2djODVNNlk1VXVETHJEWE9pZ3BfcDNsRHlqZnhENDVkV2NZRGNfVm5xMV9VUW5jYi1qYzROYVl1aHVNU09taTM5ZzZaZ050aFctaGxheHNqZ0kxZkNEOGliUm9QNUV3cU5BQVFuWDRERnZmQVdFWGs4TlFEcHlsQnJ6Vy1tWVY4WVo2cDIxSzYwRTYyQko4c0NPRV9LNkhLeXFFV1J5YlF6V3BDMGRseTkxQi1GQnh2Rl9WVE4?oc=5",
+          "title": "Ravens great Haloti Ngata dies at 42 - NBC Sports",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1NrbGFoNkJjTmpLWFNvVklKX3VmX0RpM1JXQUIzRXRBY05YVFFIbGd0R0tkdm1yRUdhWFFLWTROaEY0eDlfUEt3Tm45LU1QM0J3ZFpBTmNHRzZEeU9XZ2stajdiNk1UWFViZ1FucFNkdzNTOUR5R1RuYXRZeWNYUnhxSlBIbVF1MVJJZXAxWE8tOFdJTEZnbFM2VzN6RGs?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 17:55:41 GMT"
+          "published": "Tue, 01 Dec 2026 08:26:40 GMT"
         }
       ]
     },
     {
-      "word": "Season",
+      "word": "Panthers",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "NFL Week 12 Winners and Losers: John Harbaugh has transformed the Giants in his first season - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVluRXc1ek82YnpwcUNKT2YxVU1TalpVVWlwOVpfOFI5MHk1c055bG1uN3NqNDJtS0tVVkg5YW1rUzV4bFZJc01CWXdWLW1JejNUVm5JaWZ0NnFScDJnUjdpNl9KYmt1ZjdiR0Zpb2hBQWcyazRXWGhick9sX2VhdHl5aGJBenpqQmdQdzlndmlET2t1QlRxUTZlVHcza202dm9udXFEZVVnTWw5WlB4bHUwSHFXcGdqT0V1Si1vcUNtOHIyaEFtMWd0QkR3QVdLaEt6b1A1X2pUU1k?oc=5",
+          "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU44cmUyR08yTGZvM1hLamRfb2tzZndYY0E0WEplbmN5MzBPd2JMTVNSX3FXdnI0R2hidUhBR2poZ3dPUWNqUnZfSVVfeFRQTTRJVU9Qb3kwN1JWdjhCUE5Pa3FOSlVTa2VmNXJRNTRKZEdtOFI5dzlTXzhLcWYyN0lSajVWRXFISkFTdmYzZk1YZ1Q1T1YtaVVLeFN4LXBPMzl2OUdhODM2dw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 00:36:00 GMT"
+          "published": "Tue, 01 Dec 2026 07:13:00 GMT"
         },
         {
-          "title": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5",
+          "title": "Buccaneers must consider major changes after season practically ends with loss to Panthers — 'We stunk the joint up' - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcnQ0Y2lCX3psX1RLZzBsWDBPbEhReTh3UnZjYnNUR3RDbk1VQWJhSUpjNXAtLWRVR0lMNnhvb1BGc0pENWNIVE1aMkhkcEFtQnljTkJsaUU1NmMzVFg0eGwzZTluQVZvemswRWR3N1o3UEIza296SmpwWVNqYi0zSDVZNUJaLWV6MFdlRmpKREhsRHZoNTB0WnR1emQ0bTZDQ0N6N0Z0RGkwZ2tGUEtXQXRCMVdSMzEwNTlXT25meXJWc1YyZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 27 Nov 2026 01:00:00 GMT"
+          "published": "Tue, 01 Dec 2026 04:20:00 GMT"
         }
       ]
     },
     {
-      "word": "Spain",
-      "count": 1,
+      "word": "Needs",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
+          "title": "Deshaun Watson needs 2 surgeries to repair all the damage in his knee: ‘He needs us now more than ever,’ Todd Monken says - Cleveland.com",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVEg2bURtMy1ZbEVIcHJINFpWTDVrTDM5MjQwN3hWZjZlOHRCeHFlQVF3WXIwdFluWTR3bWFWMnhYMEJOSGNvdjZveVVIRTNVR3ZaQk8zZjBfVkJORl9nZHVwdjVVcUw4REhOaWRhUmRIdDAxU0ZoN0k4YnlUNHNOLU9BcnFSYjBCY29pWVZpM1ZnMWhVMlpWNEZHN3FldzhmdGtsN3E5N0xCOW5sZkxrcF9wYS1JNE80ZHRCNU44Q1doMFVJYjhpeWxNRFM4bVQxOHc?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
+          "published": "Mon, 30 Nov 2026 19:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Right",
-      "count": 1,
+      "word": "Cancer",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
+          "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
+          "published": "Mon, 30 Nov 2026 19:21:15 GMT"
         }
       ]
     },
     {
-      "word": "Wing",
+      "word": "Powerful",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Parties",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Form",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Coalition",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Quits",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Socialist",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Party",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Election",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Loss",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 15:46:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Rare",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Level",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         }
       ]
     },
@@ -539,88 +332,36 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         }
       ]
     },
     {
-      "word": "Risk",
+      "word": "Life",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         }
       ]
     },
     {
-      "word": "Expected",
+      "word": "Threatening",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Rain",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Socal",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Braces",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Flash",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
         }
       ]
     },
@@ -630,10 +371,257 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
           "source": "Google News",
-          "published": "Mon, 30 Nov 2026 20:30:00 GMT"
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Across",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Los",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Angeles",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 06:12:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Judge",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Halts",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Fort",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Hood",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Shooter",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Execution",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Three",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Firing",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Squad",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "North",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Korean",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Leader",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Kim",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Jong",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Arrives",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Beijing",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 01 Dec 2026 01:47:24 GMT"
         }
       ]
     }
