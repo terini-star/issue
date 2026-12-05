@@ -1,62 +1,24 @@
 {
   "language": "ko",
-  "last_updated": 1796454883.4884193,
+  "last_updated": 1796489927.5855045,
   "count": 40,
   "trends": [
-    {
-      "word": "대통령",
-      "count": 2,
-      "category": "PERSON",
-      "articles": [
-        {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
-        },
-        {
-          "title": "李대통령 \"한-메르코수르 협상서 농업 피해 최소화…보전장치 만들 것\" - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1taVNOd3JyOUU4WWNZQzJLblRma2o2OGp2Z3RzU3BEWTI0R3FLa3Z4RXo2WmZ6ZEVtdFR2U2lnWEZxZG1pTEk0LTI3X2J3RWU3UTM3TWlBYmpDVVE?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 02:44:38 GMT"
-        }
-      ]
-    },
-    {
-      "word": "징역",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보] ’평양 무인기’ 윤석열, 2심서 징역 23년…1심보다 7년 줄어 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tTFQ0OUtmLWMzVVBhQnJBa1VoQ0NRT05jNzZ2SkZ4SmNoNU1lczkwUlFMM2MwcHl0UDc3VmVuTEVINUZVUnRrUlh3MmVZYkVfbkVEOU41djJGOWtNN0pPOVQ3QmpvZHM?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 06:54:00 GMT"
-        },
-        {
-          "title": "‘제자 성폭행’ 남경주 징역 1년 6개월 판결에 공소청 항소…유준상·송승환 탄원 철회 - 강원일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUl80ajFJTFJyaGZsLWlMWEtoTmloVTlPbjZxRGUyWFR4eXBBLUt4Y0RnektDSW40TlV1aHBoVlZYS0I3Z2ptVzdxLVpSOHJzOVRnTDhkcGU3enc?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:33:44 GMT"
-        }
-      ]
-    },
     {
       "word": "트럼프",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZlF5Q3d0OFNfOUJBRlkyT3BRZW9ZSW1pWjNrM09XUWhWN0ZjZDhrX29nUnBxN3Y4aXF2YmxxeUJrc1h6d0VSc3RDNUI4azFrUUNDcEZYc0p2Z9IBX0FVX3lxTE5GS29HRzlHOHowMGswWXRuU3JKcVc0elR2MVAtOFA0Nzcyalhhd3lKNDcweVBoWEdsQnVNcmtIangwSHpNUXUyZ2N6OEVGWDJNREdoanhqODBwMnQyMHh3?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 06:14:00 GMT"
-        },
-        {
           "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\" - MBC 뉴스",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
           "source": "Google News",
           "published": "Sat, 05 Dec 2026 04:42:03 GMT"
+        },
+        {
+          "title": "트럼프 \"김정은과 아주 좋은 관계‥조만간 만날 것\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZWVLRG51MGhUMllQNHhyb1h1OGtCVmNDQ3FOZE0zR3hmQ1VaZ0xUdF9kYU16V25XN2NBbHhOZ19kUkczU3Vnd3c0QjVfTGtFYm1CWUwxSjZvSFhvQmg1S0JBekhuV0hNbUdrdXc1cFlwdXFN?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 05:52:00 GMT"
         }
       ]
     },
@@ -74,53 +36,260 @@
       ]
     },
     {
-      "word": "미국",
+      "word": "수도",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고? - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RXzBLN0JfOWdUX0hIeHlnQ2E5LU8yUDdLWlF0YTJvYlhZaTZSTVAwSnpTc0ZvQXFRV1hRMjJFQkEycTlwSG5vTEpKQVNRX3VpdHc?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 09:32:38 GMT"
+        },
+        {
+          "title": "[의학칼럼] 문틀이 휘어 보인다면… 노안 탓 아닌 황반변성일 수도 - 헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMkQ0YWx5c0FlaC1sQ1hVWGgyMWMxRktsY0VKRUJwMDkwSXh6dGVfY2VPdnBJTnlEVmpiVVpmeFpub040T2luTDJIdF9KaDVBSW9iY0RYQ0NPa1I4azI4V2d0b3dwdngyNDBpNVIzOUpQOFVaT0gxZ3VBeTgxQVU?oc=5",
+          "source": "Google News",
+          "published": "Fri, 04 Dec 2026 02:04:03 GMT"
+        }
+      ]
+    },
+    {
+      "word": "판매",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "현재 판매가 중단된 Left 4 Dead 2는 플레이어들이 Xbox Series X 배송을 기다려야 하는 상황입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVJa0Y5OXJYeEhPeEFYaGVhb3ItblRPT0EtNzcyR0VReC1KMDJwbkh2M05uSEtSMjVaa1l1OUZLT2pfTERrNUVHMkwxUnNXZzVxQVFPdGF3Q3Y3YUE0TGd0cU1WSExQRHlWRzZHMHBUSE1iSjllWkZyS2wwbDQtb0FidU5RWEhQYlAxNmw1dmFpMkJFY0JfSDFZRjNuUnk2cWNjWjNDTjBUTlZXcC16OW1iMktaTWFlZzVmdg?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 16:36:01 GMT"
+        },
+        {
+          "title": "유럽의 일부 리셀러들은 Xbox Series X를 1100유로에 판매하고 있지만, 공식 가격은 800유로입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOanlZSmRqSkx1SEVFdFRRdHFTajBGNGFwWXpRaU5ycmk5dWU2M2lUZGQwUE1DZFphZkNxYzlvMDdUQnkxSXhjYmZ4VV9jekVjZS1TMGNqSGs3SGdua1BMUm01WS1TZEZESk5CLW5EMldqWHM4ZXF3cGJGb3ZxOXlZVjlBekVqSFJLMzZKcTdhck1BbFZMbm1vRGtlNjlrREVJendZaE0xdkpseVB6UGNocEFseFBDRE9pcmNicm9WaVpIYnhSQkQ0?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 16:30:44 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Xbox",
       "count": 2,
       "category": "LOCATION",
       "articles": [
         {
-          "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
+          "title": "현재 판매가 중단된 Left 4 Dead 2는 플레이어들이 Xbox Series X 배송을 기다려야 하는 상황입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVJa0Y5OXJYeEhPeEFYaGVhb3ItblRPT0EtNzcyR0VReC1KMDJwbkh2M05uSEtSMjVaa1l1OUZLT2pfTERrNUVHMkwxUnNXZzVxQVFPdGF3Q3Y3YUE0TGd0cU1WSExQRHlWRzZHMHBUSE1iSjllWkZyS2wwbDQtb0FidU5RWEhQYlAxNmw1dmFpMkJFY0JfSDFZRjNuUnk2cWNjWjNDTjBUTlZXcC16OW1iMktaTWFlZzVmdg?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:42:03 GMT"
+          "published": "Sat, 05 Dec 2026 16:36:01 GMT"
         },
         {
-          "title": "“중국 연계 해커들, AI 활용해 미국 CIA·FBI 등 잇따라 해킹” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aTRQUW1oWjRwV0R6dWprQnpnRll6b19seE15aEhMc0N1Wnk3aHpYQlp3Z0FyN1VzZkFYLU1VOHp0Wk9kTGJONWotR3YyOVpaTUluUTYzVU1TbEE?oc=5",
+          "title": "유럽의 일부 리셀러들은 Xbox Series X를 1100유로에 판매하고 있지만, 공식 가격은 800유로입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOanlZSmRqSkx1SEVFdFRRdHFTajBGNGFwWXpRaU5ycmk5dWU2M2lUZGQwUE1DZFphZkNxYzlvMDdUQnkxSXhjYmZ4VV9jekVjZS1TMGNqSGs3SGdua1BMUm01WS1TZEZESk5CLW5EMldqWHM4ZXF3cGJGb3ZxOXlZVjlBekVqSFJLMzZKcTdhck1BbFZMbm1vRGtlNjlrREVJendZaE0xdkpseVB6UGNocEFseFBDRE9pcmNicm9WaVpIYnhSQkQ0?oc=5",
           "source": "Google News",
-          "published": "Fri, 04 Dec 2026 21:52:00 GMT"
+          "published": "Sat, 05 Dec 2026 16:30:44 GMT"
         }
       ]
     },
     {
-      "word": "감독",
+      "word": "Series",
       "count": 2,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "구자욱 떠나보낸 박진만 감독 \"예상하지 못한 일…부담 이겨내고 잘하길\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pWE9nNDFWckc1OXlrRXFrQ01vOTh3cGxRQTdsaUJhUl9LWnhHbmxEQ0FwQmtRNGRSUTFCR1ZGa2JNMEszUzFQNFV5ZDFsdVJhTFJPeUx3NVIxS25kLTlEY1pnNGVrOFcycUFRZTBUZF9iZ255OFNN?oc=5",
+          "title": "현재 판매가 중단된 Left 4 Dead 2는 플레이어들이 Xbox Series X 배송을 기다려야 하는 상황입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVJa0Y5OXJYeEhPeEFYaGVhb3ItblRPT0EtNzcyR0VReC1KMDJwbkh2M05uSEtSMjVaa1l1OUZLT2pfTERrNUVHMkwxUnNXZzVxQVFPdGF3Q3Y3YUE0TGd0cU1WSExQRHlWRzZHMHBUSE1iSjllWkZyS2wwbDQtb0FidU5RWEhQYlAxNmw1dmFpMkJFY0JfSDFZRjNuUnk2cWNjWjNDTjBUTlZXcC16OW1iMktaTWFlZzVmdg?oc=5",
           "source": "Google News",
-          "published": "Fri, 04 Dec 2026 23:38:00 GMT"
+          "published": "Sat, 05 Dec 2026 16:36:01 GMT"
         },
         {
-          "title": "손흥민 뛰는 LAFC, 새 사령탑에 'MLS컵 우승' 낭시 감독 선임 - SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMGtnRGFXRnYxNmdmcEk5Qk1LdE9hc2Q4VHc4U01Nak9ueEVvdWVIX25FdkFLYmVhWEQ5RWxBTDBjaXFZOWxocEYwTDl0Nk1HbzYwY1c0ZkJuQ2tmVWg2bmJ2YklIV1M3U0E?oc=5",
+          "title": "유럽의 일부 리셀러들은 Xbox Series X를 1100유로에 판매하고 있지만, 공식 가격은 800유로입니다. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOanlZSmRqSkx1SEVFdFRRdHFTajBGNGFwWXpRaU5ycmk5dWU2M2lUZGQwUE1DZFphZkNxYzlvMDdUQnkxSXhjYmZ4VV9jekVjZS1TMGNqSGs3SGdua1BMUm01WS1TZEZESk5CLW5EMldqWHM4ZXF3cGJGb3ZxOXlZVjlBekVqSFJLMzZKcTdhck1BbFZMbm1vRGtlNjlrREVJendZaE0xdkpseVB6UGNocEFseFBDRE9pcmNicm9WaVpIYnhSQkQ0?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 00:55:32 GMT"
+          "published": "Sat, 05 Dec 2026 16:30:44 GMT"
         }
       ]
     },
     {
-      "word": "극좌극우",
+      "word": "수도권",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "곳곳",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "이례",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "겨울",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "폭우",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "12월",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "강수량",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "깼다",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "대통령",
+      "count": 1,
+      "category": "PERSON",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "사욕",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "가치",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "포장극좌극우",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "선동",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "만나",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
         }
       ]
     },
@@ -130,10 +299,10 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
         }
       ]
     },
@@ -143,36 +312,10 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
-        }
-      ]
-    },
-    {
-      "word": "시도",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
-        }
-      ]
-    },
-    {
-      "word": "가장",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
         }
       ]
     },
@@ -182,374 +325,231 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
+          "published": "Sat, 05 Dec 2026 13:04:00 GMT"
         }
       ]
     },
     {
-      "word": "문제",
+      "word": "조희대",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 03:01:59 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "AI",
+      "word": "탄핵",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "수학",
+      "word": "공방",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "빼고",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "과목",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "1등급내신냥",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "부정행위",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "주장",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "경찰",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "수사",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tSWZXUnJjU1BWTl9hOXdsY0Y4WkVQT3ZiS3I3dGMxZmRMTHI4ODVwTGM1LVlwckZYT211QnZMdDMxLWppYVRKRVFIVmtGMUxEYmx2OEpaMC03d9IBX0FVX3lxTE5wZl9FaWR3VzlYLUQweVZhOXBQZFFVcGxZNmF1RGxzSkJRTW9kdGVUOWlSQ1R0SDVXdnZNaTZYZkRJSkJqY0EybFBnOGk4aEpwMEsyYmtMUlBMZWZEMVU4?oc=5",
-          "source": "Google News",
-          "published": "Sat, 05 Dec 2026 01:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "장동혁",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "회피",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "정치조작징계내란",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "사과",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "이슈마다",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "국회",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "밖으",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 04 Dec 2026 22:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "민주당",
+      "word": "가열사법부",
       "count": 1,
       "category": "ORGANIZATION",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "전국법원장회",
+      "word": "성찰해야",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "성명",
+      "word": "개가",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "대법원장",
+      "word": "주인",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "개인",
+      "word": "무는",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     {
-      "word": "보호",
+      "word": "초속",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
         }
       ]
     },
     {
-      "word": "우려성찰",
+      "word": "25m",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
         }
       ]
     },
     {
-      "word": "먼저",
+      "word": "강풍",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당, 전국법원장회의 성명에 “대법원장 개인 보호 우려…성찰이 먼저” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUmdfNmx4SDNZQ2NqTTJ1azdwMEx4YTR2R1UwUkdpMDhENVFra1FoWXo0bHZVSjNkOTNkSklrQzlmQWcwZzJrWE42WmM3aEwwRmdpWjAxbjVQbU0?oc=5",
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 04:35:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
         }
       ]
     },
     {
-      "word": "태안",
+      "word": "제주공항",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "태안 호우주의보·흑산도 강풍경보…전국에 강한 비바람, 밤엔 호우특보 확대 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5",
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 05:49:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
         }
       ]
     },
     {
-      "word": "호우주의보흑산",
+      "word": "항공기",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "태안 호우주의보·흑산도 강풍경보…전국에 강한 비바람, 밤엔 호우특보 확대 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5",
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 05:49:00 GMT"
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
         }
       ]
     },
     {
-      "word": "강풍경보전국",
+      "word": "운항",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
+        }
+      ]
+    },
+    {
+      "word": "차질60여",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
+        }
+      ]
+    },
+    {
+      "word": "결항",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "초속 25m 강풍에 제주공항 항공기 운항 차질…60여 편 결항 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INmVvbWhRQUpOaDZGWFFCbk1XQ0RmQm10M2JTVkNzbDVEY0FXTmZ6ZHBDN2lBTFZhOTR5dzAyZzRFdXQ0VkRmLXBzSlN6RXJ6YkxoWWFoT2RNU3NJMzl6RGZ1SktOYWxURHRHWUdURFJVZlE?oc=5",
+          "source": "Google News",
+          "published": "Sat, 05 Dec 2026 14:47:36 GMT"
+        }
+      ]
+    },
+    {
+      "word": "각국",
       "count": 1,
       "category": "LOCATION",
       "articles": [
         {
-          "title": "태안 호우주의보·흑산도 강풍경보…전국에 강한 비바람, 밤엔 호우특보 확대 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5",
+          "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
           "source": "Google News",
-          "published": "Sat, 05 Dec 2026 05:49:00 GMT"
+          "published": "Sat, 05 Dec 2026 04:42:03 GMT"
         }
       ]
     }
