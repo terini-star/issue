@@ -1,359 +1,138 @@
 {
   "language": "en",
-  "last_updated": 1797021593.7386656,
+  "last_updated": 1797072968.7250044,
   "count": 40,
   "trends": [
-    {
-      "word": "Trump",
-      "count": 4,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Americans want compromise in 2027, especially from Trump, poll finds - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmIwNFBRei1QOWIybGY2RjBXb0NLTHJ2OE55LWR4Z1BHREdVdzZ3X0wyN09nOWJDNTgxa2x6akFvU1NPUmwycEZPdURzaDJWd0xxbDZTX3RSYzdYeldISU5ZaXIxRlVjX0hhOXlYQ1ZsZVlKLThBNUdBdHRKMVFmdnVVcUZyeDhNdmUySzU1SWJDcGRaT2ZybEl3QUhCeUE1UmRmUGxnaHVzQ1dOTkFz?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:35:55 GMT"
-        },
-        {
-          "title": "How Trump’s Move Against Bar Association Accreditation Could Affect Law Education - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTVGWHA5LTFfRGVaSzl0ZE1SR1V6bGlJbUhrN3ZZcUhNNnlDSDRSdHBrTWdHd1JNSnBWX2NSeng5LTVoZ0UxZ0djUi1QUkZyMUl1REJRNkZRbW04U055cDdWWExfWkREWHhkR0dfTndzZ3k1aGJyT0o0bkFZcENBYXNRaHQ5Vi1DSUE0SnZpeUhSRllLRXROSERQbUQzaW8yOHh2Rw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:24:48 GMT"
-        },
-        {
-          "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcV8tQS1IcWtndUItRHlJemZ3SmQxNjRuN2VhZkRsQ0FteWpGcm9BWUxzTlRPVmVRSEVkNFV1WVpFSzl5QlFZLVRaaGNLRjU4M3k4b211UmdkVjdmQ0NzWm96Y2RlQ1poTzhTQUVyZUhVX1VzY25RdUppSHpvQdIBgwFBVV95cUxQUGdRSzI0R0VDdnJRU2VWZkxzZ3RZN1Vnbm1PNzRkcUd3cDZrUW1FZm1PV0dhX2E2bjF4RmJUMHowRlJiVnZLMkRCSHhQUUdBOUl1TVViN3luOWVCeUZUblBJTVFENy0wM1B6cl9fam5mQlhFOGVTRkVzbVd1UG54NFd0cw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:32:33 GMT"
-        },
-        {
-          "title": "Democrats demand DOJ explain why TikTok money diverted to Trump construction projects - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlY1M3U4NzRUbEc2dVFkT1prcHhlazB4VnYyZDI4R09SWjE0Tmx5Z1hYbDZFWG1MWGI2TG1WcnpqLWE3OTI1VWhzRXp4bzJYQVpqY0JUeE5rLTBCZDEzTWJWY1VpYXZlZ2lUcVZ3N0wzOWJvblN6LVpQSWRNa21uY3NmZmczWlFFa3N6OTFmM01zdExZNDQ3UnZpRGhCYkRWY3lHM1gwaTI4SGZQMjdRMjF3SG4xUmFUYkRqNExlOUswZkxnMk5wQVh4eVFxLTg?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:55:34 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Measles",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Pediatricians' Group Updates Measles Vaccination Advice - Newser",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3h4YThzbmwwRUhJUWprbWcyU0JZR1VMcUNGclg4MHA5allZV1ZBVGJ6NG92dERKN3NnS1FiRDdNZ1g5S0tpOW56bFktN2VoYjh0NXpzNk5QQ0ptc3NBTUpPTGZacUJZWHB2RTlkQ0tiMWlVZ1dQSkw1VkdGOEpZbVNTMjU5MFFLUXJvbHpBbGN4Vi10TjhyRFdmUQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 10 Dec 2026 17:56:00 GMT"
-        },
-        {
-          "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:49:32 GMT"
-        },
-        {
-          "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:13:17 GMT"
-        }
-      ]
-    },
     {
       "word": "Government",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         },
         {
-          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies - AP News",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+          "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEtWRzJsUHVQelE1ZkRXb1JIb0dHODNfMC1xaElCQUV0czJhR21uVFB1TjJadWkyendEYzFEbjViRjFJQmsyRFRRR19tRF9CSkl2NV9yQUJPQjRIaEt6SVJpYW9hWURINmNvVDFhYzlLWDV2cEt5Nlc1TVMyWTRoY1dCR3l4S2J5ZWE5RVhZZE5uZw?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:26:00 GMT"
+          "published": "Sat, 12 Dec 2026 05:01:09 GMT"
         }
       ]
     },
     {
-      "word": "Kills",
+      "word": "Shutdown",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         },
         {
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+          "title": "Why Democrats chose to duck a shutdown fight over Iran — for now - Politico",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmphMGY2WlJ4QUxHTTJUSjB1aVJIYkEtUEkxRk5IclBEay1pbWNGYU8wc2JEdHJ6WUdIc09yVFNMdTNuSGtGdFhMWWxjdS1IXzNIYUp5aVJkOHVtYzkyN2FRVnRSclJYXzBueGZaQVpORVFrYWp5b0xndmJBYmZ4OVZOdE5Bdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:40:00 GMT"
+          "published": "Fri, 11 Dec 2026 22:05:00 GMT"
         }
       ]
     },
     {
-      "word": "Senior",
+      "word": "Fight",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEtWRzJsUHVQelE1ZkRXb1JIb0dHODNfMC1xaElCQUV0czJhR21uVFB1TjJadWkyendEYzFEbjViRjFJQmsyRFRRR19tRF9CSkl2NV9yQUJPQjRIaEt6SVJpYW9hWURINmNvVDFhYzlLWDV2cEt5Nlc1TVMyWTRoY1dCR3l4S2J5ZWE5RVhZZE5uZw?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Sat, 12 Dec 2026 05:01:09 GMT"
         },
         {
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+          "title": "Why Democrats chose to duck a shutdown fight over Iran — for now - Politico",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmphMGY2WlJ4QUxHTTJUSjB1aVJIYkEtUEkxRk5IclBEay1pbWNGYU8wc2JEdHJ6WUdIc09yVFNMdTNuSGtGdFhMWWxjdS1IXzNIYUp5aVJkOHVtYzkyN2FRVnRSclJYXzBueGZaQVpORVFrYWp5b0xndmJBYmZ4OVZOdE5Bdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:40:00 GMT"
+          "published": "Fri, 11 Dec 2026 22:05:00 GMT"
         }
       ]
     },
     {
-      "word": "Kyiv",
+      "word": "Trump",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Trump Allies Lutnick, Bessent Feud Explained: Timeline and Nvidia Fallout - Newsweek",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanBOWEoxVldVUzA4d3JTdGVyQUxScEphQmNVNHU3Z3VMbjdvbWFMQWhFMUE2TmVkeU1YMExSZ0lxbnBpWEFIN3o4b0llSFVZbDlvSUhVeHlZdmUtdUdHUjhFMWRjZ3c2cE1CRm9NRS10R092amdNQ3BQRTcwZU5VbW1LXzE1aC1VQWliYlpXSjRFb183c20wWFVkWVBpNmJPMGNN?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 21:13:00 GMT"
         },
         {
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+          "title": "Trump team on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’ - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWndtZEJsNFZpeHpldlk0WlVpX0hwRE0ta21YajlpQm9mcDlTdGRCTEkxVmdZOEZCSjJaTTFXMldkYVN4M1ZPU2dTYXpzZ1JNQ18tbkZfT2t5blBRSjFqT1FvU0Y0dzNMb0E5eHJPVnhNNXRNQU0tM0R1SlVhVjJnZ2tpS3B0bVVlN0JfTTE5N1MxR2l6MFhMYUctdnNTS3JnUUtORGlMSWlRU0tuZ002bWNkNXctanJGajJHVnppaUo?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:40:00 GMT"
+          "published": "Fri, 11 Dec 2026 16:20:00 GMT"
         }
       ]
     },
     {
-      "word": "Game",
+      "word": "Nvidia",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3lmWk9WUGhlRFFKcTRZc200X0tjOW5QUDRKZmFRYjJZRGMtTDQxcFpqQzJ3MHF6cXpNbjhzd05FSzBTZ2ZhU3lRNzNaOGxsQlczQ1lyalh0RkRGNVgzSmZVNWJGaF9wVWpxZ0lhUS01MGQ5UEJGRVdmVkp3eWhyejdTdUZLbDJJTm5MQlZIRktvbnMy?oc=5",
+          "title": "Trump Allies Lutnick, Bessent Feud Explained: Timeline and Nvidia Fallout - Newsweek",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanBOWEoxVldVUzA4d3JTdGVyQUxScEphQmNVNHU3Z3VMbjdvbWFMQWhFMUE2TmVkeU1YMExSZ0lxbnBpWEFIN3o4b0llSFVZbDlvSUhVeHlZdmUtdUdHUjhFMWRjZ3c2cE1CRm9NRS10R092amdNQ3BQRTcwZU5VbW1LXzE1aC1VQWliYlpXSjRFb183c20wWFVkWVBpNmJPMGNN?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:00:00 GMT"
+          "published": "Fri, 11 Dec 2026 21:13:00 GMT"
         },
         {
-          "title": "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0FxYWFMTUJlYi1uRjhkcU9qeURQNElVakE0cEZaR2xYQy1BbDFNRW9tRXZGUWJwSUYzQ1VpY1pqTjlRR3RsbUw5Y1FqZ0ozS0lSSEtlSVVBcXNyTWc3TnVsRkNKdWhETFR0ZVFSWjRTNnFsZmdHcXh0VC1CUkFwc3d1RkNNcGtETFA3eGtpVWNLRlMz?oc=5",
+          "title": "Trump team on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’ - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWndtZEJsNFZpeHpldlk0WlVpX0hwRE0ta21YajlpQm9mcDlTdGRCTEkxVmdZOEZCSjJaTTFXMldkYVN4M1ZPU2dTYXpzZ1JNQ18tbkZfT2t5blBRSjFqT1FvU0Y0dzNMb0E5eHJPVnhNNXRNQU0tM0R1SlVhVjJnZ2tpS3B0bVVlN0JfTTE5N1MxR2l6MFhMYUctdnNTS3JnUUtORGlMSWlRU0tuZ002bWNkNXctanJGajJHVnppaUo?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 16:24:41 GMT"
+          "published": "Fri, 11 Dec 2026 16:20:00 GMT"
         }
       ]
     },
     {
-      "word": "Ukraine",
+      "word": "Elon",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:40:00 GMT"
+          "published": "Sat, 12 Dec 2026 03:15:00 GMT"
         },
         {
-          "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcV8tQS1IcWtndUItRHlJemZ3SmQxNjRuN2VhZkRsQ0FteWpGcm9BWUxzTlRPVmVRSEVkNFV1WVpFSzl5QlFZLVRaaGNLRjU4M3k4b211UmdkVjdmQ0NzWm96Y2RlQ1poTzhTQUVyZUhVX1VzY25RdUppSHpvQdIBgwFBVV95cUxQUGdRSzI0R0VDdnJRU2VWZkxzZ3RZN1Vnbm1PNzRkcUd3cDZrUW1FZm1PV0dhX2E2bjF4RmJUMHowRlJiVnZLMkRCSHhQUUdBOUl1TVViN3luOWVCeUZUblBJTVFENy0wM1B6cl9fam5mQlhFOGVTRkVzbVd1UG54NFd0cw?oc=5",
+          "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:32:33 GMT"
+          "published": "Fri, 11 Dec 2026 21:38:00 GMT"
         }
       ]
     },
     {
-      "word": "Dies",
+      "word": "Musk",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:40:00 GMT"
+          "published": "Sat, 12 Dec 2026 03:15:00 GMT"
         },
         {
-          "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81 - NPR",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqM3NwaGNXZkhvZ2xFMThYaEJyc2lab18ycXJ4cUdVcHdwMXNxZnBXQUNHVG5ORnVJTWxxNjR3UnJMSEZ4bmI3UU53V1BaZWlNaTRZZVByajhUaVRDTUJzelRqdGxTdS13WGh6TmpiWnd5cVpZ?oc=5",
+          "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 11:39:40 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Office",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Police respond to Milwaukee Islamic center shooting, mayor's office says possibly 'multiple victims' - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 20:19:00 GMT"
-        },
-        {
-          "title": "Steve Carell, Jenna Fischer, John Krasinski and ‘The Office’ Cast Reunite at NBC Anniversary Event - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUGxGbFBmQzFiWnhYMFhKX3F5bDZSQUd3THg5Z3FoTmtlYnRUSl82NGFrMzFRTVJZcGp1enZ6d2RaY2U0MkdOa2RQN01OOC1uaHZVZ2dHVksyengwaGprUTFjV295NGlXWmJiTUVVR2hZSXRhUXV3RVpXQ0hveHo5bDh1NjFVUEVUR0NNM3BUYTNpaWppTE9Nb2pWRDRLYkRrRFh5Ylp5SlhPandmWEQzS3FZOVJoZzdM?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 03:26:20 GMT"
-        }
-      ]
-    },
-    {
-      "word": "American",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbE5CaE1wTEY0endlRXJHSWV5YVZhVVo3cHkzaTdLSDJKTXlneHRvc1pJT25MNV9QYXJja1QwT2V5em9SNDVpdF9hc1FGbGl0QlhCS05PNVpXWGtaQU9lTkh1WXhUN0dTN2d5dVJmVkw2MUhDemI2TXF3SWFscVHSAYQBQVVfeXFMUFhSX09Lb2VrMENjNW9Cc0dCbHFsMThxSWZBRFVnU0JDMU5hRmtselEyeml2MEltZ0JjYUhFVjdlc3R1blNqZ2s0QUhIbVJDQ3dQN3hVV1d2aXQ0QWp4NkVCYU5DQnhTTEV6MGJmZC1tUHJ3NFF5ODh3S2R1amMyWjNxbk5H?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:42:29 GMT"
-        },
-        {
-          "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81 - NPR",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqM3NwaGNXZkhvZ2xFMThYaEJyc2lab18ycXJ4cUdVcHdwMXNxZnBXQUNHVG5ORnVJTWxxNjR3UnJMSEZ4bmI3UU53V1BaZWlNaTRZZVByajhUaVRDTUJzelRqdGxTdS13WGh6TmpiWnd5cVpZ?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 11:39:40 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Know",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "What to know about the new federal hemp and THC ban - Axios",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQQk9SdUNLOU9QbDBVRjRnTVJIVDh2TnB1V3Y0ZEtUQ1hUOXYyWXJCNGtDWHlHbFM2RkMtLVUtXzVCRWxuSEU5NFYxWk5kOW9OTzNkVmZ4UzEwMDlBanN6dVY0M1c0ektCMkFtaXNOcmpSZ2c1c2xN?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 18:01:44 GMT"
-        },
-        {
-          "title": "The Geminid meteor shower peaks this weekend: What to know - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGliNURLVEdTUENCTjdUWTVoOEtsY0xjVFZDUUZPVXFpYW9JdnJKUU1tcVlIZS00WjA0MHJwcXhQRnhhNERfdnUxSDM3QjVGTTM3TjcwR1ZMaWRLSFpoRmpCVFFhdTQ1MzIzNmJSWWRmMVMzOWNOS1cwcjdxVi1IcUZqUdIBiAFBVV95cUxORHh1OEI0VEZJakFkOUNlMUtUTVFqX2Nxb0piRGUtRkdKU1IyZEVpOGZKNW5SOWNvR1BXWkEtaHdQSjFhUDF3SGQxOGktR3E2cERicVVXNVI5ZWhDeVVHOVVsRUt5cXFxQjRUTnc1eU9pbDBFLVo4M3BTWlA4M3UxX0xnR0ZvSDRC?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:39:36 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Face",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Google puts AI on your face with new smart glasses - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPam4xekgxTVJ1TjhjYzExZ2FYb09fUXFQekxUMTNOcTZFV3I2ZVJFUUtNYnVPSHRSc1VJZ3RsSV9LYWZmakZCeGhnQ3dVVjlxVWM0SXZ5WFFrRDlzbEJBRGhTbndoazJOWEZjWUtEZ0MwRldmVnNoUGtKbFdQdlo5NW9NRVlXYXZFOGtTTUpTY2tqdGNtNG5LSkM2TWQ5QnowUnpkRG9YMllpRmR1OEV3?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 16:13:45 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHlyS3dlWDJHY1NBenpfVTB4N1J0QW42OUhJeHNtSXdCYTVzUEFiUXZrWllHLUZ3WURQZXJMZVdMUURRZnBLV3hId1hqZ3E2UGg3YkM5ck9LRFRwOWQ0YzB6M21ac1hZRFhnR0ZLT0RmWW5iNUhlS0NIZnp6S1FQNDBiUnJVeDBL?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "NET",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching - CISA (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS3BWeHA3aHVtWTFYdEFxU1BiSGtxdjB1LXVQSHlMSW5jNDRkY2pmaGVBcG56Vk5hOTJERFRrQ2ZNOEpFdlpNc0dNZzJ4TVNEb1RGYXlUMHVJLVVlOVJCSmZCckxHWWllcXRhV3Vxeko3Z1dXcF81dGRwWWQzbWNwc1dpMFRFM3l2ZjBfOUVWU01tUDVWdjBiTmZvNkVmd3lvTTNFNzJFaGNWMWNrYlNEbjJMRnhyYWpRcF9vUU1jTm15WE9vR1pBelVMWEZEYWRCMVpR?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 12:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Cup",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHlyS3dlWDJHY1NBenpfVTB4N1J0QW42OUhJeHNtSXdCYTVzUEFiUXZrWllHLUZ3WURQZXJMZVdMUURRZnBLV3hId1hqZ3E2UGg3YkM5ck9LRFRwOWQ0YzB6M21ac1hZRFhnR0ZLT0RmWW5iNUhlS0NIZnp6S1FQNDBiUnJVeDBL?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-        },
-        {
-          "title": "Stephon Castle, San Antonio Spurs have ‘pretty high’ motivation entering NBA Cup final - Andscape",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpVMFp6SUhqRjlDUjZEaWxpRFVjUmRabkZTaVBiUXZCY21sb1pvd0E4NUlzTUU2S2VsM2NrSjdwOFdRNVJMR2ZjaVdRa2VHY0lLbWRXSkoyNEdzY0FUZnUzVUlPYXowNjhiaUl6ZVYwYS15b3hIX3pnb2JXRTVSSmJZS0JRYmFWLVdmNktn?oc=5",
-          "source": "Google News",
-          "published": "Thu, 10 Dec 2026 14:40:16 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Group",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHlyS3dlWDJHY1NBenpfVTB4N1J0QW42OUhJeHNtSXdCYTVzUEFiUXZrWllHLUZ3WURQZXJMZVdMUURRZnBLV3hId1hqZ3E2UGg3YkM5ck9LRFRwOWQ0YzB6M21ac1hZRFhnR0ZLT0RmWW5iNUhlS0NIZnp6S1FQNDBiUnJVeDBL?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-        },
-        {
-          "title": "Pediatricians' Group Updates Measles Vaccination Advice - Newser",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3h4YThzbmwwRUhJUWprbWcyU0JZR1VMcUNGclg4MHA5allZV1ZBVGJ6NG92dERKN3NnS1FiRDdNZ1g5S0tpOW56bFktN2VoYjh0NXpzNk5QQ0ptc3NBTUpPTGZacUJZWHB2RTlkQ0tiMWlVZ1dQSkw1VkdGOEpZbVNTMjU5MFFLUXJvbHpBbGN4Vi10TjhyRFdmUQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 10 Dec 2026 17:56:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "High",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Stephon Castle, San Antonio Spurs have ‘pretty high’ motivation entering NBA Cup final - Andscape",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpVMFp6SUhqRjlDUjZEaWxpRFVjUmRabkZTaVBiUXZCY21sb1pvd0E4NUlzTUU2S2VsM2NrSjdwOFdRNVJMR2ZjaVdRa2VHY0lLbWRXSkoyNEdzY0FUZnUzVUlPYXowNjhiaUl6ZVYwYS15b3hIX3pnb2JXRTVSSmJZS0JRYmFWLVdmNktn?oc=5",
-          "source": "Google News",
-          "published": "Thu, 10 Dec 2026 14:40:16 GMT"
-        },
-        {
-          "title": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lam5MbmMtYnJrbXpJaGZyMTBGUHc2TGhsTGplb0VyLVZCM0dVZ1h2R25hSVlfRjlFVWx2OFYxRUZxZW5ZdGFwM2MzVVRvMHQ1b0t0TzlhTk4zaUFYSjFZ?oc=5",
-          "source": "Google News",
-          "published": "Wed, 09 Dec 2026 16:40:46 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Space",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence - Space",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0pkZVNaU2g1cHhGZldVRGVVYmhPWUwxWjBkUFc0MEt2OElfUlRKaGh2SEJ1OXFZUGhYdXRTNGVSSXY1OG9vc0psZGxlRlBuaGRTMEhQc19aek93Qng3cTBpTVZTemtSTEFGWVB6bGJqdThGZnE5TThPazBvY0ZaenJEUVpkSndVTEVWU1dHUDFOTnpnZmFXNXFMenFnc3IxdTJVTUV2SlRpdGlPRGVSeXhuY190VTk5UHp3M1JZVHQ5Ui03b0MtTWhB?oc=5",
-          "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:33:42 GMT"
-        },
-        {
-          "title": "Roman Space Telescope Opens Eyes, Starts New Era - Hackaday",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXM4TE5MTVBueTI5bk45cFZlQXI0TVFHaGxJQ0ZVb0xZOFFJWks1eE1rZVh5ZmNKU0lZWnhUakhubkI0cGZvdWRMVS1VeFZZWVowNk91dmkyR0VQZlhvb3BTaDl3clhNWHd3ckY0YjlST0ZKdkFHelZXZWJRWUE2M3JSQ0tQZ00?oc=5",
-          "source": "Google News",
-          "published": "Thu, 10 Dec 2026 18:00:00 GMT"
+          "published": "Fri, 11 Dec 2026 21:38:00 GMT"
         }
       ]
     },
@@ -363,81 +142,197 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
+          "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlNUZm9jNzZBU2FhRTJldUdDOU9mTWZSUGw0MVltUnotWUhrakRrblNrU0ZKMEU5Y1NGbENfdnZJY1BxU1B0S014eWhwY3FNLWRTdU1yZkhkT21FdEdrUC1GX3d2Z1hiUlRUU3V6SEduRTN6OENRS2VlbVphNHU5dklNRHRCUVdyc2x6bkdXSS1JNzRHMWg4bWVCaVFzQXdib3dZVloyS1M0d3VZdFdGaVY2RHNmWmVMM2lz?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:49:32 GMT"
+          "published": "Fri, 11 Dec 2026 19:30:09 GMT"
         },
         {
           "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 19:13:17 GMT"
+          "published": "Fri, 11 Dec 2026 20:18:01 GMT"
         }
       ]
     },
     {
-      "word": "Iran",
-      "count": 1,
+      "word": "Measles",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlNUZm9jNzZBU2FhRTJldUdDOU9mTWZSUGw0MVltUnotWUhrakRrblNrU0ZKMEU5Y1NGbENfdnZJY1BxU1B0S014eWhwY3FNLWRTdU1yZkhkT21FdEdrUC1GX3d2Z1hiUlRUU3V6SEduRTN6OENRS2VlbVphNHU5dklNRHRCUVdyc2x6bkdXSS1JNzRHMWg4bWVCaVFzQXdib3dZVloyS1M0d3VZdFdGaVY2RHNmWmVMM2lz?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Fri, 11 Dec 2026 19:30:09 GMT"
+        },
+        {
+          "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
+          "source": "Google News",
+          "published": "Fri, 11 Dec 2026 20:18:01 GMT"
         }
       ]
     },
     {
-      "word": "Daylight",
-      "count": 1,
+      "word": "States",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlNUZm9jNzZBU2FhRTJldUdDOU9mTWZSUGw0MVltUnotWUhrakRrblNrU0ZKMEU5Y1NGbENfdnZJY1BxU1B0S014eWhwY3FNLWRTdU1yZkhkT21FdEdrUC1GX3d2Z1hiUlRUU3V6SEduRTN6OENRS2VlbVphNHU5dklNRHRCUVdyc2x6bkdXSS1JNzRHMWg4bWVCaVFzQXdib3dZVloyS1M0d3VZdFdGaVY2RHNmWmVMM2lz?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Fri, 11 Dec 2026 19:30:09 GMT"
+        },
+        {
+          "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
+          "source": "Google News",
+          "published": "Fri, 11 Dec 2026 20:18:01 GMT"
         }
       ]
     },
     {
-      "word": "Saving",
+      "word": "Shooter",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
         }
       ]
     },
     {
-      "word": "Snags",
+      "word": "Kills",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
         }
       ]
     },
     {
-      "word": "Slow",
+      "word": "Person",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Wounds",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Targeted",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Attack",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Milwaukee",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Islamic",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Center",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 06:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Senate",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Passes",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+          "source": "Google News",
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         }
       ]
     },
@@ -447,205 +342,244 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         }
       ]
     },
     {
-      "word": "Vote",
+      "word": "Bill",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates - Politico",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5",
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 17:49:55 GMT"
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         }
       ]
     },
     {
-      "word": "Pentagon",
+      "word": "Avert",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Senate passes funding bill to avert US government shutdown - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT"
         }
       ]
     },
     {
-      "word": "Efforts",
+      "word": "Major",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Punish",
+      "word": "Explosion",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Mark",
+      "word": "Serbia",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Kelly",
+      "word": "Hundreds",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Unlawful",
+      "word": "Injured",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Appeals",
+      "word": "Village",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Court",
+      "word": "Evacuated",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Sat, 12 Dec 2026 08:11:27 GMT"
         }
       ]
     },
     {
-      "word": "Rules",
+      "word": "Nationwide",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFNtVm94cFotZTI3OUdxcmhRb2JyNW1fWnRTWWNia21MbkNld2NwM21zY0lxaV9DUmMtazk5aFNYd0pPUVZZeDZ6cGRpbHp6cTZWTzhKbVNMR3YxMzVKTXJ5QUY3M3cyd0FLWFJiM2hJSTVTcnY3TFBfNTZfU3FyaVR0blFQSW9rQjBPTFN5Mmo?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 15:59:17 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     },
     {
-      "word": "Car",
+      "word": "Rallies",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     },
     {
-      "word": "Bomb",
+      "word": "Planned",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     },
     {
-      "word": "Three",
+      "word": "Liang",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     },
     {
-      "word": "Military",
+      "word": "Jie",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     },
     {
-      "word": "Officers",
+      "word": "Cai",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Car bomb kills three senior military officers in Kyiv - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
           "source": "Google News",
-          "published": "Fri, 11 Dec 2026 14:05:10 GMT"
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Chef",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
+          "source": "Google News",
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Died",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
+          "source": "Google News",
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Brooklyn",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RFdzdvWW4xUVZSeGZ4aFE4TUNrdjRqU1cxamxfTEMxQUgyS1h2cWZ2S05CMW04Z1pUVWd3T1RlbllkTjFBdHpNVXlGVVoxQXc4TXJmRm5YaG81SVY2SEQ2TkV4Vk5ycFVuaXV3bUc1YkpmZEJIOXE5Wkt5U1hMV1c3c3N4V1V4ZWxhVmZrbDVyeFcxZ2c?oc=5",
+          "source": "Google News",
+          "published": "Fri, 11 Dec 2026 19:17:52 GMT"
         }
       ]
     }
