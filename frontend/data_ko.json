@@ -1,448 +1,113 @@
 {
   "language": "ko",
-  "last_updated": 1797233844.3431234,
+  "last_updated": 1797310286.8331995,
   "count": 40,
   "trends": [
     {
-      "word": "대통령",
+      "word": "이혼",
       "count": 3,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "SKT 국민 AI, ‘최태원 이혼’은 답 않고, ‘이재용 이혼’만 답하는 해프닝 발생 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjdKNUJUVTZhQmlXdWZ1S3NZd1VrZDBmdFhuYkl4bmhxN1JnVmk3eUxXMk9iMU9nQlcyV3d2N0txUG9NbU9PYUJfOXpKbmZKTWNWc19CQ25SUU1GWHdlQW05TFBjVjZQT1B2em53RHVLYUpxa01sTjY2NjdVcklOaHFNMzBVbkNZU3A1bmd1SQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:49:00 GMT"
+        },
+        {
+          "title": "이혜영, 이혼 후 이상민 빚 40억 갚았다 \"사과 받고파…저주하지는 않아\" - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DZXIxX0JhZkZIMFNldkdMWEZkZnFCVk1GazhQclZsa214aEhNelVORHdDQlB4a1IyWTU4MDlLUjhPbTlCVlJTX0J2QzhLdUE5TVRqY3NDNHhZQUJzWGlYMw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 23:10:03 GMT"
+        }
+      ]
+    },
+    {
+      "word": "트럼프",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        },
+        {
+          "title": "“내가 존경” 트럼프는 특급 예우…시진핑은 면전서 ‘보호무역주의’ 직격 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmlWZl9oY0I4TmpZYTBGUndTYVFTNHBtXzBlcThjR0p2aV9pTXJXbzk2VXF0VlBUX2VMVkoxaGc5OUZFVnVoTEp2SWRIOURud1JaWU1yTURLenNoaFl2amlackh4V29ic1NvRGhidXhsM2gzWFFKQ3lUblQxekhudDJn?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:04:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "대통령",
+      "count": 2,
       "category": "PERSON",
       "articles": [
         {
-          "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NUp5YXMyRUhxcjNnZWlYY1NGdnFGVWZDbzMwOUdmX3VDMUJYVEthWkNIZ3VCSkM3aWw1ZW1WcHo4QktnYW1XdkF2bUJma2o0N3FoeFlSTzBkUQ?oc=5",
+          "title": "李대통령 지지율 33.2%, 취임후 최저…일간집계 20%대 첫 기록도[리얼미터](종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBScmZtMDc2MGhnZkVPV2lHcjR3aFZPc1BJRGxXT2p6NkpFRWQtR2xqVWw3OHJwUUI1TlJXWXgyMzdWbnlHelRhYjNybWNwaWlSQ0lvMFpQR1NRYWPSAWBBVV95cUxOM1RSYjd0RGU1N3BEMGhyRERuZ1pGS2xRZUlwemt2a2FkbmczdEVCckNXTDh5WHJiT2pDVkpRVzRKTmoybXlrUkg1TTNnLVJlLS1ta3FfbkpPTWc2STFfV2w?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:18:00 GMT"
+          "published": "Mon, 14 Dec 2026 00:28:18 GMT"
         },
         {
-          "title": "이 대통령 지지율 33.2%로 ‘최저’…조희대 탄핵 가결 다음날엔 첫 20%대 [리얼미터] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LSF85YTYza1N1SmNzV0FCeGhsTWNZRU5lNGtfY295TGZjSTNsMloyZEJSby11N19wbTgwR2RQQ1FkUnBvaVVTaUZLcFZEdzJjT0FNcllPWFVSazJZaVg1YW81dWViWEpfSm1yaEZ4bFZIZDVP?oc=5",
+          "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5",
           "source": "Google News",
-          "published": "Sun, 13 Dec 2026 23:57:00 GMT"
+          "published": "Mon, 14 Dec 2026 23:47:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "지하철",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[속보] 의정부-창동역 지하철 운행중지…방학역 선로에 사다리차 전도 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzcnRRT3VFcXF5RW1iYVR1akg3OWJsT3N1YmNoMVJMaGZxRWU5cFoyUVJVa1BXTkEwSTNucmEzUW1nQ3owNmdzeVgtaFV3MDkzN05KYm5ZVWR0dHhxa0w0VU5SbEZTSW8?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 08:36:00 GMT"
         },
         {
-          "title": "이 대통령 \"한국 주식시장, 지금 가장 저렴\"...G20 일정 시작 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGdXBjS0tjc2QybU1ockJFUWdoZG5fdEY2NVIzcUFVbnpzaVFmTDNKUElKZE8tX3U5VXZSVXlhaEJmQ25RallsZlBJNWpod25DTUZYLWZkUW9EeVVnTkE?oc=5",
+          "title": "뉴욕 한인사회, 지하철 폭행 사망에 자체 안전대책 마련 나서 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82WVQ0U01CaUFfSkRSV2YtMlBTOVcwcXV2SlNXSzQxdzRpU3F4bkNnNU5rZFRRWi1vUHk1RWpYRi1YbWcwQzJjV1oxbUhSbE5obE0xR1VMSnpBYmvSAWBBVV95cUxNR2JVaFU3T0dUaXc3cTAtOW1hX2tUaWZvMGVqT1NsVzZjS2txU0FyREh1cUdySjVZV1NZSXZmQ2hZOVZISjJPLVFJdXFUNzdONVkxZTFGeVNQTk16UHJhZTU?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:52:00 GMT"
+          "published": "Mon, 14 Dec 2026 23:54:39 GMT"
+        }
+      ]
+    },
+    {
+      "word": "자체",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "뉴욕 한인사회, 지하철 폭행 사망에 자체 안전대책 마련 나서 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82WVQ0U01CaUFfSkRSV2YtMlBTOVcwcXV2SlNXSzQxdzRpU3F4bkNnNU5rZFRRWi1vUHk1RWpYRi1YbWcwQzJjV1oxbUhSbE5obE0xR1VMSnpBYmvSAWBBVV95cUxNR2JVaFU3T0dUaXc3cTAtOW1hX2tUaWZvMGVqT1NsVzZjS2txU0FyREh1cUdySjVZV1NZSXZmQ2hZOVZISjJPLVFJdXFUNzdONVkxZTFGeVNQTk16UHJhZTU?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 23:54:39 GMT"
+        },
+        {
+          "title": "엣지디엑스, 자체 개발 AI Bridge로 ‘200만불 수출의 탑’ 수상 - 보안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX1B0Z3c0N1ZCWUNwa09uc0w3VWRjQjNCdVExM0dGZ1JiWUhRa2NFWlZxUFpfRlZoTTFCU3IwVWJDZ3RMTHJ0YWhvU2hlVWlkOVNZS2lWNlNjSE9nX1dqcTdEYXZPc3VnbF9R?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:00:00 GMT"
         }
       ]
     },
     {
       "word": "한준호",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NUp5YXMyRUhxcjNnZWlYY1NGdnFGVWZDbzMwOUdmX3VDMUJYVEthWkNIZ3VCSkM3aWw1ZW1WcHo4QktnYW1XdkF2bUJma2o0N3FoeFlSTzBkUQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:18:00 GMT"
-        },
-        {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "불법",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "여동생 신분증으로 불법 체류 중국인 무단이탈 도운 60대 구속 송치 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiOFZ4bVFmdGEtbjlmb21qU05Ed21kU0pRQTEzckZUQThjTVVIdUk3djZsMjZTaHJjVWF3U2tXUHpQT002SzZOVGJYRldTb0hi?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 01:52:19 GMT"
-        },
-        {
-          "title": "[잡담] [초보공장] 포에버도 불법 골드로 결국은 망할꺼다. - 인벤",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nd3F5bU9MRkhaUkQ1REJyYmNjRUhTb0VkUUIyZ3hBejU2dFRCSzNPbGJ4Sk5iYURFV2NSMHVhZlEwcy0xdWhJOGEyamVkMkgwb29XeA?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 01:22:42 GMT"
-        }
-      ]
-    },
-    {
-      "word": "공습",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "네타냐후 사라져도…이스라엘 공습에 가자지구 민간인 피해 속출 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82RFV2Z1k4eE4yWWRsQVlwU2E1VGFVeTJ0eXB4Q1ZCRi04aWhVWWxuUk80WWpFLTdSbWFqU3JfMlV1WmEtZHE1MUY4VlhRaGNVVncwT0M5WDR0Vk9oQ2ZaZUdaZUVZTlU?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:27:00 GMT"
-        },
-        {
-          "title": "젤렌스키 “혹한 속 러 공습 격화…파트너국들 외면 말아야” - VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxQnNIbHNXNENMVGxFMVcyREloUFN6RGx2UXVOeXIzR2lVLTA1N3JGR1Z2NlRIZ0RVRW9kazNSZjNUUEpsb294MHlwN2p0S1hY0gFTQVVfeXFMTXY3NzJmWm5iUURiNVg1WXFGSFFxZEI0WWF2TExrTnNGOWNwWGsyUzhVa0pFTF95VVl4bjdyNlNMZGZtODU4MzM3bEVVS0tZVGd2ZUk?oc=5",
-          "source": "Google News",
-          "published": "Sun, 13 Dec 2026 17:25:20 GMT"
-        }
-      ]
-    },
-    {
-      "word": "재지정",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[게시판] 현대차증권, 소비자중심경영(CCM) 사업자 재지정 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTFVlSHNzUzNhWVVJb0V4Y3VTaUVzLUVtRUxOOFdnNUJOUmtFSmp1dXk3QTJLV0h2UG9zelMzc2JxcEUydzNLQVo5dUtUNWZ5ZFVvYnhhYUJvcFHSAWBBVV95cUxNbUtKYVZ5Z1BWYjV1UlY4SjRPV0JsNmRwZnB5c0ZadXVFRFZiUkZfMTBOcFA1ejExamNtTmktM1F3MGU5dC14TTZ0eHZLQmRVM2Z3UmRLdVBUYzR0MWJ3YjY?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:25:39 GMT"
-        },
-        {
-          "title": "정부, 토허구역 ‘재지정 유력’ 검토…전월세 시장 부담 우려도 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83dEluM0dtbnFONVREQ1JMd3FUZ2JPaG9wZnJHRGw1WG9GNUZIQ01lNFhYQlBQYkRPSldHZWdyM3VVczhBTGRhTERyblA1NG5BRVYwenVSR1VmRHZzakozOTJ4YjJ6N1lZ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "게임",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "AI도 게임에 정신 팔린다?... 게임 활용한 AI 공격 회피 기법 눈길 - 보안뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kaTBFOWxVYUJrLUdfdGgxcFB1NnlvdFFZWlFia1NZU1JuWEtzVTE5SkRWN0VacHl6dDFNU25mUXpZYzdVWWhsZ3JOa0hHZmhUOXQ4c1N2NVlhQjJScEhOZ3ZUbmozU0V5NnB3?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 06:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "우주",
-      "count": 2,
-      "category": "LOCATION",
-      "articles": [
-        {
-          "title": "[스페이스버드2] ⑰“책에서만 보던 곳”…美 NASA 찾은 어린이 우주 기자단 - DongA Science",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HeHF0ZGZxcURjSWNNcnpSSmgtMGFyZEhWc3gxUTMwdmxjWEtBMmI1WEx0TXV6TXNLSHlQTWFkVmNXTjdmenQ5M1hrSEN2RXZQMkVUdg?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 06:00:00 GMT"
-        },
-        {
-          "title": "\"이게 다 별이라고?\"...NASA가 공개한 우주의 민낯 [자막뉴스] - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaEhzb18yblVXVFZXX2thOWFteW1CNW90NEVUTFVXeXRwRE9TYXl0Sl9Fc2ZwWl9WeU9SM2xWbmVEVzVjQnB3NWN5c1dHSFprbF9uNmFpT3J5eHpkeUE?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 01:51:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "함께",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "광주FC 잔류 응원에 커피차까지…유튜버 '은채이모', 팬들과 함께한 뜨거운 하루 - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DemZ5MHY2U0dlV1BidkY1al9sMDBZcTRyZnZnTjE4NUtiUmVob3l1dU5lek54VVk1X1lIWkkyRVZTUHMwX0ZtRjdUU3lJbGZXYjk2MHVXN2w2ZzdadVNjUWJNVFJsYXI2LU5lYVd2QQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 01:04:18 GMT"
-        },
-        {
-          "title": "당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가 - 하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위험",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“초콜릿 한 조각으론 부족했다”…치매 예방·지연과 맞물린 14개 위험 요인 - 뉴스와",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5",
-          "source": "Google News",
-          "published": "Wed, 09 Dec 2026 07:30:00 GMT"
-        },
-        {
-          "title": "당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가 - 하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "당뇨병",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "당뇨병 진료 환자 409만명…혈당 넘어 심장·신장 합병증 관리 중요 - 로이슈",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEUkt6ejNTemp5RE9ob1lkOVk4U09kYlFkMjlEcXZydVRIN1NfN3pBOWpHRWYwc1lYaHVQM0x2MF9iM0h4MFB4NEhQTjJ0VTBNVXB3V3FQMmdFT2lPR1pBak9MUmNteDhQSTIwWDBCMXh2d29aQzlr?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:59:12 GMT"
-        },
-        {
-          "title": "당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가 - 하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "환자",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "당뇨병 진료 환자 409만명…혈당 넘어 심장·신장 합병증 관리 중요 - 로이슈",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEUkt6ejNTemp5RE9ob1lkOVk4U09kYlFkMjlEcXZydVRIN1NfN3pBOWpHRWYwc1lYaHVQM0x2MF9iM0h4MFB4NEhQTjJ0VTBNVXB3V3FQMmdFT2lPR1pBak9MUmNteDhQSTIwWDBCMXh2d29aQzlr?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:59:12 GMT"
-        },
-        {
-          "title": "당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가 - 하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "행안장관",
-      "count": 1,
-      "category": "PERSON",
-      "articles": [
-        {
-          "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NUp5YXMyRUhxcjNnZWlYY1NGdnFGVWZDbzMwOUdmX3VDMUJYVEthWkNIZ3VCSkM3aWw1ZW1WcHo4QktnYW1XdkF2bUJma2o0N3FoeFlSTzBkUQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:18:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "임명순방",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NUp5YXMyRUhxcjNnZWlYY1NGdnFGVWZDbzMwOUdmX3VDMUJYVEthWkNIZ3VCSkM3aWw1ZW1WcHo4QktnYW1XdkF2bUJma2o0N3FoeFlSTzBkUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:18:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "재가",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NUp5YXMyRUhxcjNnZWlYY1NGdnFGVWZDbzMwOUdmX3VDMUJYVEthWkNIZ3VCSkM3aWw1ZW1WcHo4QktnYW1XdkF2bUJma2o0N3FoeFlSTzBkUQ?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:18:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "이상민",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "징역",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "9년",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "확정대법",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "언론",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "통제",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "내란",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "핵심",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "임무",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이상민 징역 9년 확정…대법 “언론 통제, 내란의 핵심 임무” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eTR6VlpjMTBqcWdUSk9jcXhkVFJtemowZzdPRFc4Vk02eFFBZlhxXzUzdFBtOWM0NE9YTVh2ZTN5T29sRWpkUnRKMVFzZXlNdngwVGU4WDF1anc?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 04:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "속보조희대",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "법률대리인",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "이종석",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "헌재소장",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "4명",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "선임",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5",
-          "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:26:05 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
@@ -452,140 +117,439 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "강행",
+      "word": "전날",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "국민의힘",
+      "word": "원광보건대",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "오만",
+      "word": "찾아",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "극치",
+      "word": "동문",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 05:55:00 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "사라진",
+      "word": "끼쳐",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "잠수함",
+      "word": "송구",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "한준호, 임명 전날 원광보건대 찾아 동문에 “폐 끼쳐 송구” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 02:12:00 GMT"
         }
       ]
     },
     {
-      "word": "어뢰발사관대",
+      "word": "이종석",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
         }
       ]
     },
     {
-      "word": "밀반출",
+      "word": "헌재소장",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
         }
       ]
     },
     {
-      "word": "의혹",
+      "word": "탄핵",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
         }
       ]
     },
     {
-      "word": "수사",
+      "word": "넘었다조희대",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[단독] 사라진 잠수함 어뢰발사관…대만 밀반출 의혹 수사 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScWdVRkNNeWhsdUEwRUpKcVFjZXJVNUpuUm40UFN1dlh5Xzdsc0JQdHlUdXlic3FKZDU3OGh6ZWJYVXcxaUIyY25HMXJHN3huOFZrRHpxUDR3UQ?oc=5",
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
           "source": "Google News",
-          "published": "Mon, 14 Dec 2026 02:40:26 GMT"
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "직접",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "출석",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "여부",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "주목",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oOGFPR2NJclg4T0RNVGhsaThIQVdUYUw2RVRvTHBCbUN4emc0UFRVTU5fSTdZVW1kOWx4Z2RhWWJPVU9ub3ZLUzhjMVliQ2dxZFMtTkNHdXdDQdIBX0FVX3lxTFBVTXBqSVlfM1hFbklzYzJFbFlXQkJSbkZFMGR0RXAtZzlDdEctdEZEdFRRZW5xdFduUFFZSEhScUVGVHJtTlVkU1JubHBZb1JXZUduYm5tXzBKazdaN1dN?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 04:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "외신",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "K컬처",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "늘고",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "분야",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "다양해져최다",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "BTS오징어게임",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "외신 ‘K-컬처’ 보도 늘고 분야 다양해져…최다 보도는 ‘BTS’·‘오징어게임’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQUVIOHY2b0ZTQTlvWWZFdnFjSFdvVEg0NjJzWUJvck13UVBIUnZBWGo0RXRqMEExYWZKUFB0dlByWVd0VGVTbUdzaVNYalJ1MWlKVUk4Uy1XdEU?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "국회",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "조희대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "탄핵소추단",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "구성단장",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "서영교간사",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "박주민",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+          "source": "Google News",
+          "published": "Tue, 15 Dec 2026 02:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "우크라전",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "휴전",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "차례",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "합의서방",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "정상",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "푸틴",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "종전",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “우크라전 휴전 세 차례 합의”…서방 정상들, 푸틴에 종전 촉구 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zTTNVdGxXLUpPRUNtMHRaTEk1LW93SXpuUHJ1OVctZFJ2S2ZQQWQ0N0lIOC0tRjFpVGE5Z2ZHNUJ2Q1hMck9HUUN2X3FpVzVnM2xaOXd3ZWlFZVJmOWtoM1ZrS2xHd2RLamQ0d2NIaw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 14 Dec 2026 22:10:00 GMT"
         }
       ]
     }
