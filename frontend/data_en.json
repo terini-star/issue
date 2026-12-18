@@ -1,125 +1,24 @@
 {
   "language": "en",
-  "last_updated": 1797605628.243711,
+  "last_updated": 1797622649.4331596,
   "count": 40,
   "trends": [
     {
-      "word": "Three",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 07:36:55 GMT"
-        },
-        {
-          "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’ - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEEyazlfT2RXS0RyZ0ZiZjRNZkw3R29kUWFiMFQzQ2VXVDdkSEVNRVVmZHNjRFNMTGpyZ3ZsM2h5eUlKdGk0Q19ZeFZ6SnIxX3ZFWGczOXFQUmQxeGZwTGtfUUlVejJXT0lRYVhHT3VYQzk3Zmd1bEhXTHY0QkFKTGhnRHo1cVh2dl9NMg?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 10:02:16 GMT"
-        },
-        {
-          "title": "Justin Timberlake reveals he was sexually abused as a three-year-old - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHNKNE56RU9VYUE1ckZuNkNicmMtYy16bWRjRElMXzYxZlhURTlFcEo0cHVmMW11M1ZMVktFb1ZnOEF0b3cyYnFZcDhmQWY3YzRhT3NIS2VoMW5SNTlpaFVENkxDdkwzb0lGcGhYVGV2aTRTTEx4S2NRVkVMZDdjQmNkd1hORjZDWWxPblpxbHViMXJyWmNZeHd5c1J3bGRNc3hPSUUzTnIyRlNGQUhBTjl1NFROMmlXNUVOREFrU252U0E?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:45:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Measles",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Indiana reports 2 more measles deaths, including an infant - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 00:56:13 GMT"
-        },
-        {
-          "title": "Opinion | Answering your questions about getting another measles vaccine - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:30:00 GMT"
-        },
-        {
-          "title": "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFRra2tCS0dMMVRsYjBSSWFURDA0Vkp4c21TRllKbmlMZWJzU280SW9TdzE3ZGh6dE5qdWxEU05hR0ZHNFZLQmFCcGtqbWp3UzB4UWVtbjRkUVptaUtaa05fU2U2b3NUN2dFcHhGWHVJaXpNSUtMS3ZIMmFjVEhDUUk2RTdYamg4aXBiSjV0X0Zpb2RZZS1lN1NJTWk4Qlg0ZXdnTnBuZjBucGpaekE?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 10:00:40 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Court",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
-        },
-        {
-          "title": "Family court judge orders release of teen girl in Jacky Liang Brooklyn subway murder - New York Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGg1UFdvSWdRUWNJbm02M3NRY2JBSFFGaTk3YUZvaXBwM2xJRWhaV21USWRKdHBjRnpkN1VmTWtGbFB1eURkNTNrSU14bDlXWnZMUXV2Tmg5S0JGVVZOZnYycWp5THhRdWNhNlpwb0NDQUZaVXVXZzAyNndkYlpxcHBvemNQdnBqOTB5QnRNZ3IxMUFFc0ZaOS01aVl5d21BQ3lMQk5oc1Z5QklHeUd1YTM0QWVhdkNtT2c?oc=5",
-          "source": "Google News",
-          "published": "Thu, 17 Dec 2026 21:48:16 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Subway",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
-        },
-        {
-          "title": "Family court judge orders release of teen girl in Jacky Liang Brooklyn subway murder - New York Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGg1UFdvSWdRUWNJbm02M3NRY2JBSFFGaTk3YUZvaXBwM2xJRWhaV21USWRKdHBjRnpkN1VmTWtGbFB1eURkNTNrSU14bDlXWnZMUXV2Tmg5S0JGVVZOZnYycWp5THhRdWNhNlpwb0NDQUZaVXVXZzAyNndkYlpxcHBvemNQdnBqOTB5QnRNZ3IxMUFFc0ZaOS01aVl5d21BQ3lMQk5oc1Z5QklHeUd1YTM0QWVhdkNtT2c?oc=5",
-          "source": "Google News",
-          "published": "Thu, 17 Dec 2026 21:48:16 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Military",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "High-level military planning is underway for a potential US operation in Cuba, sources say - CNN",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGZmbTF0T19KbVltYnZjUkp3QUxDNURGN3QxTVVQQzNSOWdzeWFaQTRUNWJkdUNSYTVRb2FFMzlBeFZVRVdJdjBmcTdTUG5WSTBJNWplX1JJUmstb1VjY05rVmxUcFdMR3h2Z0RxR0xJWHNpdTRGUmJUMGEtU0NhTWpoRzI4UU1MenZsejBR?oc=5",
-          "source": "Google News",
-          "published": "Thu, 17 Dec 2026 22:36:00 GMT"
-        },
-        {
-          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 07:36:55 GMT"
-        }
-      ]
-    },
-    {
       "word": "Trump",
-      "count": 2,
+      "count": 3,
       "category": "NOUN",
       "articles": [
         {
-          "title": "D.C. sues to stop special meeting intended to rush Trump projects - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGozWXIwSkFNQlowTEdJcVVlX3hBcWxJWjYxWFRYYTlRUVZOa1RfNXhpT282OG1MSTRnRVY5ZVZOc1VsSkRWNFhsZDZ4RDQ1OERrQXFCTDY4QkNEOXBKS1FGRnpPbnJjM1h0NWVGVUlrRFI5bENWQ19Dd1QyVFh5N0JlSzhwM0xuWl90ZldoeHNxbURPMUlENTNqSUN1NG9NT2pMRlRwZjNRNXFST3c?oc=5",
+          "title": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFdiS1pvZ1loSkFuQzFxSUQzaWJIZ3o0QWlIc0o4MW1EU19UdFZ1Y3dfM3ZRZUR5M1pRSy16aFVvY2RVckF0MlJ2b2hFWGxLdWtPcGdfbzhIQU54TUxIQ2FzUDBmbElqdldfb0kzeGYxQVhYRE1NNU8yMGU5VlpLWXpxY2piYXpiLUI3dXAxSEhFOW1vZFk5SmZyLXBkY2drQkJaVC1WYUVSQ3lyR3ZJWU5KcFBaUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 14:30:17 GMT"
+          "published": "Fri, 18 Dec 2026 12:01:30 GMT"
+        },
+        {
+          "title": "Tom Fazio pulls out of Trump’s DC golf course renovation project - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzUwTGxrMmVCME9lMjhBeTRUcF9BbkpiSXVmVEFLRm9BVW5VZ1dmdFJCRnlEemVic2RmVlJsTm5uYUlTVnR6U3FGNWdMV1djZ0JEVFA3cEFJalhiSWhTcG9jb2MxaHBpQmswODFBQ3BQQ3hSbGpvOWNfMEtSN1RoVjN2UU9TV0JlZnfSAY8BQVVfeXFMTXNQT1FyWEtIR1ZZRmhkRGZDcE5EaVVUQ3JYUm40ZExmZld6ZE04ZXlGVXk0UlpmY3BxQWF5Qm9JcmdTenF6NWFzRHlvUFBEWE80a1NwdkZTSmJHWllLRF9fQXFwMy1VYU42Yjk4MEpCcGNNWWxueFZaWi02OGtfclFPOW4yTDdYYXQxakhNY1E?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 17:05:00 GMT"
         },
         {
           "title": "Trump’s immigration crackdown is already reshaping America’s demography - Politico",
@@ -130,21 +29,65 @@
       ]
     },
     {
-      "word": "Family",
+      "word": "Measles",
+      "count": 3,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 19:15:17 GMT"
+        },
+        {
+          "title": "Ohio proposal could change school measles rules - FOX 8 News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXdWMmFzeTBMWk82Sm81MmY2Qk9DRjJIcEg4RUJQV2tLY0RJZFZDTHNmdElPc284RUZpV0JsUGZPRUxWaUdoelY0VEZkWHBjRTY5c2dNbk92V0p3YkhfclVmTnhQc0ZRc0VBV29VNkROaUdhb0h4ZDRQSzI1aFg0bHh0NkdFX3lwVzdabDVERG1xaWJla3pkYjdR0gGfAUFVX3lxTE4xQnZ4YUJOYkllYW9lV3ctWU1vUEFqQzJjcVdHNnRnZUkwU1RmdkNNY3dqS3ViZ2ZsWG82X1k4ZG9rdmxieHRSU2l3cHI5bHp1ZWNVTElsNVJYVVZHbnVrZG5fcjBCVjBQdHJUbDQ3NGwzSEtDT21sbGxvTEg1MHJOaDgybDJ6Zi1ScUxDcE10VzliSUdrUXVXRjZtU1NGaw?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 17:17:56 GMT"
+        },
+        {
+          "title": "Wisconsin leads the nation in measles cases. Are you immune? - The Capital Times",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWGp5cmxCaW1VdTBZekpqcmNlX2V2Z3RTNDlDbTZLSWRESmFFd3NJcjRaTFpndHB2VW1qby1GODVuT1NaNGFZVGExNExCWUpaTzh0dHhjLVhTQXllQlU4SnlFM0hidTU5WWJZVm5aeDhzS3dDamo3VWFyal9oQlNfdTg2T1VYYVpYU0wxaUxsdVZ5bkRqYXlNcVd6TnFsdDNjWFAwVGFsaGhOSURRbTlXbnJBMTYwQXdvUWNLbEVTMGExLTlaSUdKamJJVkRxLUlGNkFzd3IwVVU?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Live",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Family court judge orders release of teen girl in Jacky Liang Brooklyn subway murder - New York Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGg1UFdvSWdRUWNJbm02M3NRY2JBSFFGaTk3YUZvaXBwM2xJRWhaV21USWRKdHBjRnpkN1VmTWtGbFB1eURkNTNrSU14bDlXWnZMUXV2Tmg5S0JGVVZOZnYycWp5THhRdWNhNlpwb0NDQUZaVXVXZzAyNndkYlpxcHBvemNQdnBqOTB5QnRNZ3IxMUFFc0ZaOS01aVl5d21BQ3lMQk5oc1Z5QklHeUd1YTM0QWVhdkNtT2c?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Thu, 17 Dec 2026 21:48:16 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         },
         {
-          "title": "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFRra2tCS0dMMVRsYjBSSWFURDA0Vkp4c21TRllKbmlMZWJzU280SW9TdzE3ZGh6dE5qdWxEU05hR0ZHNFZLQmFCcGtqbWp3UzB4UWVtbjRkUVptaUtaa05fU2U2b3NUN2dFcHhGWHVJaXpNSUtMS3ZIMmFjVEhDUUk2RTdYamg4aXBiSjV0X0Zpb2RZZS1lN1NJTWk4Qlg0ZXdnTnBuZjBucGpaekE?oc=5",
+          "title": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 10:00:40 GMT"
+          "published": "Fri, 18 Dec 2026 19:28:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Updates",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
+        },
+        {
+          "title": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 19:28:38 GMT"
         }
       ]
     },
@@ -154,54 +97,206 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Family court judge orders release of teen girl in Jacky Liang Brooklyn subway murder - New York Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGg1UFdvSWdRUWNJbm02M3NRY2JBSFFGaTk3YUZvaXBwM2xJRWhaV21USWRKdHBjRnpkN1VmTWtGbFB1eURkNTNrSU14bDlXWnZMUXV2Tmg5S0JGVVZOZnYycWp5THhRdWNhNlpwb0NDQUZaVXVXZzAyNndkYlpxcHBvemNQdnBqOTB5QnRNZ3IxMUFFc0ZaOS01aVl5d21BQ3lMQk5oc1Z5QklHeUd1YTM0QWVhdkNtT2c?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Thu, 17 Dec 2026 21:48:16 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         },
         {
-          "title": "Texas Tech QB Thomas Castellanos eligible for College Football Playoff after judge grants order - The Athletic - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkFqZjg2amQ3UHBGOHA1eGZiYnFZRWY1X01STGExSVpWU0dONWdfT0lUcHcyaXRqTHEybDVReUJYS2lQQ04zZW81SFJpcDdmaTJlb0RRLUJBb0VmMVYzRk52WG1RZGVWb0ZqV2dyNzREeHVTQW9IWVBXeWYtYnlTMDhMOVE4UFQ5dEdOMkdoT2pDU2J2aUNPWTNpY3JXT29qSWpHdXdxaENoVUc2TEJIOHZR?oc=5",
+          "title": "Texas Tech's Thomas Castellanos eligible for CFP game against Miami after judge ruling - USA Today",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbXZUQ2VxS3Z3NjRoYkNGem1LT0hGZEFteWVjaFRGcjl4RXE5ZEdCTWZ2MDBiZzNYbUhYNExXcDNHQl80SVU4OXl3ZnVfNVdNN0tlcnZMc29YRzB5SWNYRTNmT3hwMzNiMGdDaVZGTFRIZDl3WjNfTDQ2UFZsQzltYzBDT3FEYnptTDNXUU5rT3RRaHRhbGpkOTFjaW9iWWo3V2lHaDBoWGNzeWFKMFU0WWhuaFVPTGlIc05PTnhyMHRkUkxVaDdnRmQ3MEFSU19sejFn?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:32:00 GMT"
+          "published": "Fri, 18 Dec 2026 05:43:00 GMT"
         }
       ]
     },
     {
-      "word": "Vows",
+      "word": "Sentence",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "U.K. PM Andy Burnham vows to work with King Charles to replace historic House of Lords - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 09:40:47 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         },
         {
-          "title": "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction - Deadline",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelpxM0lIWXNWNEY1a19VLXN1T1VrOFFzLTlUc3hpNW5wWHJKaTVPY0JHcUNWdU1POFdIN01QUXFxX3gwN2NFWkhFa2syYWM1V09MajhVZjJKUlg1aEIwMzg0VWtLUVRibjR2U1JJTk1wc1E2Z3VhMElqZWUzb01HT1BWSEdSd3c2b0RwTnQtYk1RaFQ5LXRnQXYwbnV4bVE?oc=5",
+          "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:20:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:24:00 GMT"
         }
       ]
     },
     {
-      "word": "Week",
+      "word": "Howard",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 12:57:16 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         },
         {
-          "title": "Nasdaq opens lower as Micron slides, heads for winning week: Live updates - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+          "title": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFdiS1pvZ1loSkFuQzFxSUQzaWJIZ3o0QWlIc0o4MW1EU19UdFZ1Y3dfM3ZRZUR5M1pRSy16aFVvY2RVckF0MlJ2b2hFWGxLdWtPcGdfbzhIQU54TUxIQ2FzUDBmbElqdldfb0kzeGYxQVhYRE1NNU8yMGU5VlpLWXpxY2piYXpiLUI3dXAxSEhFOW1vZFk5SmZyLXBkY2drQkJaVC1WYUVSQ3lyR3ZJWU5KcFBaUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 14:01:23 GMT"
+          "published": "Fri, 18 Dec 2026 12:01:30 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Lutnick",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "title": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFdiS1pvZ1loSkFuQzFxSUQzaWJIZ3o0QWlIc0o4MW1EU19UdFZ1Y3dfM3ZRZUR5M1pRSy16aFVvY2RVckF0MlJ2b2hFWGxLdWtPcGdfbzhIQU54TUxIQ2FzUDBmbElqdldfb0kzeGYxQVhYRE1NNU8yMGU5VlpLWXpxY2piYXpiLUI3dXAxSEhFOW1vZFk5SmZyLXBkY2drQkJaVC1WYUVSQ3lyR3ZJWU5KcFBaUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 12:01:30 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Scandal",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUY2Y1JiTGgyQVpzZWhtSkFha3ZTUzlpRFhEalF1T0xxd1NyRnpEN1E2LXJQSDVCV1NMajdHYmRMM180cThZdHJ4bnpqbmxJZ2ZYSGhHbkhUWHdQdV9Fb25HYnlVeHcxMWJscmRFMWUxcEcwVElfQTl5VkZjWFA2ODNxTGc0R05sejQ0N0p0cDgwbE1MXzNobHlhdWhzTEpZUTkyMXp4R2NLY1J1YW54WXd1dUdkTWJmaEZscTZSRQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 14:12:30 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Congress",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
+        },
+        {
+          "title": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFdiS1pvZ1loSkFuQzFxSUQzaWJIZ3o0QWlIc0o4MW1EU19UdFZ1Y3dfM3ZRZUR5M1pRSy16aFVvY2RVckF0MlJ2b2hFWGxLdWtPcGdfbzhIQU54TUxIQ2FzUDBmbElqdldfb0kzeGYxQVhYRE1NNU8yMGU5VlpLWXpxY2piYXpiLUI3dXAxSEhFOW1vZFk5SmZyLXBkY2drQkJaVC1WYUVSQ3lyR3ZJWU5KcFBaUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 12:01:30 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Long",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
+        },
+        {
+          "title": "This Moon rock could be long-sought piece of lunar mantle - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EQnMyX01pQkVOeHlvbFd6bXAweVlEWVlST1A0Z2RuLV9fODBfQ3ZrYmtqZFRscjd1Yk9CdDJ3NW83bk5WSDNtMWx3dE5uenBNQm9QUVpudVptWXRWY1lF?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 01:57:56 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Snap",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
+        },
+        {
+          "title": "The Snap Specs are a disaster - The Verge",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xNE9fNXJIV3ExWUYtcUUtSUlzQnp3Q1Y3ZTRMSkZtLWtMOXJXM1d0Q3h0WHFzOE9iTm1CekNQQ3ByRldxNHg1M2JscjhHVS1mRkQyS1Y3YkpFbGJQeHZ2ZTNBT2xLcTBCWnJFczFvQ3FicUE3LVU5RnBTSlk?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 14:39:32 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Court",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 15:24:00 GMT"
+        },
+        {
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUY2Y1JiTGgyQVpzZWhtSkFha3ZTUzlpRFhEalF1T0xxd1NyRnpEN1E2LXJQSDVCV1NMajdHYmRMM180cThZdHJ4bnpqbmxJZ2ZYSGhHbkhUWHdQdV9Fb25HYnlVeHcxMWJscmRFMWUxcEcwVElfQTl5VkZjWFA2ODNxTGc0R05sejQ0N0p0cDgwbE1MXzNobHlhdWhzTEpZUTkyMXp4R2NLY1J1YW54WXd1dUdkTWJmaEZscTZSRQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 14:12:30 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Chief",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUY2Y1JiTGgyQVpzZWhtSkFha3ZTUzlpRFhEalF1T0xxd1NyRnpEN1E2LXJQSDVCV1NMajdHYmRMM180cThZdHJ4bnpqbmxJZ2ZYSGhHbkhUWHdQdV9Fb25HYnlVeHcxMWJscmRFMWUxcEcwVElfQTl5VkZjWFA2ODNxTGc0R05sejQ0N0p0cDgwbE1MXzNobHlhdWhzTEpZUTkyMXp4R2NLY1J1YW54WXd1dUdkTWJmaEZscTZSRQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 14:12:30 GMT"
+        },
+        {
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world' - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmM5VG5CSC01ekxBZk1JMmVUWkxVQ2d3Q081UHdLMDlhd0hlWlVZMkN3VTMwT1RoUjVYeEFhWE5DOTBjX3YzV01td2ZqNzNZRE81akpZYjZMdjJjOE9xV3phbEdyelJndC1jTUlMMDZyTmRnQmhNdlR2M2NoR0FVQWQ4TVZYLW9CZVE?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Stock",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 18:56:00 GMT"
+        },
+        {
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlZhcUhqcXhleW9oRm53OHVVejBJaHFaNUtmVVBnMnhhLS1ucElIbFZsZWxWcVo0YTYyalNmc2lxRFVZOUhqaEVoVExheW5wYmhvb3psTExFNGdrYndPNGt3V2JYOGxELVBsYk82aU1xU0xZc1VfOE9kemVSc1htbFFn0gGHAUFVX3lxTE5pa2NzV3VpUWhFT3lwaTQtOFhuV0plRjdMVDg4ZWloV0dmUy1UZlpDU1Q2MTd0RkVRLWdIWWdtYkMwN1dfbDQyWjVIN2VLVXNCR2h3M04wXzFZWDY4cV9lRElMWVBjTVlXM1Fka0g4NkxuM2Q4ekVReFZQeXNjTVJYRHhZWGFBSQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 12:53:28 GMT"
         }
       ]
     },
@@ -211,92 +306,35 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Nasdaq opens lower as Micron slides, heads for winning week: Live updates - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+          "title": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 14:01:23 GMT"
+          "published": "Fri, 18 Dec 2026 18:56:00 GMT"
         },
         {
-          "title": "German semiconductor stocks fall after Micron’s post-earnings slump - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWd5QzhidHFWT1FzTHpnRGl5MkVuT2JGbnlGUFZLNjc3SXdJR1lKNHM0Wm4wRTZEYzZZOXlvTXc2czJjdHJlbnRfWXlxQ1J1YnhOc3Y3Y1NpcE1OUlJ0MlkwZlI5YTR1ejVuUUxHbjY1NUJWQ2pQUXhac0FSb3gxUURaWkp2bGFjbVFxRV9JTEV1TlV4WVRBT0lGX3VNWUpGaWFDYXZ5OA?oc=5",
+          "title": "Micron's $63.6 Billion Earnings Beat Fails to Stop Brutal Selloff - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjZOVFdJOFRHRDB2Z3RqVjgxeUY0a29BR0czOEd5UHpoV1pFQUNLbXFSV3VJSnlVSHJpTGNZRktaSWxOSkJsNjMwcjI0SmZnN0d5WDhXLU80cmdsXzh3OTl1VnA5TUNYUU1RRVF2WXQza3IwbkFJQ283RUdaVkVQUThuU0RCTGlsZDVFalNJcGpkZEpYMTZzeTh3?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:13:55 GMT"
+          "published": "Fri, 18 Dec 2026 13:05:10 GMT"
         }
       ]
     },
     {
-      "word": "Heads",
+      "word": "Billion",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Nasdaq opens lower as Micron slides, heads for winning week: Live updates - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+          "title": "Micron's $63.6 Billion Earnings Beat Fails to Stop Brutal Selloff - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjZOVFdJOFRHRDB2Z3RqVjgxeUY0a29BR0czOEd5UHpoV1pFQUNLbXFSV3VJSnlVSHJpTGNZRktaSWxOSkJsNjMwcjI0SmZnN0d5WDhXLU80cmdsXzh3OTl1VnA5TUNYUU1RRVF2WXQza3IwbkFJQ283RUdaVkVQUThuU0RCTGlsZDVFalNJcGpkZEpYMTZzeTh3?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 14:01:23 GMT"
+          "published": "Fri, 18 Dec 2026 13:05:10 GMT"
         },
         {
-          "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+          "title": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits - Live Science",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd0w3aDhIQnZDbWVDZGRRTktya25EMjBkQnBjeGU2dGNDZTZmSnpGTVZ4d2RwVXF6dnUtSVN2VU9kaGtia0FQMEtxZHJhSFRlazNxM1RJQnVVU3BRelFKWkhfX3B3TDllQjdNa0p4QjZaSzJZTk9KSk83WEp3aUNwU2FKM1IyWXVCMEV2SlRpc0tVMm45Q0ViQ3VCaWJ6U1hmdGt1ZnItMjEya2h3eXVYZmYwQU1ud0lJRVB5cjhwU3BBMDZUTnVYNFlEeFJ6MEp2OWhXU1BB?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 12:45:25 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Fall",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "German semiconductor stocks fall after Micron’s post-earnings slump - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWd5QzhidHFWT1FzTHpnRGl5MkVuT2JGbnlGUFZLNjc3SXdJR1lKNHM0Wm4wRTZEYzZZOXlvTXc2czJjdHJlbnRfWXlxQ1J1YnhOc3Y3Y1NpcE1OUlJ0MlkwZlI5YTR1ejVuUUxHbjY1NUJWQ2pQUXhac0FSb3gxUURaWkp2bGFjbVFxRV9JTEV1TlV4WVRBT0lGX3VNWUpGaWFDYXZ5OA?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:13:55 GMT"
-        },
-        {
-          "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 12:45:25 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Pixel",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Pixel 11a may have just been leaked by an Australian electronics store - 9to5Google",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFhsNkwyaDIyZy1DSmVwVjBxZkVZa2d3cXQ0b1lpUDhtVXVsSFp6OGk4QTFZNjhld0VaRk9KcFFsZUk4Zk9xUWY1OWVmbkQ1M0tNc1FqN2xlTlNYRXhqYlZwanl6eFBJZ0U2M1NvV09SS3ZHQlNVVzZLMm1PTi1zLVZ4WGhhZmpqaUJnYnhRWVJSRzRCUVVTRXlKYjRsbE11MHg1RnVSZHY?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 12:49:00 GMT"
-        },
-        {
-          "title": "Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more - Android Authority",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55Q29IemVKeE1lT0VITHp3SDV1MnRBZ2VEOVM0RVhOQUZqX3hsZWtpcWs0LXVSVVR6UExyYVJVU0FUZUh0cVV4eVZsYTIyaXN5U2oxR1lyT0g4Vlh3UFRicEJnNW9HUGpjTDVFTDZudDVIMkRjOWo5Tg?oc=5",
-          "source": "Google News",
-          "published": "Thu, 17 Dec 2026 23:43:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Reveals",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "New Galaxy S27 Ultra leak reveals 4.56 mm camera bump that covers 91% of the phone’s width - SamMobile",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUgyT3llQW5hVzRpT0hyZXNveGsyLXg2MFN3UHJwNkh3Wm82SmJBUjBSZzB4dzloYVpLd3FDM2F1M25WN29EUzdIbDlRa0x6eW0zTk9Ob0N5amYtMFJBSjl2QjFtUmpsdG9QcEVTYU1XRWJkR3lqYVJxaElRSWZEMXRkcWQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 17 Dec 2026 20:22:00 GMT"
-        },
-        {
-          "title": "Justin Timberlake reveals he was sexually abused as a three-year-old - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHNKNE56RU9VYUE1ckZuNkNicmMtYy16bWRjRElMXzYxZlhURTlFcEo0cHVmMW11M1ZMVktFb1ZnOEF0b3cyYnFZcDhmQWY3YzRhT3NIS2VoMW5SNTlpaFVENkxDdkwzb0lGcGhYVGV2aTRTTEx4S2NRVkVMZDdjQmNkd1hORjZDWWxPblpxbHViMXJyWmNZeHd5c1J3bGRNc3hPSUUzTnIyRlNGQUhBTjl1NFROMmlXNUVOREFrU252U0E?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:45:00 GMT"
+          "published": "Thu, 17 Dec 2026 21:11:41 GMT"
         }
       ]
     },
@@ -306,16 +344,16 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ - Variety",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlVFVjlLeTc4NVNWcWlWMnpuM1VhT0dXTG04Q2pGa01lem1qdEZQc0NJRjh5NmdQRmxUWG90Nmc4Q1dYVTJJdS0xNDN1OXRkU1JrQ2xNLXE2OWpUMXAtSElER3pnM2s1a2JJMGFhMVhkMGRjQ1dqcW9XbEpHb1FzMGFNejF3WFBXdWZsWWN3NUx3ajQ0cHd1YXQ1bTdDd1FtTUd3?oc=5",
+          "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker - Pitchfork",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHZqOGczbEFwaXUtdWd3V3dadE1Sdk5FNG8zdFV3bmkzQWxUVkxXMGtyZnE5akJGbWVKUER3UWwydjdqVm5CS3lzUmwtTlQzQnZqdzl0OE53Z2FFWkxYREwtcy1UWC0xbjVZMmdURjNwWVJoMVBwMjNJNVZyVFVuNXlMMGl0U2dtb2hRRnNuYlkwNk93OWZNSGxvNA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 03:45:00 GMT"
+          "published": "Fri, 18 Dec 2026 14:16:17 GMT"
         },
         {
-          "title": "Justin Timberlake reveals he was sexually abused as a three-year-old - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHNKNE56RU9VYUE1ckZuNkNicmMtYy16bWRjRElMXzYxZlhURTlFcEo0cHVmMW11M1ZMVktFb1ZnOEF0b3cyYnFZcDhmQWY3YzRhT3NIS2VoMW5SNTlpaFVENkxDdkwzb0lGcGhYVGV2aTRTTEx4S2NRVkVMZDdjQmNkd1hORjZDWWxPblpxbHViMXJyWmNZeHd5c1J3bGRNc3hPSUUzTnIyRlNGQUhBTjl1NFROMmlXNUVOREFrU252U0E?oc=5",
+          "title": "Justin Timberlake doc director responds to backlash that singer is a ‘narcissist’ - Entertainment Weekly",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWtCN1VfQmd4MzNNNVkxckRISlVNWnk3VFlNb2o4ZHRucDB4Y3dTTlZESUpoQ2lCM2JGVFJ6TWtxSy1ZTVVGajVWWk9xeFRtT3RVeUktejN1RTRXRVU1TG42TDk5YjNlUHNUQzdWdXNUYndYWUdtaDhNQ0JuZjN6eA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:45:00 GMT"
+          "published": "Fri, 18 Dec 2026 14:11:55 GMT"
         }
       ]
     },
@@ -325,315 +363,307 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ - Variety",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlVFVjlLeTc4NVNWcWlWMnpuM1VhT0dXTG04Q2pGa01lem1qdEZQc0NJRjh5NmdQRmxUWG90Nmc4Q1dYVTJJdS0xNDN1OXRkU1JrQ2xNLXE2OWpUMXAtSElER3pnM2s1a2JJMGFhMVhkMGRjQ1dqcW9XbEpHb1FzMGFNejF3WFBXdWZsWWN3NUx3ajQ0cHd1YXQ1bTdDd1FtTUd3?oc=5",
+          "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker - Pitchfork",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHZqOGczbEFwaXUtdWd3V3dadE1Sdk5FNG8zdFV3bmkzQWxUVkxXMGtyZnE5akJGbWVKUER3UWwydjdqVm5CS3lzUmwtTlQzQnZqdzl0OE53Z2FFWkxYREwtcy1UWC0xbjVZMmdURjNwWVJoMVBwMjNJNVZyVFVuNXlMMGl0U2dtb2hRRnNuYlkwNk93OWZNSGxvNA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 03:45:00 GMT"
+          "published": "Fri, 18 Dec 2026 14:16:17 GMT"
         },
         {
-          "title": "Justin Timberlake reveals he was sexually abused as a three-year-old - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHNKNE56RU9VYUE1ckZuNkNicmMtYy16bWRjRElMXzYxZlhURTlFcEo0cHVmMW11M1ZMVktFb1ZnOEF0b3cyYnFZcDhmQWY3YzRhT3NIS2VoMW5SNTlpaFVENkxDdkwzb0lGcGhYVGV2aTRTTEx4S2NRVkVMZDdjQmNkd1hORjZDWWxPblpxbHViMXJyWmNZeHd5c1J3bGRNc3hPSUUzTnIyRlNGQUhBTjl1NFROMmlXNUVOREFrU252U0E?oc=5",
+          "title": "Justin Timberlake doc director responds to backlash that singer is a ‘narcissist’ - Entertainment Weekly",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWtCN1VfQmd4MzNNNVkxckRISlVNWnk3VFlNb2o4ZHRucDB4Y3dTTlZESUpoQ2lCM2JGVFJ6TWtxSy1ZTVVGajVWWk9xeFRtT3RVeUktejN1RTRXRVU1TG42TDk5YjNlUHNUQzdWdXNUYndYWUdtaDhNQ0JuZjN6eA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 08:45:00 GMT"
+          "published": "Fri, 18 Dec 2026 14:11:55 GMT"
         }
       ]
     },
     {
-      "word": "Blanche",
-      "count": 1,
+      "word": "Childhood",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker - Pitchfork",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHZqOGczbEFwaXUtdWd3V3dadE1Sdk5FNG8zdFV3bmkzQWxUVkxXMGtyZnE5akJGbWVKUER3UWwydjdqVm5CS3lzUmwtTlQzQnZqdzl0OE53Z2FFWkxYREwtcy1UWC0xbjVZMmdURjNwWVJoMVBwMjNJNVZyVFVuNXlMMGl0U2dtb2hRRnNuYlkwNk93OWZNSGxvNA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 14:16:17 GMT"
+        },
+        {
+          "title": "California finds cluster of rare childhood bone cancer in Orange county community - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 18:30:00 GMT"
         }
       ]
     },
     {
-      "word": "Interview",
-      "count": 1,
+      "word": "Week",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts - CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHRXSGw3T1o2eTBqYUlFTmVBY2Niekl2b3FLU0FCSVk2Sy1TQ3hEUksxWU9Fd0VWWUZxWFlFbFRtSlM3TDk4RGFubjdsZ1VXUzBOVXh5VnpZRTJFbUlUWHpyZTl2TlhsOVFBMFdSRWUxck9kVlAtS1VIeFBWNEFNZ1ZMTWk5bDg2Wi1Jc1RtdEthajV1SVN6WlBMdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 15:25:15 GMT"
+        },
+        {
+          "title": "Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 19:15:17 GMT"
         }
       ]
     },
     {
-      "word": "DOJ",
-      "count": 1,
+      "word": "CFP",
+      "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Connelly: Breaking down all four CFP first-round games - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2VCN0lJdE9yN2xsVWYyZjk1cFNvdzN0Yjd3LXFYQ19pdUt6RjZsR1RWM3JYbzZoQ09WMTVTUGU4VUxWb2RWOW9EZHBob0gxQ0dsUkRfbGdBTjVRZ1FDa3U0UG0wd29haTZxQkJlZ0RLVEJFU1hfYktPY0lrNWhqVjZkMUF6ZkcyWG5NYzNOYl83Q2RB?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 12:40:00 GMT"
+        },
+        {
+          "title": "Texas Tech's Thomas Castellanos eligible for CFP game against Miami after judge ruling - USA Today",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbXZUQ2VxS3Z3NjRoYkNGem1LT0hGZEFteWVjaFRGcjl4RXE5ZEdCTWZ2MDBiZzNYbUhYNExXcDNHQl80SVU4OXl3ZnVfNVdNN0tlcnZMc29YRzB5SWNYRTNmT3hwMzNiMGdDaVZGTFRIZDl3WjNfTDQ2UFZsQzltYzBDT3FEYnptTDNXUU5rT3RRaHRhbGpkOTFjaW9iWWo3V2lHaDBoWGNzeWFKMFU0WWhuaFVPTGlIc05PTnhyMHRkUkxVaDdnRmQ3MEFSU19sejFn?oc=5",
+          "source": "Google News",
+          "published": "Fri, 18 Dec 2026 05:43:00 GMT"
         }
       ]
     },
     {
-      "word": "Fight",
+      "word": "Prosecutor",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Epstein",
+      "word": "Asks",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Legislation",
+      "word": "Luigi",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 06:13:05 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Defiant",
+      "word": "Mangione",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Lutnick",
+      "word": "Life",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Deflects",
+      "word": "Prison",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison - CNN",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 19:17:22 GMT"
         }
       ]
     },
     {
-      "word": "Blame",
+      "word": "Commentary",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Nvidia",
+      "word": "Chips",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Chip",
+      "word": "Look",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Scandal",
+      "word": "Even",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Fiery",
+      "word": "Worse",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 11:00:00 GMT"
         }
       ]
     },
     {
-      "word": "Senate",
+      "word": "Passes",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Hearing",
+      "word": "Awaited",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 01:41:29 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Mourners",
+      "word": "Farm",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Gather",
+      "word": "Bill",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Funeral",
+      "word": "Delay",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Remember",
+      "word": "Federal",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     },
     {
-      "word": "Chinese",
+      "word": "Cuts",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
           "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Chef",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Fatally",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
-          "source": "Google News",
-          "published": "Fri, 18 Dec 2026 05:01:00 GMT"
+          "published": "Fri, 18 Dec 2026 15:53:15 GMT"
         }
       ]
     }
