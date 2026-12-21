@@ -1,144 +1,131 @@
 {
   "language": "ko",
-  "last_updated": 1797808652.8948934,
+  "last_updated": 1797829445.9808848,
   "count": 40,
   "trends": [
     {
+      "word": "탄핵",
+      "count": 4,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
+        },
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        },
+        {
+          "title": "국민의힘 \"이 대통령이 '탄핵 수괴'‥대법원장 탄핵 철회해야\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jcDFfeEx5QUV3UFRwSHpMUUU2SnRmUXVRalc2bndjYm5xUlphTHdiVXZNaUNWcWRuQ2IxakprRHNMdmV1MFlEZnlPYzhVLS1vb2ZPOXdYNUdTd3BhNTVnUndOc29zcF9vRHBzSDFrdnpqcXJXMkdMWFlB0gF6QVVfeXFMTU5ONGNnSzNvSlExeXF5YUU4d1llMnZQSGU0M0wxUFZncUlFWm9ibDU2VHhBRUhGQ0tWTVdoMFI2eEpWajNKbXZic2o0V1p6OVNCQzVWbURZV3EtUWM5eG0tMFdCdl9lMExKMlVDUGE5Mk01LTR5ejdBRXc?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 01:13:09 GMT"
+        }
+      ]
+    },
+    {
       "word": "대통령",
-      "count": 3,
+      "count": 4,
       "category": "PERSON",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "李대통령, 트럼프 만나 안보 숙제 풀었는데…한국 도착날 지지율 보니 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yeGR6VWRtNDBlTWEtTjFiZXFVczhMUU5LdmJOMkZNRjVTUkI0QVgzclpBSWprNTZ5b21nb3RiVENHaXhnb3NHT3NsTC1nN0NSaWdtd1R3?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Sun, 20 Dec 2026 23:15:23 GMT"
+        },
+        {
+          "title": "닛케이 “이 대통령, 한미 정상회담서 ‘헛스윙’...양국 관계 삐걱거려” - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vcVRxV2JqODQwNndidm52TE9rMGZIVE53RkRTNHgyUVNjT01QWXM5ZUVhcFNJTVRmeU5WM0t4dzJPYkptT2xVWG1BVnFIRzNBb3c?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:34:23 GMT"
+        },
+        {
+          "title": "국민의힘 \"이 대통령이 '탄핵 수괴'‥대법원장 탄핵 철회해야\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jcDFfeEx5QUV3UFRwSHpMUUU2SnRmUXVRalc2bndjYm5xUlphTHdiVXZNaUNWcWRuQ2IxakprRHNMdmV1MFlEZnlPYzhVLS1vb2ZPOXdYNUdTd3BhNTVnUndOc29zcF9vRHBzSDFrdnpqcXJXMkdMWFlB0gF6QVVfeXFMTU5ONGNnSzNvSlExeXF5YUU4d1llMnZQSGU0M0wxUFZncUlFWm9ibDU2VHhBRUhGQ0tWTVdoMFI2eEpWajNKbXZic2o0V1p6OVNCQzVWbURZV3EtUWM5eG0tMFdCdl9lMExKMlVDUGE5Mk01LTR5ejdBRXc?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 01:13:09 GMT"
         },
         {
           "title": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것” - 한겨레",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNEh6ZWwzbTBYNzJiS1FzY3MyeFl6Z1FNMndGRHdzM29kdjhzdTJFSENGdzdfcXpPZDhsamFCY3FBMk1KYkJZelB6cnJZX2NMbjQxQWpsTkR1RFdxYi1rYVozS0ZCU1F6bGc?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 16:28:00 GMT"
-        },
-        {
-          "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 ‘상생고용추진단’ 구성 - JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qenBkdWViR0VVVkpuYmNpdkRHMlZ2UWQtSGo3SllMWlpWTFctY3c2Rko2LVY1cGg4Z1JTNUJ1V0xwRDIzQTlQX2hFclZqNjJ6TTRiQg?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:18:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:46:00 GMT"
         }
       ]
     },
     {
-      "word": "논의",
+      "word": "민주",
       "count": 2,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        },
-        {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "탄핵",
+      "word": "지지율",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
         },
         {
-          "title": "“빠른 탄핵 주장해놓고 정작” “공감능력 결여”…혼돈의 與 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrVy1OYlA1VjExaW9IOWU4bUpTajAzV1BqOHFkZkwxMkFVbjhTSWR0dDRFOURBcnJteTlqVnNZM3BpZjc5WDZDUUx2N0RKQi1jMVZ1blFnTWgyQWM2MGsyQ0pkYTJtc3F0U3hqTldNNk00MEVyamdv0gFmQVVfeXFMUDJYREdLUW5vVXBUV3N0dGhVTi1UUEE4WllFSzNIZGF4U0lfc2swVEt3QnpkZGlWWXBxSXhNZjkyckNQVWJsOG1QRjJXUFlfd2J5dEZ5VmFRSzVoUGdQR2NVZUNEZEln?oc=5",
+          "title": "李대통령, 트럼프 만나 안보 숙제 풀었는데…한국 도착날 지지율 보니 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yeGR6VWRtNDBlTWEtTjFiZXFVczhMUU5LdmJOMkZNRjVTUkI0QVgzclpBSWprNTZ5b21nb3RiVENHaXhnb3NHT3NsTC1nN0NSaWdtd1R3?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 10:25:00 GMT"
+          "published": "Sun, 20 Dec 2026 23:15:23 GMT"
         }
       ]
     },
     {
-      "word": "김민석",
+      "word": "보니",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5",
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 16:28:00 GMT"
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
         },
         {
-          "title": "김민석 “반도체 초과 세수 활용, 국민소득 늘릴 특단 대책 필요” - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JOUpsTVFJTUhybkw4R1pTRkNzWTRaVTFVSE1na1hMal9jb1lVR09UNGpfejBYMkxIcldkbHhSd0V2WkpfcXpTRkw0dzdjbjlQdnp2aVRB?oc=5",
+          "title": "李대통령, 트럼프 만나 안보 숙제 풀었는데…한국 도착날 지지율 보니 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yeGR6VWRtNDBlTWEtTjFiZXFVczhMUU5LdmJOMkZNRjVTUkI0QVgzclpBSWprNTZ5b21nb3RiVENHaXhnb3NHT3NsTC1nN0NSaWdtd1R3?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 08:49:06 GMT"
+          "published": "Sun, 20 Dec 2026 23:15:23 GMT"
         }
       ]
     },
     {
-      "word": "반도체",
+      "word": "폭발",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석 “반도체 초과 세수 활용, 국민소득 늘릴 특단 대책 필요” - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JOUpsTVFJTUhybkw4R1pTRkNzWTRaVTFVSE1na1hMal9jb1lVR09UNGpfejBYMkxIcldkbHhSd0V2WkpfcXpTRkw0dzdjbjlQdnp2aVRB?oc=5",
+          "title": "세르비아, 러시아 개입 의혹 탄약공장 폭발 사고 국제조사 요청 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DX1V3ODFmdi1YZVI4NGQ0STkzQnFIeWZzZzVqWEE4amhVUkd1NS1iWWpxc1dhN0tyeE5SRTQ0ZkhtTDRoRDlyR1BTdTBKR2JnQWFmREFycXd2M2I5U0Y0TmJYSUIyaVk?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 08:49:06 GMT"
+          "published": "Mon, 21 Dec 2026 02:28:00 GMT"
         },
         {
-          "title": "美, 용산 전자상가도 반도체 수출 통제 대상에 올려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSTdpSXJ4aHJCZDZDLXlES2JWT2JvUW5remR3OE4yQ056bUJtQjl2MGtGUGRPTkRHdE9ZVnY1Q0RfaXpKc3lhTHZvbDJ3LW9jVUV3N3VsSExFc3dVM0R5VXM5MDB6UTNiaVhmRjhqY0VoQXhrTFhVT2RPM3VEaWJaM0dnMA?oc=5",
+          "title": "레인저스 김민수 2경기 연속골 폭발, 황희찬도 시즌 2호 골 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbnN1eDZHcnc3VGR1dG1rUHh0d2pHY1p1MnhwLXZZRzJDLVkwVWNOMTBpOW9iWHJLRmRmdzBIUjlTX3ppdXI1eTVaSFkwRXBRUlhla3J4WldnSlIwd2hXU1htNE40NVFsZEVmSGpTM0dQbzN1ckRUWHhqVXVnMXBqaXJzZmUzYUh1ZTdn?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:31:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "공격",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 19:30:00 GMT"
-        },
-        {
-          "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 16:12:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "배후",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 19:30:00 GMT"
-        },
-        {
-          "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGJ1TFBEZkZtUFFzNXdtcnhlMktFX3R6M0NYUWhNc1FrR3FMTnFkWllpRXNYUGZ0QVBjUnZtVG5LYnlMRVViMDNjY0Z6RlZEdWNhNUNrcU9zNVdCUkQyamkwNmZIQzJpMVM5dTdjQVhmZlJjMGtkWVdKWV9zZ09ScG5lTWlOamdwYk5FMF9FMW1GTjExeFlQZDAxSGxfZw?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:03:00 GMT"
+          "published": "Mon, 21 Dec 2026 00:09:00 GMT"
         }
       ]
     },
@@ -162,216 +149,79 @@
       ]
     },
     {
-      "word": "연장",
+      "word": "내년",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 ‘상생고용추진단’ 구성 - JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qenBkdWViR0VVVkpuYmNpdkRHMlZ2UWQtSGo3SllMWlpWTFctY3c2Rko2LVY1cGg4Z1JTNUJ1V0xwRDIzQTlQX2hFclZqNjJ6TTRiQg?oc=5",
+          "title": "내년 1분기 전기요금 동결‥연료비 조정단가 '+5원' 유지 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nMVBwcmh2bWNKUjBEdjcxX19pVXJOR3VvZVN6TGJyMVVYamtCN1ZFUkYxREd1eUlEQV9sZlZBZFRQaWtXc0MtN1FzQ081TE1UX09kNkhnc011SzZvUFBsVXZyNEMxRTJ1ZjlFNWZtdHRkdUJqZlHSAXZBVV95cUxNeHgwUHk4YnFHREpmWTVpMEJaUkdmWVBxVVpuMHY3dllmWElKZWNnMHpTLWd3VXBaR2p5ckRYT2FDRUlyZklOUmlzVEZjQVRvdVZyS2Q1OHZDS3BoaXg2ZzNhQ3NmYWRLZWdmaGNDUWMtb2Y5Sm5R?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:18:00 GMT"
+          "published": "Mon, 21 Dec 2026 00:23:52 GMT"
         },
         {
-          "title": "'집값 잡기' 토허제 연장… 전세난 키우나 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OVzlHUWJnSXlqWmtXZEYxdTljZHp5U01XOXFqSFZ0angxYkp0SjJtTzNPQzE1VDh0MWRvTl9Sb0dBM2lnd1RCcWNPMWJNdHYwZVpYSktUVjJ5emJ1QmppeGVkYk4tOGxiRXfSAW9BVV95cUxORmxBdkNsR3NHOUxON1ZKRnJCV3daOXByakV3aVB2eW4xSm1TNGl3dDZHMi1DQXI1V1FtbHE3WHVpOHhWZ2NVOWtXSkx5bDJBSHIxTDlCRVV1OFdaZmRldlVoVUoxbmNWbFZoQ2pyOEU?oc=5",
+          "title": "“공공·민간 통계 모두 꺾였다”…강남부터 떨어진 서울 집값, 내년까지 이어질까 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BTEMwVHlDU2JncU1CM0xDaDBsTWJjRlJxcmtlZThSZTVwNkNWTzktcVNubzZINDdWaGt6M216eklxTzA2bU9tSkNTeWZOSXhCbWhHVQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 19:03:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:49:24 GMT"
         }
       ]
     },
     {
-      "word": "바레인",
+      "word": "강화",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "어벤져스: 둠스데이 공동 연출 조 루소 감독, 바레인 현지 촬영 장면 담긴 영화 개봉 기념해 바레인 방문 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hTnVqWHBZRWxWUVJab0dJd3BGSmluUkdnTDJQSURGOTJmMHk1YU5zczVNSGJOLUt6dzhueGdIUWZOX2ZFcklWRDZVOTc1V19XNGNheTRkRkZwa3htcmx0RDNZcmM?oc=5",
+          "title": "12월 수출 최대부터 증권사 보안 강화까지 이시각 주요뉴스 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqM2RpRlZ3UDkyOVMwWG5TeTFYT1VXelpRcm9ZdDA4bVNkVldzMGhfd0hBWlJ5Q0pBdjFGWmtMTGZzX1A4TmV5OGtnSjlodzNhYlZuelRUQ0pfczJjejdTWDVDb0pvY1A3ZVNqakFVc3PSAXRBVV95cUxQekREQzdvREhVc28wVTFka1YweWd5QWc2SjVicjZya1RoWjJ3dkgzcVJ0ZHdDaHZsUnhETGVoeGV1TU5NZ1ViTWFOM1NlWjE3U014ZTBlTGd4dEpLUW93Z0w0SjE1NFhyRXpieTgxb1lDZ2lBRA?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 20:11:08 GMT"
-        }
-      ]
-    },
-    {
-      "word": "갑상선",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
+          "published": "Mon, 21 Dec 2026 02:49:12 GMT"
+        },
         {
-          "title": "[갑상선 오디세이] 피로·추위·붓기 함께 나타난다면 갑상선 검사 받아봐야 - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ld3ZyTzhoblQwVUNpLXJ3RmRDZmdWaUgzRDhGUl9rUFpKWDRWVmZ0a3N3RVYzVTdydnhuVmVtbjY3Um4wM29kQ2JyYllZUVRQTXZGZGJocjF2clFaUElDeHZSNlRKeG5BM3pKOHotcGhkYU1z?oc=5",
+          "title": "와우 포에버, 성기사·사제·주술사 회복 능력 강화 - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LU28ybG45QnVpTGRyTDNjYnctZ2ZKRmp4YzIzLUEtZmRURXAyajlIWVZUUkNhUmxyYmlJaHRjSTl0c2ItRV9taFNMQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 21:38:02 GMT"
+          "published": "Wed, 16 Dec 2026 21:32:00 GMT"
         }
       ]
     },
     {
-      "word": "한미",
+      "word": "쟁취",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "정상회담",
+      "word": "여권",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "핵잠원자력",
+      "word": "절차대학",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "동력",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "살렸지만안보",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "청구서",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "불어날",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 14:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "대학",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "조희대",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "대법원장",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "규탄",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "물결",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "거리로23일",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
@@ -381,114 +231,283 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UVJMNklCRjdGYlBJU01OWjM1ajVEVXgycy1ONFU0b3cxc2Y1WmhGQUhTN3hqTkMzZ3dZZ0VRdHUwbDZOYzdISk9McjI1M1R2aFBWU3VPS3haQQ?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:11:09 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "탄핵심판",
+      "word": "던진",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "사건",
+      "word": "3가지",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "헌재",
+      "word": "질문",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:47:00 GMT"
         }
       ]
     },
     {
-      "word": "집중",
+      "word": "검은",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
         }
       ]
     },
     {
-      "word": "전국법관회",
+      "word": "넥타",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
         }
       ]
     },
     {
-      "word": "열려",
+      "word": "판사",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5",
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 15:50:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
         }
       ]
     },
     {
-      "word": "지지율",
+      "word": "대법원장",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
         }
       ]
     },
     {
-      "word": "293",
+      "word": "저항",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "검은 넥타이 맨 판사들... 대법원장 탄핵에 저항 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVBtZlhNSnRKRUNxZzU5X3huNGo3NHRsT2s4eGNtNnJ3dHA4QXY1dUx1X1VjRWt6Y2xLUE5mLU9oaUxObDlOX2J2eFRYRFpfNmhod3R0TVktQ3B0OWs2Z1ZwcWI3RXYyVE13T2dXY2ZCT2wyLWlKUklvNUhhODZJdDI2QXVoOUU?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Mon, 21 Dec 2026 01:07:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "혁신당",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "조희대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "전관예우",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "논란",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "자초전관",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "상식",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "대결",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "역풍",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "하락",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "굉장히",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "엄중히",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "보고",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "있어",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'탄핵 역풍'에 지지율 하락?‥靑 \"굉장히 엄중히 보고 있어\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 03:48:42 GMT"
         }
       ]
     },
@@ -498,88 +517,75 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
         }
       ]
     },
     {
-      "word": "최저치호남서",
+      "word": "한준호",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
         }
       ]
     },
     {
-      "word": "14P",
+      "word": "등장하자",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "플래시",
+      "count": 1,
+      "category": "LOCATION",
+      "articles": [
+        {
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "세례정부",
       "count": 1,
       "category": "ORGANIZATION",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
         }
       ]
     },
     {
-      "word": "급락리얼미터",
+      "word": "홍보",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
+          "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
           "source": "Google News",
-          "published": "Sun, 20 Dec 2026 22:51:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "빠른",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“빠른 탄핵 주장해놓고 정작” “공감능력 결여”…혼돈의 與 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrVy1OYlA1VjExaW9IOWU4bUpTajAzV1BqOHFkZkwxMkFVbjhTSWR0dDRFOURBcnJteTlqVnNZM3BpZjc5WDZDUUx2N0RKQi1jMVZ1blFnTWgyQWM2MGsyQ0pkYTJtc3F0U3hqTldNNk00MEVyamdv0gFmQVVfeXFMUDJYREdLUW5vVXBUV3N0dGhVTi1UUEE4WllFSzNIZGF4U0lfc2swVEt3QnpkZGlWWXBxSXhNZjkyckNQVWJsOG1QRjJXUFlfd2J5dEZ5VmFRSzVoUGdQR2NVZUNEZEln?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 10:25:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "주장해놓",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“빠른 탄핵 주장해놓고 정작” “공감능력 결여”…혼돈의 與 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrVy1OYlA1VjExaW9IOWU4bUpTajAzV1BqOHFkZkwxMkFVbjhTSWR0dDRFOURBcnJteTlqVnNZM3BpZjc5WDZDUUx2N0RKQi1jMVZ1blFnTWgyQWM2MGsyQ0pkYTJtc3F0U3hqTldNNk00MEVyamdv0gFmQVVfeXFMUDJYREdLUW5vVXBUV3N0dGhVTi1UUEE4WllFSzNIZGF4U0lfc2swVEt3QnpkZGlWWXBxSXhNZjkyckNQVWJsOG1QRjJXUFlfd2J5dEZ5VmFRSzVoUGdQR2NVZUNEZEln?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 10:25:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "정작",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“빠른 탄핵 주장해놓고 정작” “공감능력 결여”…혼돈의 與 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrVy1OYlA1VjExaW9IOWU4bUpTajAzV1BqOHFkZkwxMkFVbjhTSWR0dDRFOURBcnJteTlqVnNZM3BpZjc5WDZDUUx2N0RKQi1jMVZ1blFnTWgyQWM2MGsyQ0pkYTJtc3F0U3hqTldNNk00MEVyamdv0gFmQVVfeXFMUDJYREdLUW5vVXBUV3N0dGhVTi1UUEE4WllFSzNIZGF4U0lfc2swVEt3QnpkZGlWWXBxSXhNZjkyckNQVWJsOG1QRjJXUFlfd2J5dEZ5VmFRSzVoUGdQR2NVZUNEZEln?oc=5",
-          "source": "Google News",
-          "published": "Sun, 20 Dec 2026 10:25:00 GMT"
+          "published": "Mon, 21 Dec 2026 02:55:00 GMT"
         }
       ]
     }
