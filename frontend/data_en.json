@@ -1,111 +1,49 @@
 {
   "language": "en",
-  "last_updated": 1797966194.1888385,
+  "last_updated": 1797985035.366865,
   "count": 40,
   "trends": [
     {
+      "word": "Iphone",
+      "count": 4,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more - 9to5Mac",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpyNzhndEZ5T1VrelVISEh4djRyd2twbERKRW43M2U1RFNycmJTeVg0WXVDbFNyeV9CMjhwV0ZsZDVJd2IwTVE0aV92RDZrQ2I1aHpHS0dvUEJiblJtbGViOEUxOTk1NFcyVWhiQS00bldPZnlhVUFZbEY2SVpIWXhkNXpvNktGM0pRZEhVS2VyMkp4dFE?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 18:44:00 GMT"
+        },
+        {
+          "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak - Gizmodo",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXZ21YTnhvazhtQ0dzTjI4TkdxQkZKR3NkTEQtWVdUOGstNFFGUmZUMGo3Vm9uRUZvdFBjNTVvRFlZSDkwcGxJSFhDcEpOclI4QWdKY0wyNkhjZlU5Tm9lOFdoWktiVEZDV2ZSbE1aR1RzNU55V2NpWQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 17:30:55 GMT"
+        }
+      ]
+    },
+    {
       "word": "Trump",
-      "count": 7,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
-        },
-        {
-          "title": "Trump bets old laws can contain new AI threats - Axios",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:12:01 GMT"
-        },
-        {
-          "title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio - The Hill",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFYtVTdmeTU0VV93OVlDZHpRQmtNd0Y0UzlCbWVNTEFPN3hCZ0dpdk44VUluVVZvNEwyVC1KNTFzU0ZlS2tZWjdpOXB2Q2JZVDBOZk45enhaM3pLd0NvMTZzR2NrT2pxcUlzeldDU0paQ1RsS1NIb2MtQVU0Rm1OdFhHdldWZ9IBiwFBVV95cUxNNUtIYkl1RnlBMnlMUVFZcXpmSDkyYkhyZ3hoWExmMmJ3c1VuQzVJbDNGUTZEcm94cEY1bmd4eGlacFQ0SnFjNFdnNDV3ZGtaYmNWb0FrTkhDYkUyc29hX3gyVkZDaGxDR1NTYVplYkxMWFVlVXhWQmxWbGdlUGpZUzN0WFlCajlHazJJ?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 12:16:03 GMT"
-        },
-        {
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 16:53:23 GMT"
-        },
-        {
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNaS0NHYnFkUUZQOTJRV1ZZSWZuMVVJUjB1R2VXWUpyM0hLR3UzYUlBTWY2dWpKMXpfSjBQTFc0ajhkYzQ4SmJ4a0hfaWN6MlBUemYtUE1rUDBXR3h3V0RhR2RjM0dDNWlGQzhqRXlRWEtzRmUwMEFNMktSNm1ucndVX1BTQloyU2Jtclh4MVQ5dWlmbVVjT3BwVFkzS1RETnRYMWVDM1pkOWNfaGFPdmJNV3RaQnZRYTJTR3NpWlRNUQ?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:20:26 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Power",
       "count": 3,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         },
         {
-          "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say - NPR",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfdWVDOFF5MU8td25rWEUzem5wdWZCM245UEdVeThQYjgtLTJWMl9vdFJlTHRLLUxBSHFOOGFiNXZYdmVaVFVkMVBlMGRrQTVjSEpnSWR5M1pIQW0zSUhya0ptQ09XRlZocGp2eTJfcDNhclFa?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         },
         {
-          "title": "NFL Power Rankings, Week 16: Panthers, Giants enter top 10; Steelers in free fall - NFL.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTjhnTVBZT1NEekRCcGM0bWY2emMzajVpTlBuSU1iX25IWXZuanVwemJkb2JRVUhiSDJ6d0ZrcXI3dk9oSEZYWnlzSTR5R1pGZV92SkJNdTU3c0hxNkZiX19oUkUySFhaWUNPWWNVY0REZl9KcFE?oc=5",
+          "title": "Trump to sign first farm bill since 2018 - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISDVwbmk1d2FmSEVrbFZkYnNxSms4dXRqOXpLYXZIMXh5WnRlNWhxSFYzanBySWxMT1lEQTNDVy13UTdYU1FpR0QwUk5OZ2RFdFRSaC16NTVRdmtXVlhj?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:45:45 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Justin",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Britney Spears Responds to Justin Timberlake’s Telling of Their Abortion Decision: ‘It Wasn’t to Shame Justin’ - TODAY.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXF4NTIxckdmNkZYTzB1YThGXzJJc19heWhnSWs0elVyMzBrR0tUekF4ZTVXRFJOUl9Ib20zdHU1d1BkTGFuWURXdzI3dWdpcmdFcjV4ZXpnNXc3Sy1LckJMMnN3cmh6Z3EyVmszQWozQ1VBNkNUMHU1WW5oTjdNU1lPekxXU19QUzFGcjZzeFRCTFRobDJJeWFhMDYxYjRGdjlLZTdfcE0?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 13:38:23 GMT"
-        },
-        {
-          "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups - NBC Sports",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1FlSmFpblZ3WlNuME9BVjNVUUFVN1JxNVBRWFdZSlVMM280Y2dneUVqVXJmYXJpeGQ4b3E3V2ZqUGlSSFA4OGc4bGFtWktZdHZRRzExVi04eGhPZFc5MXFUeXByaDQxcXp3X2J4bFgteVJkZ3d5RE0tZDA1MlhkVjBXYzdWeXdSeFA5aHFJZmZXUXF0QnBieTRlU3FhUGhJODFjS2JJcmdpNlBSaWw4bkRrZFZXbnVfbTlqVEZlQU1hbjh0OTdncF9pNHJVYXlvOVlMUnhKbFhkRk9zazdxbjhvWTFQUQ?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 13:11:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "House",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
-        },
-        {
-          "title": "Boebert launches Cameo account after House resignation - The Hill",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFRwMVk5Y2UzaUtiZmF5TExwRFduTVhhelh4OGRMazJjS1diazdUa2IxX19NYXo1NHdodjdSMDhLUkxuLTJvM3hrSF9uQi1yRWlCb29ZZ1l3WW5XRHNSQTV6ZXR2VV9TRm9LVG5iZUludWI3RWl4QkdVQVJSSlQ2VU9fMlZDa2ZMODVla25DT0IxT3pJRGdZVNIBngFBVV95cUxQQlotLWtCRUhPcm9QeGhIT0EyNk1WeWh0bmRsX0htbV9nZERUcGRZS1d2TGlXcHkxajZoNDRqQkJPLU5QQjdzUzF3aFl3c0NabFI2T3R6SjVlWERHWDNuaG1jcDNOUFZ1a2lFWUhlTnBna3NsX3VfRURvbDN3Sm9VWk9zU2xoNXVmSEpnRjBLa2g0ZkRaamFuc1hlMVRGdw?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 12:47:00 GMT"
+          "published": "Tue, 22 Dec 2026 21:00:00 GMT"
         }
       ]
     },
@@ -115,130 +53,48 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         },
         {
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+          "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 16:53:23 GMT"
+          "published": "Tue, 22 Dec 2026 21:17:10 GMT"
         }
       ]
     },
     {
-      "word": "Congress",
+      "word": "Face",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say - NPR",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfdWVDOFF5MU8td25rWEUzem5wdWZCM245UEdVeThQYjgtLTJWMl9vdFJlTHRLLUxBSHFOOGFiNXZYdmVaVFVkMVBlMGRrQTVjSEpnSWR5M1pIQW0zSUhya0ptQ09XRlZocGp2eTJfcDNhclFa?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNaS0NHYnFkUUZQOTJRV1ZZSWZuMVVJUjB1R2VXWUpyM0hLR3UzYUlBTWY2dWpKMXpfSjBQTFc0ajhkYzQ4SmJ4a0hfaWN6MlBUemYtUE1rUDBXR3h3V0RhR2RjM0dDNWlGQzhqRXlRWEtzRmUwMEFNMktSNm1ucndVX1BTQloyU2Jtclh4MVQ5dWlmbVVjT3BwVFkzS1RETnRYMWVDM1pkOWNfaGFPdmJNV3RaQnZRYTJTR3NpWlRNUQ?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:20:26 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Israel",
+      "word": "Winter",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
+          "title": "Winter storm warnings Tuesday night through Thursday morning - MPR News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNENRaWx5dW50MkFwTVNHU2Y5RGFNNFYyaVpkbmxNbjRJX0dYWDJLWWJXTHdxX2wyWHhidjNXX0hULWxTTWNIem9mWVRMSGtXRG1ya0x5UTktbDM5YUliY3EzdFVESFlsMFFkM3plWmFSbW12WFZ1dlE0bVRFYUl3eWJkZnQ1Q3A1SVctZGh0M2FkVmNXWXVKWTJtQm03Q3NDYzFJ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 12:16:03 GMT"
+          "published": "Tue, 22 Dec 2026 11:47:00 GMT"
         },
         {
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+          "title": "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMEs2VU9fOUdBUC1GX3VqY0RMRkt6ZXFCNmdoUWhtdWdEZ05mMl9BVmFpQWNPdVR2dE4xMTJKelQtVUwtSkhsOEFmUFVhaFFlVm1Jb0tVRXhGZ3VuQ3hUVU9Mb2pDWUhLT0pIcms1cEJCMURpNkxaYUtJVWIzTkJzTmxn?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 16:53:23 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Eisenkot",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 12:16:03 GMT"
-        },
-        {
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 16:53:23 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Meet",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 12:16:03 GMT"
-        },
-        {
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 16:53:23 GMT"
-        }
-      ]
-    },
-    {
-      "word": "China",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China - Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNaS0NHYnFkUUZQOTJRV1ZZSWZuMVVJUjB1R2VXWUpyM0hLR3UzYUlBTWY2dWpKMXpfSjBQTFc0ajhkYzQ4SmJ4a0hfaWN6MlBUemYtUE1rUDBXR3h3V0RhR2RjM0dDNWlGQzhqRXlRWEtzRmUwMEFNMktSNm1ucndVX1BTQloyU2Jtclh4MVQ5dWlmbVVjT3BwVFkzS1RETnRYMWVDM1pkOWNfaGFPdmJNV3RaQnZRYTJTR3NpWlRNUQ?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:20:26 GMT"
-        },
-        {
-          "title": "What to Know About the Mysterious New Coronavirus Cases in China - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:23:43 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Review",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Ozlo Sleepbuds 2 Review: Possibly The Most Comfortable Way To Wear Headphones At Night - Engadget",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMlI2QzFScUxfT0Q1bHVuTko1LVN0MlVuTDJENmJ6TWJ3Q2lvdmVDcEQ5SUhEQmFwMm1RRDMwTnJhSjdNUXJLVjRWWmpJaG55eDVfSnRjSW1Yb3RzTkdEb3lld1BVMDhB?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 13:00:00 GMT"
-        },
-        {
-          "title": "‘Jumanji: Open Road’ Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That’s More Like a Dead End - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM08yX2M5cVBkQ0hjUXlpNWhwYmxQc1VPX3VFREN4VE9Cay1hVVd3ZkxmX2t1YWdqSk9yVFZ4alo0M2U0Wmc1SFFYekNFRjFGVE9SN2wwQXpoODd2WGFNWEx4bnY4UWVraUZsQjctOEkxbzJMcHB4SnVSSHJWMS13ZVZWcFVlMldiUFhuTnVxRlpveXhzM1lSRmZDVFVkWGhoZ1k3b3JSQzlHSGxtbGJibW5ISlFxRnht?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:00:33 GMT"
+          "published": "Tue, 22 Dec 2026 18:22:01 GMT"
         }
       ]
     },
@@ -248,10 +104,10 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Ozlo Sleepbuds 2 Review: Possibly The Most Comfortable Way To Wear Headphones At Night - Engadget",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMlI2QzFScUxfT0Q1bHVuTko1LVN0MlVuTDJENmJ6TWJ3Q2lvdmVDcEQ5SUhEQmFwMm1RRDMwTnJhSjdNUXJLVjRWWmpJaG55eDVfSnRjSW1Yb3RzTkdEb3lld1BVMDhB?oc=5",
+          "title": "Winter storm warnings Tuesday night through Thursday morning - MPR News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNENRaWx5dW50MkFwTVNHU2Y5RGFNNFYyaVpkbmxNbjRJX0dYWDJLWWJXTHdxX2wyWHhidjNXX0hULWxTTWNIem9mWVRMSGtXRG1ya0x5UTktbDM5YUliY3EzdFVESFlsMFFkM3plWmFSbW12WFZ1dlE0bVRFYUl3eWJkZnQ1Q3A1SVctZGh0M2FkVmNXWXVKWTJtQm03Q3NDYzFJ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 13:00:00 GMT"
+          "published": "Tue, 22 Dec 2026 11:47:00 GMT"
         },
         {
           "title": "The Biggest Supermoon in Nearly 9 Years Will Light Up the Night Before Christmas - Gizmodo",
@@ -262,111 +118,294 @@
       ]
     },
     {
-      "word": "Oled",
+      "word": "Judge",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "ASUS Introduces Next-Gen OLED Displays With Up To 1,800 Nits Of Peak Brightness On Upcoming ROG Swift OLED PG32UCDN And XG32UCDMG 4K Models - Wccftech",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUVaM0dISFk3V2xfeUFpbjhFS2xoQjRfMUp3WG9LMFhLRVBZUzAybkYwbWFqOTdUNWVHWHlKWTJPWm9oOUNBLXJvQ01LTGtxcURQVUFKekwzNlhaSl9DUTZvTjlyNk1wRnZnTFFSdWtuSEdpYmlqWmZPdy1QWGE3NC0yLUE3VWRoMGlPakJTRdIBlAFBVV95cUxPM3pCSEx3TXNZWU1PUGthYlFKQjRUZHpzSFhELVBxUXVQM1JGRFpsZmM3Uk5Dal9wSm9ia2d3RTZabG43VjZfY2pkblFvWmw1UEdrZ1V4eFJta1J5dXR0VlhxWk9CQklMM1J5RkgxZWNkM29nVXg4Z1dVZ25ic3ozMW1jMVNLdEJGLWdiTS02RzJDdy1L?oc=5",
+          "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge - PBS",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFowUkI1d3hVVXpJSmVDQ1BWaExFdUk5dkljWlNXY3MyTURQdFEwUDlaWmt6VllhZmhOZUNxQUhyUEVvZFNfQUNha04zODRqOXF5TFJhU1RXSWJsc3A5b0ZXQmNUTkp6UnBCSnBpc0d1ajI0QXh4MnFrNVdmVjkzNl9XS2hSbVBoN1JudjRmMG54eElhN1VZdi1wamp4Rjhod1FUOHpUcGpaalNxUk5kMjZLbw?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 09:57:59 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Kevin",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "‘Jumanji: Open Road’ Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That’s More Like a Dead End - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM08yX2M5cVBkQ0hjUXlpNWhwYmxQc1VPX3VFREN4VE9Cay1hVVd3ZkxmX2t1YWdqSk9yVFZ4alo0M2U0Wmc1SFFYekNFRjFGVE9SN2wwQXpoODd2WGFNWEx4bnY4UWVraUZsQjctOEkxbzJMcHB4SnVSSHJWMS13ZVZWcFVlMldiUFhuTnVxRlpveXhzM1lSRmZDVFVkWGhoZ1k3b3JSQzlHSGxtbGJibW5ISlFxRnht?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:00:33 GMT"
+          "published": "Tue, 22 Dec 2026 18:55:31 GMT"
         },
         {
-          "title": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league - The Athletic - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWVVVVJtSXFVOXRPRkJ1Ql82N1l3NlRSSlQ4R0Z4MDFHTXlVNG1fb1MzRVpnY2loMkpUYUgySkRVSDBTdXNuTFh5aFVlZ2tyb0ltNVF0dE5ZeC15bTNtTnI3SFBtaTZKNnRvV2JlZGJGdThFNm1UTUs3YzRBYjlIQ2Q4RkszUmVLN1RKdU1hYUMzTTNK?oc=5",
+          "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWpMeW9CMTNVQlVoX09JQVZnbWJiYWlBTU94Z3BydE5wMk9iN1lxUTh6d3NNeGVlT3REZ3lQUEVxMVJsdXg5c2tzWDRsR19kQS05UklmR0U2RnJacVZmTXFmTkZzMkkwM0hHdGg4ZjllQmtyVTdWUHhkTkFnc1luRjNZTmtNdDdCM0Zid3F3OUdMZzNvVVF1T19raHFNMGVmZ3VFWktTbXVPdGM?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:56:00 GMT"
+          "published": "Tue, 22 Dec 2026 13:26:38 GMT"
         }
       ]
     },
     {
-      "word": "NFL",
+      "word": "Arrested",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "NFL Power Rankings, Week 16: Panthers, Giants enter top 10; Steelers in free fall - NFL.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTjhnTVBZT1NEekRCcGM0bWY2emMzajVpTlBuSU1iX25IWXZuanVwemJkb2JRVUhiSDJ6d0ZrcXI3dk9oSEZYWnlzSTR5R1pGZV92SkJNdTU3c0hxNkZiX19oUkUySFhaWUNPWWNVY0REZl9KcFE?oc=5",
+          "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge - PBS",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFowUkI1d3hVVXpJSmVDQ1BWaExFdUk5dkljWlNXY3MyTURQdFEwUDlaWmt6VllhZmhOZUNxQUhyUEVvZFNfQUNha04zODRqOXF5TFJhU1RXSWJsc3A5b0ZXQmNUTkp6UnBCSnBpc0d1ajI0QXh4MnFrNVdmVjkzNl9XS2hSbVBoN1JudjRmMG54eElhN1VZdi1wamp4Rjhod1FUOHpUcGpaalNxUk5kMjZLbw?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:45:45 GMT"
+          "published": "Tue, 22 Dec 2026 18:55:31 GMT"
         },
         {
-          "title": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions - ESPN",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUFfb2JyOFJpa0lWMk83QzZCOW1pa0Rmd2ZvREdUcVc1czYwbkpPZGFYT18zQjNBQVlhcndTOW5md3pOOFZaNVRad2JWdmRFOFNjUFYyZW9XcmlJcFRaRWVyRXk2TkU5Ty14WEpjM2tRano5OHVkaXhnUlRJYUxIWE5XWEctS1FTS0dIRjd0QXVwYndUU3ZEN21FQ3Nodw?oc=5",
+          "title": "Bam Margera arrested in Florida - KTLA",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQVJ4RDFralFIbms0dGpjSmFzZHl0WVRsSlZtME5hRzQyMl9GRkZoTTl2QWRLMWlPcng0OGdJSjI3VWVMNnB1TG15QVNzRktBZ2t4UW5MWjZkMGRDejE3QTV5OUpMVVZKQzA0YU9HOGTSAXZBVV95cUxNaGFDdWlxcDFhbTJET2lsa0FFUGttdlRtRXF6X096SEJ3UTFaZF9qNXFMdXBYVjBBT2tmSWtQMnlfWHRHUVJnWlZhUjJBelo1X1g0VzlfamlyTFJXUUxycmRRNk9KcVpsNEwtc2ljTTFCb1NkSXdn?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:00:00 GMT"
+          "published": "Tue, 22 Dec 2026 22:15:06 GMT"
         }
       ]
     },
     {
-      "word": "Week",
+      "word": "Plan",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "NFL Power Rankings, Week 16: Panthers, Giants enter top 10; Steelers in free fall - NFL.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTjhnTVBZT1NEekRCcGM0bWY2emMzajVpTlBuSU1iX25IWXZuanVwemJkb2JRVUhiSDJ6d0ZrcXI3dk9oSEZYWnlzSTR5R1pGZV92SkJNdTU3c0hxNkZiX19oUkUySFhaWUNPWWNVY0REZl9KcFE?oc=5",
+          "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW0tM3hhV1lYX0lDbzBlYlY1OHdfckJ4UExiX1h0QlFaVnc5ejlHNWRoVWFQWjVnUFR1bFM2NmFlV2RudXh6UWhVLUNrTVUxblpKc29MTW1Bc09OVlRGOXFWS2NEWElGWTJ0RG9uT3RMQV8xNHl1c0ZSOW5mZF9lejdB?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:45:45 GMT"
+          "published": "Tue, 22 Dec 2026 21:15:00 GMT"
         },
         {
-          "title": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions - ESPN",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUFfb2JyOFJpa0lWMk83QzZCOW1pa0Rmd2ZvREdUcVc1czYwbkpPZGFYT18zQjNBQVlhcndTOW5md3pOOFZaNVRad2JWdmRFOFNjUFYyZW9XcmlJcFRaRWVyRXk2TkU5Ty14WEpjM2tRano5OHVkaXhnUlRJYUxIWE5XWEctS1FTS0dIRjd0QXVwYndUU3ZEN21FQ3Nodw?oc=5",
+          "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back. - Axios",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuaTlTMEhEbGFQa1I3Wm1RbGF0bVVRNE5VUFhsNGdzb082QmlLRk9PWjdscGd2Zmw5M0FteUlKRktWOHN6V2QxZEtCM2FkZF9SZGRUeVhYWm8xakp6Sk14WTNtdllzcFZOdng1cUNibXNmbFdNSk9B?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:00:00 GMT"
+          "published": "Tue, 22 Dec 2026 19:30:15 GMT"
         }
       ]
     },
     {
-      "word": "Library",
+      "word": "Land",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW0tM3hhV1lYX0lDbzBlYlY1OHdfckJ4UExiX1h0QlFaVnc5ejlHNWRoVWFQWjVnUFR1bFM2NmFlV2RudXh6UWhVLUNrTVUxblpKc29MTW1Bc09OVlRGOXFWS2NEWElGWTJ0RG9uT3RMQV8xNHl1c0ZSOW5mZF9lejdB?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 21:15:00 GMT"
+        },
+        {
+          "title": "Private companies will land astronauts on the Moon. But who’s calling the shots? - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk9qazlTeFI0SUlfQ1lxNDlOcDJabXIySnFsQVI0cS1mV1YzcGt3UjMtdXFxdEJOSURieUZ4RWJ0NUIyMmFkbk5Fc3U0ZlZDaXEwRncwSWdCTTk5VHBzOEdvTzZDajJjSVp4RnJhQ1YxU3RGMUR6bDdVS0lRMnBzZV9aTG44eFhQdklFdmtQTERLTVB3eV9oYWQzN2gtcW13SFMyQlFEbncyd2MwODV3c3VDV0xUdGc?oc=5",
+          "source": "Google News",
+          "published": "Mon, 21 Dec 2026 19:11:18 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Working",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "The electoral weakness Buttigieg is working to shore up - Politico",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3RPYTR2TXNSdXA5WWJPSjdTWlhZUHYzcjl5QmRiWFFPQ0dTRUZwblpSdXZXTTJ3aWxzYXZrX1R1ZTU4TWt2UVFXbjEtUWtKR1pmQ3BsWmctRXlOQ1FhendTRHNTbFAwZUdGYVptOUs3TnFXbnpYSmJoSmhud0VBMnFCOEo2dGxZQTVjajRhU0tvejg?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:19:00 GMT"
+        },
+        {
+          "title": "NASA Working to Fix Cooling System Issue on the ISS - Gizmodo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWMwZlNscW9iZTZTTkpMXzFiN2pXNU03RnZVS3ktZDlaa1g1aGhHSEpmVk5RSUVKTkg5dXk4eGZuYVlLRTFwaU1tVlotaDEwNzBNWGRiTG4zSzRKNy1FUEhCNlpWcHVOT1ItWXlNWGtyNFVwQy0yYmNKWHh1d2VkVmQ4dTJuWHFKUTBjMklZNEZRbEdhTEFkTHlleER2YWJHQXd3X1pB?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 16:10:54 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Ukraine",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Ukraine claims first successful use of its own ballistic missile - dw.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 20:45:00 GMT"
+        },
+        {
+          "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’ - POLITICO.eu",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 16:55:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Issues",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWpMeW9CMTNVQlVoX09JQVZnbWJiYWlBTU94Z3BydE5wMk9iN1lxUTh6d3NNeGVlT3REZ3lQUEVxMVJsdXg5c2tzWDRsR19kQS05UklmR0U2RnJacVZmTXFmTkZzMkkwM0hHdGg4ZjllQmtyVTdWUHhkTkFnc1luRjNZTmtNdDdCM0Zid3F3OUdMZzNvVVF1T19raHFNMGVmZ3VFWktTbXVPdGM?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 13:26:38 GMT"
+        },
+        {
+          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 21:11:10 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Export",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 22:56:00 GMT"
+        },
+        {
+          "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 21:15:11 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Live",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "SpaceX to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch live - Space",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BFVXA4VkoxNUJXcWswdXhwcTNFZ2Y1bUVTbS13djBXd2hZcWZfQjlFZTEyTjBHbjBhVWQ0MVNkVXZqZzA1dUVySVY3RG8tNEtZdk1JSW9WdFJndlRPbHJyT2hlVzVub2NwQU1QM1JoTVAxaGFqcWpqcmhSb2dJQ0hndGdhMXJZZDRhSldldjVkTXBOYTdlU1hKeDFnWjNtV0hLZC1FaDlzaTdHVGJqREUwbGJ3Nk9IVzB3QmppZWpBMHlCVElJSg?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 20:45:15 GMT"
+        },
+        {
+          "title": "Live-action Legend of Zelda gets first trailer - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTNiSnhRQTFBNnQwR3FtNndYQ25fUkZTUkZ0SnctMjg3M1JseGNfWEVpQWtSUzZWV3QzNEpRUk1QaUpJYkotWHQ4dVZHUTBFcEtNNHgxS1phQWk3YVRfb29Kb1NFRFdzSWRGV3ZVUWo4SkFjVGRWZ1FZMDZDQUg0Ukx2VEFONWNGWGR2ZlZiWHY?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:30:18 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Issue",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:22:00 GMT"
+        },
+        {
+          "title": "NASA Working to Fix Cooling System Issue on the ISS - Gizmodo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWMwZlNscW9iZTZTTkpMXzFiN2pXNU03RnZVS3ktZDlaa1g1aGhHSEpmVk5RSUVKTkg5dXk4eGZuYVlLRTFwaU1tVlotaDEwNzBNWGRiTG4zSzRKNy1FUEhCNlpWcHVOT1ItWXlNWGtyNFVwQy0yYmNKWHh1d2VkVmQ4dTJuWHFKUTBjMklZNEZRbEdhTEFkTHlleER2YWJHQXd3X1pB?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 16:10:54 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Legend",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Live-action Legend of Zelda gets first trailer - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTNiSnhRQTFBNnQwR3FtNndYQ25fUkZTUkZ0SnctMjg3M1JseGNfWEVpQWtSUzZWV3QzNEpRUk1QaUpJYkotWHQ4dVZHUTBFcEtNNHgxS1phQWk3YVRfb29Kb1NFRFdzSWRGV3ZVUWo4SkFjVGRWZ1FZMDZDQUg0Ukx2VEFONWNGWGR2ZlZiWHY?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:30:18 GMT"
+        },
+        {
+          "title": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend' - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVDJ3cVJ4Z09zbTIyazU2UGFlZ2dQclJsN1BqUnRuckRfbzRiSVA3WExhUlpNZC1UeE1CZFJ1aTZWY3lSNjhnNWJEVHl2WFpUZzJnLUl6cWVNNjZ5Q1JwdWdkMEV3MkVKZkZmb3QtN1VvNjNLNERQVk5EUVZmY1VKX2J4Z1U1azNkTFZkbXRkVVZFUWN3dWlINjZZRVdNUQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 17:55:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Measles",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back. - Axios",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuaTlTMEhEbGFQa1I3Wm1RbGF0bVVRNE5VUFhsNGdzb082QmlLRk9PWjdscGd2Zmw5M0FteUlKRktWOHN6V2QxZEtCM2FkZF9SZGRUeVhYWm8xakp6Sk14WTNtdllzcFZOdng1cUNibXNmbFdNSk9B?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:30:15 GMT"
+        },
+        {
+          "title": "Health officials identify Ankeny, Altoona locations where you may have been exposed to measles - KCCI",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1pCRG1wOWQ4ZWZNbzRQa3liSDFoUUhuY2Zuc24zSndLRHB4alJ6RjE1Q3c2TXVxMGxqazJXT2tfMEMwTFV2T0I5azBJLTE0cFlFMlVkeUVKNmRUR1hRTlJ1dmFTUFlvSW1xeFpoQnhDZTRRV29QRF80ZTFHS29kZWstbXBGRFhwMlBIVE5mUW1scE1ZcHhzekppOWU2QXQ3TmNmUQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 18:56:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "CDC",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back. - Axios",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuaTlTMEhEbGFQa1I3Wm1RbGF0bVVRNE5VUFhsNGdzb082QmlLRk9PWjdscGd2Zmw5M0FteUlKRktWOHN6V2QxZEtCM2FkZF9SZGRUeVhYWm8xakp6Sk14WTNtdllzcFZOdng1cUNibXNmbFdNSk9B?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 19:30:15 GMT"
+        },
+        {
+          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 21:11:10 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Health",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 21:11:10 GMT"
+        },
+        {
+          "title": "Health officials identify Ankeny, Altoona locations where you may have been exposed to measles - KCCI",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1pCRG1wOWQ4ZWZNbzRQa3liSDFoUUhuY2Zuc24zSndLRHB4alJ6RjE1Q3c2TXVxMGxqazJXT2tfMEMwTFV2T0I5azBJLTE0cFlFMlVkeUVKNmRUR1hRTlJ1dmFTUFlvSW1xeFpoQnhDZTRRV29QRF80ZTFHS29kZWstbXBGRFhwMlBIVE5mUW1scE1ZcHhzekppOWU2QXQ3TmNmUQ?oc=5",
+          "source": "Google News",
+          "published": "Tue, 22 Dec 2026 18:56:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Administration",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "Foundation",
+      "word": "Sell",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Buying",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
@@ -376,10 +415,10 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
@@ -389,257 +428,218 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "White",
+      "word": "Headquarters",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "Expansion",
+      "word": "Presidential",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "Project",
+      "word": "Library",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWFqY2pIaW5RMTJVbHFpZ1RINVV2NXdxYTBvXy1RQXhTS1o5c0EyZkc4QXhrTjJQNlEzNzlnWEl4QzlmZ0dnMnpWMHFueF9zQ0xkNXlPdTRaS0ZqaDJwRHNoWVg0bkNsSEtCZ2otaW9FQVVxeFRqN0ZQV0M1alJqTmFDSjRmd9IBiwFBVV95cUxPWUVIRXZpUG1PZ2RrOHIyS29NQlBiRjgtRkF4cloxV1ZkWHBpOVJZQUlLcjNIMmdrNWJWREpPc1BmX1dmUmhPZ243dGhkM0JKR21hckNZNU9vUHZjSl9MSGVaMjRha2RGeHFLOGpiT0FwSzNEM1dOWmItX1hkSm9zTldkcnhxLVJrdVpj?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 17:29:48 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "Tens",
+      "word": "Foundation",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 20:44:07 GMT"
         }
       ]
     },
     {
-      "word": "Thousands",
+      "word": "Israel",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Without",
+      "word": "Eisenkot",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Winter",
+      "word": "Meet",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Storms",
+      "word": "Discuss",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Threaten",
+      "word": "Gaza",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Busiest",
+      "word": "Syria",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Travel",
+      "word": "Talks",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 14:03:16 GMT"
+          "published": "Tue, 22 Dec 2026 18:35:00 GMT"
         }
       ]
     },
     {
-      "word": "Senate",
+      "word": "Ramps",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
+          "published": "Tue, 22 Dec 2026 17:45:24 GMT"
         }
       ]
     },
     {
-      "word": "Armed",
+      "word": "Planning",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
+          "published": "Tue, 22 Dec 2026 17:45:24 GMT"
         }
       ]
     },
     {
-      "word": "Services",
+      "word": "Possible",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
+          "published": "Tue, 22 Dec 2026 17:45:24 GMT"
         }
       ]
     },
     {
-      "word": "Interrogate",
+      "word": "Strikes",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
+          "published": "Tue, 22 Dec 2026 17:45:24 GMT"
         }
       ]
     },
     {
-      "word": "Hegseth",
+      "word": "Cuba",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
-        }
-      ]
-    },
-    {
-      "word": "war",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
-        }
-      ]
-    },
-    {
-      "word": "January",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Politico",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 15:11:34 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Stalled",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 13:30:00 GMT"
+          "published": "Tue, 22 Dec 2026 17:45:24 GMT"
         }
       ]
     }
