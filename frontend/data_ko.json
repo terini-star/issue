@@ -1,100 +1,75 @@
 {
   "language": "ko",
-  "last_updated": 1798129015.422255,
+  "last_updated": 1798149262.973138,
   "count": 40,
   "trends": [
+    {
+      "word": "대학생",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+        },
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
     {
       "word": "공공기관",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:22:00 GMT"
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
         },
         {
-          "title": "이 대통령 \"공공기관 독립성, 소재지 따라 결정되는 것 아냐\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsSmtPNzBOeThlSTJYUGo4TW44X3FTbHpqQW9MdUI5Rzg3NHdZR3Z3U2hYNjN3X29Zcm9OS0NlUU03UjdpYno5NVpXcnRNci0tRVVvTWV3QzE4YXZoRHJ4NXI5WHc1WWgzUXI0LUhtTmU2Wk5Qb29tbE1n0gF6QVVfeXFMTTEzNE9qYTRkNEoyS3QtV2hCRFY5cGJ6QlRETGduVDY2TjdBNjJlcjlxSlN0YXEwaS1OMlV2ejVrdVFnOC1fS3BxNElYVkVjTHB4ak5pMXNkNlFtdjR3blRZaThkeDFjbm9nQ09SNXo1bTJoZGFDaEJaZ1E?oc=5",
+          "title": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbmRZU2x1MFhVVHI5RHVKXzdPZEhxZTY3V19qVzhMdWVic19RT0VRWkYtVVFSN2c5SmJEa0FybXpsVUFPbmM2azlqNTN0X01GVWl3aldzOEVTMF93djVPOTBzNTZRTmNsRDdNSkwzTHJJM2Y5X2htNTln?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 05:41:12 GMT"
+          "published": "Thu, 24 Dec 2026 07:53:06 GMT"
         }
       ]
     },
     {
-      "word": "승소",
+      "word": "제주",
       "count": 2,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "배현진, '당원권 1년 정지' 징계 무효 소송서 승소 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lUFlqVzUwaVVOa3MxU01ndlV6b3BnX1g1T2JqREpEQTFPQmc3N0JoNXNFVC14ZjA4UV9HeU9VRUpkeWZ6STBObm9uSnpjZWs0NjNhU1FCSHpEVUhGbElGTkZzX3M?oc=5",
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 01:17:06 GMT"
-        },
-        {
-          "title": "'승소' 은하·신비·엄지, '비비지' 팀명도 그대로 쓴다 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYTWVVbzZrVDAtTUo3cmhaU2xpdThhbnBDSk1LNmFFZEVwTFVzdXFBRmZ3TXZhbWxuMGF6YmxhV0dOeXFaRXBWampHOHZlcDJTUjBIM3Y1RQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 09:59:30 GMT"
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
         }
       ]
     },
     {
-      "word": "트럼프",
+      "word": "아닌",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "트럼프, 쿠바 공습카드 만지작…지도부 암살도 검토 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wbnJtbmZzS0FsVEhERUFCc2JTUUhlTGJBMFhmNkxBMDByWk41Wk1NUmNxZjVuRDVTa04yNFZKOVV6bEVuU190UXBJU2NCUVlIX2VOZ1lOOHVHdlg2TGVOWktfbTJydG8?oc=5",
+          "title": "‘2명 사망’ 대학가 화재…실화 아닌 ‘방화 혐의’ 적용 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iU0QzV3ZQSnBhS3dkNFlIc0JCQTBZMHZPNUpHaVY5b3BJdUlCSmJnOGlhVTRhNEtoa1lhQlJIRldiM0dTRHFhNENIeDZRTHY1T2V0UjJZWnJ0bWVZS2dkOEpXVHJKUnhYenJFUzI1amhUQQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 09:55:00 GMT"
+          "published": "Thu, 24 Dec 2026 04:21:00 GMT"
         },
         {
-          "title": "트럼프 \"이란 공격, 급한 일 아냐\"…이스라엘 새 총리도 신중론 - 노컷뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOFBralhKNkFnQldfY2p3LUQ5UDJvcDlWSzVQSWs1c3RjbTB2MXBYNTlHc1pFOGYtbFVIeHFKemtJTElCek9EdXhvVlFXamV4QlE?oc=5",
+          "title": "설현 연기가 어때서? 송혜교→차승원까지 극찬, '발연기' 아닌 '수혜자' [핫피플] - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWNpWDRwY3FNanJGSXNkLUZMMVp2YWlFYXpJY1RjNThfcEFlbnFwNEQ3OWMwcEduQ2c3WlFCSEtqOWlJSkp6dkhYdFFFUTF3RE5jUDIxQUFNS0hENGNBWEVhUHBDU3Y2RkVONFRHTkN6U3QxZW40aTZETnhlUWhic2JZNDNtQ0RZbWw1aDE5VQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 08:17:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "검토",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "트럼프, 쿠바 공습카드 만지작…지도부 암살도 검토 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wbnJtbmZzS0FsVEhERUFCc2JTUUhlTGJBMFhmNkxBMDByWk41Wk1NUmNxZjVuRDVTa04yNFZKOVV6bEVuU190UXBJU2NCUVlIX2VOZ1lOOHVHdlg2TGVOWktfbTJydG8?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 09:55:00 GMT"
-        },
-        {
-          "title": "전기차·반도체·방산에 다 쓰이는데… 中 희토류 수출 통제 검토에 韓 산업계 ‘전전긍긍’ - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHV3emtpUDlYel9nZ3ZxX01idFZSUUNrT0Y2X3J3OXZSamhGd0t4cXFvSDAzRjFQcFo4Yy1iX0FsZWZoRjdETmp6d1VTZlNmcXZhZENydTJwMnR4Z1Z2SFVOdDZLRW92eHRHTzRxcjJpVXJKTHhGTjU3LXZOMmRHSGZoY0rSAZgBQVVfeXFMUHRoNmFfWXFtYV94b2JVTWp1N05sU3FJT2IwTGJ2RlA4UXI4dUNIWDYyUDhfS0JMdlVNY25vOG83Nng5RFJ4M1F4NXBud2c1N19jWEgzbnBSU2tDT0hMZzZ2SldrNERiNWZzLVlKeS0wNVhQS05nVXo2R290SFdXSzRtZ2piVmZaYnR2ZmtzT1BMUHZwbV9tTTY?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 07:25:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "연속",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "KB부동산 \"2주 연속 조정받는 서울 아파트값…영등포도 꺾여\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxRnpPc0YwdExIQTRLcXZEeEYyVXE1ZUZTOWI5cG9EOEcxcHdFUjdEREtqMkJYNnB1ZWpiSWk4amJGNnVSUWN0Mmp1NlJ6YnJUeWVLVDFPTDVMXzVBcjBZTEJxQnBaLWxvd1ZBeXctSmU?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 06:27:00 GMT"
-        },
-        {
-          "title": "'차세대 에이스' 이나현, 스프린트 선수권 3년 연속 '전 종목 1위' - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHa0diWnJZT2NWdW9QMEltTW14QjdDWjlSNTVVZzNVVGRkSnZIZnc3Z1UzQzg4ZG1MX2ExOHp2enpDZ3o1R2pHRlJNMG1YalJmTm5IR2ZWLVZCTkpVZTAtYjRvcXVleEVOaV9SOUctWVpZNndnVU5B0gF3QVVfeXFMTmF2bm5UX0d6MHdmUjJ1RTFDb0JPcjRWNGpvZDRIQ2xDRTI2blVhY25FWWxpaTVxeUg3Ump2eDZqTjJLUmlQS1h4cXhnUkVRejhVVnNqTlRTQlpsd1o2Ml9kUEVNSHZKUXowcU9uLXZoNEJLRGluRE0?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:29:22 GMT"
+          "published": "Thu, 24 Dec 2026 20:20:00 GMT"
         }
       ]
     },
@@ -105,151 +80,333 @@
       "articles": [
         {
           "title": "[정보] 첫 전설 동료는 에아달린? 동료 선택권부터 원정대 관리까지 - 인벤",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04dkh5cnRJVHJSa3NxNHhFV0ZBZzlPLU94eHN5REE1MkxVbURzT183NWZFWmpDMFF5d3AwcDJTaEZrdnB6ZzBweDFoVVpXRWE5ZkhKUUdiZWlfVVV4VGtFclBOajMxb1dkdlhxMUdyU3N2QQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mc01nRVpaNjEyZzJ1emJ3Wm4tdWRQRHRpT1A5dFptVHBrT1pkeHZMUmRGS2pRcEY2MUN0T0pJdEk1OTRHaXhZT1JvUlpudkotSlVvZW9jS0RYYzZMQjc5S2NpTnc3ZVhuRXZJR0FGZw?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 08:24:03 GMT"
         }
       ]
     },
     {
-      "word": "할까",
+      "word": "3연패",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "스위치 2 샀는데 게임도 다시 사야 할까? 젤다·동물의 숲 등 10종 구입 가이드 - 게임인",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zYmI1azVvWEhiUk1MTjEzZjg5b1AtMTlQVlUtbzRiM3dyTkE3ZW5hdXRvbktXdzM5Yk1HQzZIeXNiZmloNEw4ZEdFRWZLSnRJS1p1VmhPZkJSX040NW1taFFpakFfXzF2Y0E?oc=5",
+          "title": "빙속 간판 이나현, 스프린트 선수권 이변 없는 3연패! - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BS2NoeXpxVXRrNkp0RE9FbUx4UDBHZXJRWXR3ZGsxaFd3eC1BQWFsMUFJa3lrYllBTGdleFVwN0k5djZPTlBsWXY0M0RhdjQzemJFcERCU1gxZ2hpczEyNlF4ZlZBdw?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:39:08 GMT"
+          "published": "Thu, 24 Dec 2026 12:53:00 GMT"
         },
+        {
+          "title": "'데뷔전부터 21점 10R' 에르난데스가 돌아왔다! 정관장, KT 꺾고 3연패 탈출...단독 선두 탈환 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6c0pRZExnVGZ5cUQ4THhpLXNacURRX3IzODNRRXpkaFkyaUFGaHE3WkhwMUxIY0xHMzFBdUkxcTdPcVVBYjlKaWhtUEtkTk5IVmZPYW1PZkhpUkZsZC1BMkFtenRPYzBlWGfSAW9BVV95cUxOLWU5ODgzR2hlem5KenItQ2dLVGVxU0JEa29kY3F4eUZXWHp6RnUxOTJpWHNuSV9WdC1DOUZGSFd4XzJqSkJXS3k1NmNwLW1ra2Z5a2p5T1dXaFhROFZqd0xwamM0YWdEWXdVTDE5NUk?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 20:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "위험",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
         {
           "title": "치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까? - 코메디닷컴",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "낭만",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[낭만의 생물학] 낭만이라는 이름의 '각주' - DongA Science",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12Ymp6VlZUNGFHVVV3TDgwZ01kVHEwZ2Y1VEtvS3lSUXFfdFJELTEyakRCSTZ1a0pYbmRPSjlFdDhocmtiZnZIT3FwMGNUY2NlbmJLcA?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 06:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "연봉",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[영상] 연봉 8억 강소휘 맹활약 “최근 부진했던 이유는…” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92SXpxOU10blpnLXdNVUh4UlA5T2o4QmpYYll2aXNqYndRQTdPaXVaamFlaVVLdWZILVFsVkxiM0NuTDZlQ1BEbF8xcEFOR1pLS0U1emZ1Y0dHTUk?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 03:42:00 GMT"
         },
         {
-          "title": "두산, 투수 곽빈과 내년 연봉 10억원 계약 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fRlBSME5BeXVLaHZwSmdQQll6TkI3dngtdUZDTTg5NjYtMkkwWHJPZ3U2WlFPbVA2a1FWa0JuX2NWdE42Sm01ZWVEdkU1U0dldUlBd0Y5cUN5Z9IBX0FVX3lxTFAtZlliQTZqdEREMTBJWmtnOTNoVFJOdF93dTlxYkxQU2JkS2lKOTk0dlF1SnNHb2dud1NMLXZiOENRTTZzbVlycFhvR3pWY2xybExNSDJMNEJRUXc0b0hF?oc=5",
+          "title": "자유롭게 돌아다니는 동물로부터 광견병이 전염될 위험성을 과소평가하지 마십시오. - Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVc3czJFeV9ScTVCNTU2VGlXQmpnZUZBRktZSU0yM0dXMldyelB2MTY4clBFSHFGMEJ0RVlLdTE4VnhGRHpXVlAySjNSM3BjV2lZODRuemtMUTFnbUJrUDgwUTVqVlpOYWxQOE1JZVhNY1pUVE14dEkzRjRmZjdPVVItRjc4bW9iblFEcUMtcnlRb2k4dVlN?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:29:00 GMT"
+          "published": "Thu, 24 Dec 2026 07:44:09 GMT"
         }
       ]
     },
     {
-      "word": "찬성",
+      "word": "민주당내",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "반대",
+      "word": "의견",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "미워",
+      "word": "경청",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "말자성숙",
+      "word": "목소리김민석",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "광장",
+      "word": "국면",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "외신",
+      "word": "바뀔",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         }
       ]
     },
     {
-      "word": "주목",
+      "word": "뉴스분석진영",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "문법",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "빗겨선",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "민주",
+      "count": 1,
+      "category": "LOCATION",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "외친",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "86세대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "민주주",
+      "count": 1,
+      "category": "LOCATION",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "되물",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "홀대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+        }
+      ]
+    },
+    {
+      "word": "논란",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+        }
+      ]
+    },
+    {
+      "word": "발전",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+        }
+      ]
+    },
+    {
+      "word": "출범",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+        }
+      ]
+    },
+    {
+      "word": "멀어지",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "민심대통령",
+      "count": 1,
+      "category": "PERSON",
+      "articles": [
+        {
+          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "위태로운",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "침묵",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
         }
       ]
     },
@@ -332,236 +489,67 @@
       ]
     },
     {
-      "word": "민주당내",
+      "word": "1차",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
         }
       ]
     },
     {
-      "word": "대학생",
+      "word": "청사",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
         }
       ]
     },
     {
-      "word": "의견",
+      "word": "제때",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
         }
       ]
     },
     {
-      "word": "경청",
+      "word": "팔려",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
         }
       ]
     },
     {
-      "word": "목소리김민석",
+      "word": "16곳",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "국면",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "바뀔",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "여당서",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:22:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "군사작전하듯",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:22:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "밀어붙여선",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:22:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "멀어지",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:13:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "민심대통령",
-      "count": 1,
-      "category": "PERSON",
-      "articles": [
-        {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:13:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위태로운",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:13:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "침묵",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:13:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "휴전",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLTNuWUh3QlNBWWNKUzZ3WkhhcmxveURQZGczX3BlTm92VzhTYUNNWEZYZ0ZSMHN0UmJnY2lRdl8wUV8zTFJRQ1IwenZ1NzctZEZDV2RGZGttcHhUckNXckJfUDF2elVJUUhyY3ln?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "날아",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLTNuWUh3QlNBWWNKUzZ3WkhhcmxveURQZGczX3BlTm92VzhTYUNNWEZYZ0ZSMHN0UmJnY2lRdl8wUV8zTFJRQ1IwenZ1NzctZEZDV2RGZGttcHhUckNXckJfUDF2elVJUUhyY3ln?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "미사일성탄절",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLTNuWUh3QlNBWWNKUzZ3WkhhcmxveURQZGczX3BlTm92VzhTYUNNWEZYZ0ZSMHN0UmJnY2lRdl8wUV8zTFJRQ1IwenZ1NzctZEZDV2RGZGttcHhUckNXckJfUDF2elVJUUhyY3ln?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "앞두",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLTNuWUh3QlNBWWNKUzZ3WkhhcmxveURQZGczX3BlTm92VzhTYUNNWEZYZ0ZSMHN0UmJnY2lRdl8wUV8zTFJRQ1IwenZ1NzctZEZDV2RGZGttcHhUckNXckJfUDF2elVJUUhyY3ln?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:21:00 GMT"
+          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
         }
       ]
     }
