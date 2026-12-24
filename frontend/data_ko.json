@@ -1,197 +1,450 @@
 {
   "language": "ko",
-  "last_updated": 1798037275.222896,
+  "last_updated": 1798075037.7444186,
   "count": 40,
   "trends": [
     {
+      "word": "트럼프",
+      "count": 3,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXYzOVZiN2RyWG1oc0R6cjlHSFdoMFgxX3p3OUNxc2pQbnZUTWk0eERtUng4cEczaU1yVWdWcnluUWRSSXRTcG1TWWtST29RWmoyaS1EWWswQXoyUm43T3hOLWZ2QXczMnFUbldwNkwwcFZ0MzRyb1dyUzUtYkF0VmFB?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 23:55:00 GMT"
+        },
+        {
+          "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWGZNYVVUdUZfVlUwUUUtM19uR1dISlJRTXdRMUdGYU4xY1ExOWpSdkVBcWdMNlQ4LTUwM2pWVmV4WUJNSXA3NS11Z2tSclNNQm0wSWhnOW9pZ0HSAWBBVV95cUxNdU9wN2p0UlZqZHZ2VDlvTlhWTDdNNHVOeEFmalFfUUk5Snp2NDlIN3BqWW1jazhsVlhXY1hJbWFyR0VueXBad0x6VlVjaUdWNldmanNFV3AwTENyN19ENkI?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 22:46:35 GMT"
+        },
+        {
+          "title": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZnpmcV9aQld4bzVjV18ycldYZmJTNnZBendkaHpydUwyUzZRNlRldUFVR3RYYnpZYmxrSHpaOTg1UllMWnRBem1Ya0hGeEFMZnFaNzZQSWZSZFU?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 21:21:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "의혹",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
+        },
+        {
+          "title": "[속보]노태악 전 중앙선관위원장, 묵묵부답 특검 출석···외유성 출장 의혹 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YNTVhWm0tR1ZKNVhRaDZ4Ymg5dUc5RFN2ZlRGRUJybFQ0WlBUOXp2T3JyWEtselRaSUNSWDBnQ0dGNlpsTjl6Y2M1WHp6S3FZbURoNlFIME54QQ?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:26:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "크리스마스",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "추위 대신 미세먼지… 크리스마스 이브 낮 최고 13도 ‘포근’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0RkVpTlhhNVJfdk1lNW1xNE5xMU54eWhmTTFIQ3NzdzEwU09la3U1NjZXNjRVbVc3cWpUUVllNHhVUFh3OG5jS3BkSVZWaHk2V29NT1lCeEJnN0NYNEJwR0I3X2ZGdUhjTUxuTnZqSUFPdw?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 23:45:00 GMT"
+        },
+        {
+          "title": "[사진]라이즈 원빈 '크리스마스 이브에 만난 왕자님' - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFRyV0tqYVZpNmlVMjA1cTZIVVNLVlhrSFBMR3hyazZVWkVlR2NvOGpNUk9jTi1oZWFjRzFYeVhyY3IyUlA0VGowY2xUOXRxVElXa1h4TElfSkFhcE8ydHRGazZoTGRCSkR1T0QzcFRUcXcxMENLWUVBWVZCQTE4VUVRNFBJbHpmQXFJNXh2aktSdDZrU0RF?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "이브",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "추위 대신 미세먼지… 크리스마스 이브 낮 최고 13도 ‘포근’ - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0RkVpTlhhNVJfdk1lNW1xNE5xMU54eWhmTTFIQ3NzdzEwU09la3U1NjZXNjRVbVc3cWpUUVllNHhVUFh3OG5jS3BkSVZWaHk2V29NT1lCeEJnN0NYNEJwR0I3X2ZGdUhjTUxuTnZqSUFPdw?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 23:45:00 GMT"
+        },
+        {
+          "title": "[사진]라이즈 원빈 '크리스마스 이브에 만난 왕자님' - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFRyV0tqYVZpNmlVMjA1cTZIVVNLVlhrSFBMR3hyazZVWkVlR2NvOGpNUk9jTi1oZWFjRzFYeVhyY3IyUlA0VGowY2xUOXRxVElXa1h4TElfSkFhcE8ydHRGazZoTGRCSkR1T0QzcFRUcXcxMENLWUVBWVZCQTE4VUVRNFBJbHpmQXFJNXh2aktSdDZrU0RF?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "휴전",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "우크라·러시아, 48시간 성탄 휴전 돌입‥새해에도 휴전 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nMlFoaWowSkRKd0VjV0xvcTFUN0JJWktMWi1yV19RUzc1UnNXLVRNR1pCRXJ6M2FQMFBteE1hNnhzMC1JNHNxTFYyWDhKczlDLWVqcHVmcXV3aGhsV0dia283dmFTX2ttNXdMOUNFMDRCTkJCSmfSAXZBVV95cUxOeTJSdzNwaUNJRUtQSVhNd2xTNjNKcDRQSmpNUU5iYm95TFJHd3Y1b01NX3BTVEdMRzFNYkFodlZPNmVvcGlhUktzOXRPRl9DVnpTRVJhZnJEVlY5Z1o1SjlUNkxDSjBlZWtJY3RLRXV4aTM3cllB?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 23:42:34 GMT"
+        }
+      ]
+    },
+    {
+      "word": "공격",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXYzOVZiN2RyWG1oc0R6cjlHSFdoMFgxX3p3OUNxc2pQbnZUTWk0eERtUng4cEczaU1yVWdWcnluUWRSSXRTcG1TWWtST29RWmoyaS1EWWswQXoyUm43T3hOLWZ2QXczMnFUbldwNkwwcFZ0MzRyb1dyUzUtYkF0VmFB?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 23:55:00 GMT"
+        },
+        {
+          "title": "아이유, ‘좌이유’ 선 넘는 공격에 SNS 댓글창 폐쇄 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ONkxaYlBPNmhGTVBBZnRiUHZ3aE5qalRUSnVoNUMxZFBFQW1BRXdKcWFseUdDQldheVl6ZGNvWnpoRDUyOWJ4eldoajJab0szc0YwZzBfQ1NoRkI1dEZrQjRYelFLNkRKRFFKVXhybXVxQQ?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:31:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "만에",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "49년 만에 '1광일' 도달한 보이저 1호⋯과학 데이터 전송 재개 - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84NllCS0hfOHJoU1FZc2ZTZ0tXaTlGa2IyaXpvM01UQmJJa25YQlFfSFJQcnRIYmR5UUNqRWlzWG52cHdETFE2aTYzeVBjOXhVQ2s3LQ?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 01:11:00 GMT"
+        },
+        {
+          "title": "화성 큐리오시티 5112일 최장 기록, 오퍼튜니티 넘고 5년 만에 셀카 - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ERDdxeTRsTHpySnpmLWFjVzdWNm1FTnFuTGhVcmhUcU1IY0dlNDNtUm9UOXNVUE9EMlMxUkxWTE5KeEozZTR5MmVDUXpLdkFQalJiRVJiOWpMTUZuNmpZTkNCUmtVTkk?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 20:56:20 GMT"
+        }
+      ]
+    },
+    {
+      "word": "박지수",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[핌in청주] KB 박지수에 막힌 BNK 박정은 감독 \"박지수 워낙 영리해\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wN3cySHNmNTNxNEZwTW5tUmloQW5vblk3MzBWbkEzN2N0ellQbVpOM0NRTVQ4bElfR3lWemNPWE15M3JLOG1uRkRMZG8wRDZ2LVlJUG1uZ3p6eFJ2?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 20:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "제주대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "학생총회",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "밤샘",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "진통",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "탄핵소추",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "규탄",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "결의안",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "가결",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "제주대 학생총회 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결 - 헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TbmIzdmFVcUNMalNHLXlWaWsydEJKWUZKdWN1X25iY0ZjME9vRXlpU1JNa1JIYVFCcURNSVlHNXdDR3ZrRnk5NUFWbzg3anRzelhTUFloaWhOTTdVX09WS1F2a1dlMWJDdTRJdzZSZ1ZGOGc?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "지도부",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
+        }
+      ]
+    },
+    {
       "word": "탄핵",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
-        },
-        {
-          "title": "정의당 \"曺 탄핵 철회해야\"... 진보정당 중 與에 첫 요구 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWduZzYxMlRaVkZCMmhidWNQekQwbTZHWl9aNFpvYUl1cTFsR3lrZHJVbGtKWW9mbzBHc0tfVzdadlQ5bDlvRmlNNjRFSVV1QVZRenFVMjBhMWVuM2UxclB1QlRVWG5TcGRhSHR5SERaam90YjYwR2ZDMmRQaERURWxxV3JPZw?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:45:54 GMT"
-        }
-      ]
-    },
-    {
-      "word": "2차",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "경북도, 2차 공공기관 이전으로 지역 성장의 새로운 성장엔진 확보 - 데일리대구경북뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaNExlazNOcTBOdFI1TWFzZjNzTGRDV3RDaGhBTGdodFFiOEVUM1phZU1KZDFHSGkyVnNRd3JDYklzS205NE02VWV2YnQ3b2NSTzdCRG9FTGZkNjF2MVREdkF1U1dZQQ?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 06:39:43 GMT"
-        },
-        {
-          "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 - 보안뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 04:31:59 GMT"
-        }
-      ]
-    },
-    {
-      "word": "공공기관",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "경북도, 2차 공공기관 이전으로 지역 성장의 새로운 성장엔진 확보 - 데일리대구경북뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaNExlazNOcTBOdFI1TWFzZjNzTGRDV3RDaGhBTGdodFFiOEVUM1phZU1KZDFHSGkyVnNRd3JDYklzS205NE02VWV2YnQ3b2NSTzdCRG9FTGZkNjF2MVREdkF1U1dZQQ?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 06:39:43 GMT"
-        },
-        {
-          "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 - 보안뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 04:31:59 GMT"
-        }
-      ]
-    },
-    {
-      "word": "전환",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[뉴스] 눈사람 영체 만들고 세팅 전환 한 번에! 12월 23일(수) 패치 핵심 요약 - 인벤",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UHYwVU5ub0ZReUREREhXTGkwb29PQWJ4Nl9FeEM4SEQ1SUNmc2VJTWVMT1lfUTIyQkZBalgtX181UTQza2l0Mk5uQWVkU0F1YzR1X3I1Q1VBWDFZSHc?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 06:10:05 GMT"
-        },
-        {
-          "title": "초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호] - BRIC",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5",
-          "source": "Google News",
-          "published": "Tue, 22 Dec 2026 21:56:15 GMT"
-        }
-      ]
-    },
-    {
-      "word": "9단",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdnhsTWsyQlBIcElRclVNdU5qb19MZmxEWVUxeE0zLXRWMTI0MF9fUXpJM1BaSXlVeHBCcXl3b19ndzJrekhKbEJTYS1QdExZSkMwTnMtT3E3eDDSAWBBVV95cUxNczJQLVRxd0tuODdKNEtiSDhvWTM2RV85TXotRUp6bmJNaUoyZWZmaEFuS282ekgwejhpRkZMT0hNa3lxX3hUc0RKYUFISzNDUUZkWkdrdzlmUjJPOXhZTTc?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 04:15:03 GMT"
-        },
-        {
-          "title": "신진서·신민준 9단, 세계기선전 결승 진출...다음달 27일 결승 대국 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02WUZQLTNCclhxTWtuMldwWWFwdGNMTmZBZUl1ZjZaeWw2bmJuQmZMX2tEZ3BmZ09IRmVTSnBQVndJeF9VVTFpTDlSMW1GUVdYWldtN2ZOZmRhcmktRFE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "세계",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdnhsTWsyQlBIcElRclVNdU5qb19MZmxEWVUxeE0zLXRWMTI0MF9fUXpJM1BaSXlVeHBCcXl3b19ndzJrekhKbEJTYS1QdExZSkMwTnMtT3E3eDDSAWBBVV95cUxNczJQLVRxd0tuODdKNEtiSDhvWTM2RV85TXotRUp6bmJNaUoyZWZmaEFuS282ekgwejhpRkZMT0hNa3lxX3hUc0RKYUFISzNDUUZkWkdrdzlmUjJPOXhZTTc?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 04:15:03 GMT"
-        },
-        {
-          "title": "“클로이 김 넘어선 한국의 천재!” 영국 가디언도 주목했다…최가온, 세계 스포츠 빛낸 젊은 선수들 17인 선정 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaN0VLbDhNNXV1QUl2STZCX2w3TFYyVG1mMF9MTUFBc1AzdFYtWV9oQlItaG5YclhTMDQtSHRmMmduLVJ3akZtSVotdmNQWWhLN2U0Tk5idjlLNTZlcWRsMnFDQVdSa1RqdEHSAW9BVV95cUxPNlNRRDkwYVlnVkNWbGlZVkliaXJaMy1tbFpoYzRXWExFT1FyQ2c5OUphT0J3T3pGYjV2SEoxeG1nOFJyNnFycVJHRE43YWxNc0U1dVNlNHh4YWlWMGptZkx4aFlmdzFRdjc2NVcxa1E?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 13:42:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "결승",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "신진서·신민준 9단, 세계기선전 결승 진출...다음달 27일 결승 대국 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02WUZQLTNCclhxTWtuMldwWWFwdGNMTmZBZUl1ZjZaeWw2bmJuQmZMX2tEZ3BmZ09IRmVTSnBQVndJeF9VVTFpTDlSMW1GUVdYWldtN2ZOZmRhcmktRFE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "민주주",
-      "count": 1,
-      "category": "LOCATION",
-      "articles": [
-        {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
-        }
-      ]
-    },
-    {
-      "word": "그런것",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
         }
       ]
     },
     {
-      "word": "아닙니다5천",
+      "word": "재론",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
         }
       ]
     },
     {
-      "word": "대학생",
+      "word": "여지없다",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
         }
       ]
     },
     {
-      "word": "외침",
+      "word": "진보",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "정치권서",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "철회",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "요구",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5",
+          "source": "Google News",
+          "published": "Wed, 23 Dec 2026 19:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "세기",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "재산분",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "마침표",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "찍나24일",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "최태원노소영",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "재상고심",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
+        }
+      ]
+    },
+    {
+      "word": "결론",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 00:17:21 GMT"
         }
       ]
     },
@@ -201,23 +454,10 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
-        }
-      ]
-    },
-    {
-      "word": "도착",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 12:49:46 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
@@ -227,335 +467,101 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "반대",
+      "word": "탄핵심판",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "이들",
+      "word": "한덕수",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "되묻는다",
+      "word": "증인",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "왜냐면",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면] - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 11:25:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "헌재",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "재판소원",
+      "word": "신청민주당",
       "count": 1,
       "category": "ORGANIZATION",
       "articles": [
         {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "인용",
+      "word": "대선",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "대법",
+      "word": "출마",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     },
     {
-      "word": "판결",
+      "word": "준비",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
           "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "무효",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 08:50:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "한준호",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "임명",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "후폭풍",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "10일째",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "지속여당",
-      "count": 1,
-      "category": "ORGANIZATION",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "내서",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "이렇게",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "몰랐다",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "당원",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "자존심",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "건드렸다",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 07:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "한덕수대법관",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…2차 쟁점은 ‘증인’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 10:06:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "나와",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…2차 쟁점은 ‘증인’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 10:06:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "재판",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…2차 쟁점은 ‘증인’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 10:06:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "독립",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…2차 쟁점은 ‘증인’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5",
-          "source": "Google News",
-          "published": "Wed, 23 Dec 2026 10:06:00 GMT"
+          "published": "Wed, 23 Dec 2026 13:18:00 GMT"
         }
       ]
     }
