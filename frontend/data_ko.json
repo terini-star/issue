@@ -1,204 +1,229 @@
 {
   "language": "ko",
-  "last_updated": 1798149262.973138,
+  "last_updated": 1798165205.0515082,
   "count": 40,
   "trends": [
     {
-      "word": "대학생",
+      "word": "트럼프",
+      "count": 3,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3TUNrMXNSWVNDZU9XalFyM2VMOW94c2xtdGZMNElOS29lR25tcUZFZjFFdVk5Q0Z1N25YZ0N5RUs3UEZSNUpHQ09BVGo3aHhfTHRJZzdvU3NYaVnSAWBBVV95cUxPbkNudE9DVmlGU25MOFJtX015d1h5Z3JVTFRaZkZHZTlPQ2hwWmJUOE1QX0M5bHZ2MW8xRnpqR0djYlFXOXR4MlFXSXBSWlprTFpUeXpfMG9iQXpfUWJORGM?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 01:36:42 GMT"
+        },
+        {
+          "title": "트럼프 \"쿠바 공격, 몇주 안에 판단 내리겠다\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uUU5uZzQycXF3RXd1b1ZQX0llSE1GWXE1cU92VnItWkNqZUJhRXdwRnNwVTk2RDdIRzhScDlQcUNGRjNzdkV5MmpMaWd2OXpCRDhLU0p3YWl4MU1rM2diSlFncl9WdFU?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 00:39:00 GMT"
+        },
+        {
+          "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 21:26:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "탄핵",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
+        },
+        {
+          "title": "40·50대 빼고 다 “탄핵 기각”…국정 부정 56%·양당 2%p차 접전 [NBS] - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Jb3pZTndKeUtKTUxlZ0hoQXVGRkdZN0hwWEIwZklFYXRJS045M2NHRUU2Zkg0Z1l4YUZGQVBzcXFzS0U3eG95RW14czliSDExQk5PaDl3?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 04:39:38 GMT"
+        }
+      ]
+    },
+    {
+      "word": "못해",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
+        },
+        {
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "대통령",
+      "count": 2,
+      "category": "PERSON",
+      "articles": [
+        {
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
+        },
+        {
+          "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "추진",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 13:14:00 GMT"
         },
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+          "title": "윈도우 11, 2027년 초 NVMe 네이티브 지원 추진 - 디지털포커스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VVVRnbXRaTlpoX09qb0JKZDQwczJWREo4eHFVaF9MUFZSWVBDaWhsRVFoOG14QmVzZzRvZkQ2eDhWbWZLNm96dTU5MDBZZndnbnp6MGFfbmpaZVdmTmFtbWJDY0JFT2VqN2l5MUcxNXU?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
+          "published": "Thu, 24 Dec 2026 21:52:44 GMT"
         }
       ]
     },
     {
-      "word": "공공기관",
+      "word": "지원",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3TUNrMXNSWVNDZU9XalFyM2VMOW94c2xtdGZMNElOS29lR25tcUZFZjFFdVk5Q0Z1N25YZ0N5RUs3UEZSNUpHQ09BVGo3aHhfTHRJZzdvU3NYaVnSAWBBVV95cUxPbkNudE9DVmlGU25MOFJtX015d1h5Z3JVTFRaZkZHZTlPQ2hwWmJUOE1QX0M5bHZ2MW8xRnpqR0djYlFXOXR4MlFXSXBSWlprTFpUeXpfMG9iQXpfUWJORGM?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+          "published": "Fri, 25 Dec 2026 01:36:42 GMT"
         },
         {
-          "title": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbmRZU2x1MFhVVHI5RHVKXzdPZEhxZTY3V19qVzhMdWVic19RT0VRWkYtVVFSN2c5SmJEa0FybXpsVUFPbmM2azlqNTN0X01GVWl3aldzOEVTMF93djVPOTBzNTZRTmNsRDdNSkwzTHJJM2Y5X2htNTln?oc=5",
+          "title": "윈도우 11, 2027년 초 NVMe 네이티브 지원 추진 - 디지털포커스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VVVRnbXRaTlpoX09qb0JKZDQwczJWREo4eHFVaF9MUFZSWVBDaWhsRVFoOG14QmVzZzRvZkQ2eDhWbWZLNm96dTU5MDBZZndnbnp6MGFfbmpaZVdmTmFtbWJDY0JFT2VqN2l5MUcxNXU?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 07:53:06 GMT"
+          "published": "Thu, 24 Dec 2026 21:52:44 GMT"
         }
       ]
     },
     {
-      "word": "제주",
-      "count": 2,
-      "category": "LOCATION",
-      "articles": [
-        {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
-        }
-      ]
-    },
-    {
-      "word": "아닌",
+      "word": "산타",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "‘2명 사망’ 대학가 화재…실화 아닌 ‘방화 혐의’ 적용 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iU0QzV3ZQSnBhS3dkNFlIc0JCQTBZMHZPNUpHaVY5b3BJdUlCSmJnOGlhVTRhNEtoa1lhQlJIRldiM0dTRHFhNENIeDZRTHY1T2V0UjJZWnJ0bWVZS2dkOEpXVHJKUnhYenJFUzI1amhUQQ?oc=5",
+          "title": "서울·평양 잇따라 찾은 산타… NORAD \"서울 상공서 산타 썰매 추적\" - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41THV4elZ4UmdJdUxCZl9yWWRzWTFJaGJFSTd1aXNxVVhsaDA1OHQ4a292UTZHYjFOcWs3RjFGbFdJSmNqUmJDUUYwV2w2aVA2akNTazM2blducENPRERBempOQm1uT091Q0t3TU930gFzQVVfeXFMTzl0ZVFkWmlPZW9LUUFEUUhHdkhxTGdSVmd6RkFPaVcwM2xNZHlWVXZjVGNPd3hiUjVxM0lOWU9pLW5FaEg4c3E4UE8tTUx6YTBOQ2tYVlNUYW5sRVlVMzY4bUlIWXRsM09kSDFnek9TWlBlNA?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 04:21:00 GMT"
-        },
-        {
-          "title": "설현 연기가 어때서? 송혜교→차승원까지 극찬, '발연기' 아닌 '수혜자' [핫피플] - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWNpWDRwY3FNanJGSXNkLUZMMVp2YWlFYXpJY1RjNThfcEFlbnFwNEQ3OWMwcEduQ2c3WlFCSEtqOWlJSkp6dkhYdFFFUTF3RE5jUDIxQUFNS0hENGNBWEVhUHBDU3Y2RkVONFRHTkN6U3QxZW40aTZETnhlUWhic2JZNDNtQ0RZbWw1aDE5VQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 20:20:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:53:00 GMT"
         }
       ]
     },
     {
-      "word": "동료",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[정보] 첫 전설 동료는 에아달린? 동료 선택권부터 원정대 관리까지 - 인벤",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mc01nRVpaNjEyZzJ1emJ3Wm4tdWRQRHRpT1A5dFptVHBrT1pkeHZMUmRGS2pRcEY2MUN0T0pJdEk1OTRHaXhZT1JvUlpudkotSlVvZW9jS0RYYzZMQjc5S2NpTnc3ZVhuRXZJR0FGZw?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 08:24:03 GMT"
-        }
-      ]
-    },
-    {
-      "word": "3연패",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "빙속 간판 이나현, 스프린트 선수권 이변 없는 3연패! - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BS2NoeXpxVXRrNkp0RE9FbUx4UDBHZXJRWXR3ZGsxaFd3eC1BQWFsMUFJa3lrYllBTGdleFVwN0k5djZPTlBsWXY0M0RhdjQzemJFcERCU1gxZ2hpczEyNlF4ZlZBdw?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 12:53:00 GMT"
-        },
-        {
-          "title": "'데뷔전부터 21점 10R' 에르난데스가 돌아왔다! 정관장, KT 꺾고 3연패 탈출...단독 선두 탈환 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6c0pRZExnVGZ5cUQ4THhpLXNacURRX3IzODNRRXpkaFkyaUFGaHE3WkhwMUxIY0xHMzFBdUkxcTdPcVVBYjlKaWhtUEtkTk5IVmZPYW1PZkhpUkZsZC1BMkFtenRPYzBlWGfSAW9BVV95cUxOLWU5ODgzR2hlem5KenItQ2dLVGVxU0JEa29kY3F4eUZXWHp6RnUxOTJpWHNuSV9WdC1DOUZGSFd4XzJqSkJXS3k1NmNwLW1ra2Z5a2p5T1dXaFhROFZqd0xwamM0YWdEWXdVTDE5NUk?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 20:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위험",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까? - 코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-        },
-        {
-          "title": "자유롭게 돌아다니는 동물로부터 광견병이 전염될 위험성을 과소평가하지 마십시오. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVc3czJFeV9ScTVCNTU2VGlXQmpnZUZBRktZSU0yM0dXMldyelB2MTY4clBFSHFGMEJ0RVlLdTE4VnhGRHpXVlAySjNSM3BjV2lZODRuemtMUTFnbUJrUDgwUTVqVlpOYWxQOE1JZVhNY1pUVE14dEkzRjRmZjdPVVItRjc4bW9iblFEcUMtcnlRb2k4dVlN?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 07:44:09 GMT"
-        }
-      ]
-    },
-    {
-      "word": "민주당내",
+      "word": "이건태",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
     {
-      "word": "의견",
+      "word": "철회란",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
     {
-      "word": "경청",
+      "word": "나오는지",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
     {
-      "word": "목소리김민석",
+      "word": "이해",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
     {
-      "word": "국면",
+      "word": "기각",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
     {
-      "word": "바뀔",
+      "word": "거론",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 13:14:00 GMT"
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "무책임",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5",
+          "source": "Google News",
+          "published": "Fri, 25 Dec 2026 00:45:00 GMT"
         }
       ]
     },
@@ -208,7 +233,7 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -221,7 +246,7 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -234,7 +259,7 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -242,25 +267,12 @@
       ]
     },
     {
-      "word": "민주",
-      "count": 1,
-      "category": "LOCATION",
-      "articles": [
-        {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "외친",
+      "word": "대학생",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -273,7 +285,7 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -286,7 +298,7 @@
       "category": "LOCATION",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -299,7 +311,7 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
+          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 - 경향신문",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
           "source": "Google News",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT"
@@ -307,249 +319,249 @@
       ]
     },
     {
-      "word": "홀대",
+      "word": "성탄",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "논란",
+      "word": "메시지",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "발전",
+      "word": "순간",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "출범",
+      "word": "치열하게",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 10:26:04 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "멀어지",
+      "word": "국정",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "민심대통령",
-      "count": 1,
-      "category": "PERSON",
-      "articles": [
-        {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
-          "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위태로운",
+      "word": "임하겠다",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:16:00 GMT"
         }
       ]
     },
     {
-      "word": "침묵",
+      "word": "총리",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:11:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "여당헌법전문",
+      "word": "진도",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "탄핵",
+      "word": "선박",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "남용",
+      "word": "충돌",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "정부",
+      "word": "헤양오염",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "들어",
+      "word": "확산방지",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "첫번째",
+      "word": "최선",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 11:52:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "1차",
+      "word": "다할",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
+          "title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
+          "published": "Fri, 25 Dec 2026 01:54:00 GMT"
         }
       ]
     },
     {
-      "word": "청사",
+      "word": "민주",
       "count": 1,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
         }
       ]
     },
     {
-      "word": "제때",
+      "word": "이개호",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
         }
       ]
     },
     {
-      "word": "팔려",
+      "word": "조희대",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
         }
       ]
     },
     {
-      "word": "16곳",
+      "word": "따위",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "1차 땐 청사 제때 안 팔려 16곳 빚더미 이전 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5",
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
           "source": "Google News",
-          "published": "Thu, 24 Dec 2026 15:37:00 GMT"
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "지키려",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 12:16:00 GMT"
         }
       ]
     }
