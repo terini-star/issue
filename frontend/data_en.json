@@ -1,91 +1,28 @@
 {
   "language": "en",
-  "last_updated": 1798381508.8609455,
+  "last_updated": 1798399957.306171,
   "count": 40,
   "trends": [
     {
-      "word": "Christmas",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Nor’easter could disrupt travel as millions head home after Christmas - NPR",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 23:30:51 GMT"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Tops Christmas Day Box Office Despite ‘Jumanji’ Setting A Record - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGk0ZnZlZjMtYUQ2ZldrTVRtcnduMWVhQmpHa1piWDhaTmRqclFiTmpKVHllazFTWnUxaUFaT1ZGSS1xU3U0a3BaWl9XQkpZa19NNTBFX2NNd0VDRTVvaVFIQzZvZEJUX1d3YzhoTHZ3OC1FU05YQzBTeXplOGVyNnEtZ0k5WlBxVU9QdDlPMlR1VXpQLXd1MW1KSHo0OGN2dW1QSEFZN0tycWlnYmlNV0tFSHVoUTlpbkdDbXF6MA?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 18:50:22 GMT"
-        },
-        {
-          "title": "Blueface Says ‘None of Them Were Right’ After His Mom Fights His Ex and Her Mother on Christmas - Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRk9DdWpYR095T01ia2VoN2dmeU82UG5WOG9KMC03dEVEOEYtc0duSkptTFdxUzdfSVRONnVxdXduemhuWUdjVFhObGZnTEc2dHhqbmJQb3pHNXVvM2lfc1A0MERIdEtRaEF5YzBKRlN4NHg1QkM4d0dFYnJKQUdkZlc3RDF4Y09ZX2s4MkFSdFhTRVdVR0RITmp4a2RxRUk?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 21:15:12 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Warns",
-      "count": 3,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 08:14:37 GMT"
-        },
-        {
-          "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:09:38 GMT"
-        },
-        {
-          "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 21:29:10 GMT"
-        }
-      ]
-    },
-    {
       "word": "Warn",
-      "count": 2,
+      "count": 3,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
+        },
+        {
+          "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:10:10 GMT"
         },
         {
           "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline - The Guardian",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Trump",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
-        },
-        {
-          "title": "Silicon Valley’s defense startups worry their Trump bet might go bust - Politico",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFZElVRHpaUEM1anpPTkF2ZHN2M2UyTG5xcXQwQmtRWjVPZGcwNl90Qk51NFJmQVVNUnZsTFpuZlF2a3RhZVBJa19DQ3EwNUFfX29BbXg4VGFvbmpoUWpCOHlMMTc5OUlheWpNY09SSDRTYi0wUEJGWmhJTUo?oc=5",
           "source": "Google News",
           "published": "Sun, 27 Dec 2026 12:00:00 GMT"
         }
@@ -97,16 +34,16 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         },
         {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
@@ -116,105 +53,251 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         },
         {
-          "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - Politico",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWVTOG1aQXpXTEFfVHB5c0NneE95ekQ4MUUyQ1d3LUFJaUg5cUp4cERWR2J0Y2N5b3BJTU1vMFl4d2NGVU5JSnowTld0aWxLak00eFprX0x0VnN0STRJZG5waVgwdGtmSFlXei1ra251c2FkZXhvM3E0YnhSYmthSmplSGlTeUFXX19WajNUbTZ4YzBUM0JXWXdvdjZQZk1KUmx0b1lfdHNqUFZhbnhsa0N1R1luYlI0WlZ6LXN4Z2psSm8?oc=5",
+          "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Google News",
-          "published": "Sat, 26 Dec 2026 23:35:00 GMT"
+          "published": "Sun, 27 Dec 2026 16:29:10 GMT"
         }
       ]
     },
     {
-      "word": "Parts",
+      "word": "Damaging",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:58:00 GMT"
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
         },
         {
-          "title": "Microsoft says replacing Windows 11's Windows 95-era parts isn't \"a vibe coded weekend project,\" because \"break stuff also isn't an option\" - Windows Latest",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3RZdTJuYl9iakMxNFRUUnhmWGxmT0kxdEhqZkNNVnFEb0N1N21UMHpNQS1PNnQxQVdOdnRyd19yOWQ0MlRXZHpTUXZFc2xINGM2OFdZeTR1T2t1QlVRSVVsNi0zb0szREpxZl9nRkxzeHFhdzA5d0N5YlYwLTBaYWczaERSZnZ1b2p4c3hiZWQtRERoODkwR2Z0NDFUblM0OFQ4QnlqZ3VFRDcwTEpYVFhrbVpLNzNzYnRwWEFRM2xXd05ERjc5RUU1Nmc2Rk45RU9YVDUwa3daTWdqY0Z4RUNhVmtnN19WVmZUSHU1Z0dSbk9HNlJKaUNDTzItQ1VLdWQxN0lYX0hidWpJV1lHbWRB?oc=5",
+          "title": "Doctors worry that children glued to screens during school may be damaging their eyes - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR4UEs3V28teVpVOHR3aDljRHRDUFNzWGQ2VGxtVkdCMmdtM0FaNjJuOHU5RmpvcU1mU1lsSVRSQU5DWC0wVjBBdkRLT2VPQ0g4VDFVTnFVZEJrYzBzbUNUMFdXaFhtTjFkN3U0anV0ajUzczVBWVVyN3ZONGJ4TVY1NWhLRzlwVlR2ZkVsT2x6akx6YTRwV3RuNGE5NjJ2cmpqM1B3?oc=5",
           "source": "Google News",
-          "published": "Fri, 25 Dec 2026 19:30:05 GMT"
+          "published": "Sun, 27 Dec 2026 12:00:42 GMT"
         }
       ]
     },
     {
-      "word": "Least",
+      "word": "Heavy",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYThlVWk1VW1pZVFEdEVqSDNocXdqVWdUQllvbUxsaVlSWXB0cmpCUU11QVlhWENfdnNuX091UzNfSG9WX2xpOVRBZ0VkRDV6OWxvVzUtZVZqRk5GcVNGMWZiMnYyVnNYXzE3VUxza1doVWxrcm83ZmZyZnhQM0NPZlV3?oc=5",
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
           "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:06:22 GMT"
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
         },
         {
-          "title": "At least nine killed in stadium crush before French rapper's Cameroon concert - France 24",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjIySHpaUi1nT3dscU9adjQwVzlYNlFLSjF6Z2VBbTZ3ZDE3cUk1MkNoN2dHOXZMdzdvWi1zTDVTLXVUWXNBT294MDJnYTdjeS1YcWJ5S2hsVTV5NWJIeHZxb1lsVmh4RnYxdXZVakhDU01PMkVHR3VLanltcjVaUGRJZ1VvMkJrSi1DWTN4TENLTEVJVUhnZEFnNEVJQ0owbXYyVmxmZkhaWGtBOTlmMk5IWWdfeDF1S25TbUVlMk1uR0p0bi0w?oc=5",
+          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:08:35 GMT"
+          "published": "Sun, 27 Dec 2026 13:00:25 GMT"
         }
       ]
     },
     {
-      "word": "Investigation",
+      "word": "Russian",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYThlVWk1VW1pZVFEdEVqSDNocXdqVWdUQllvbUxsaVlSWXB0cmpCUU11QVlhWENfdnNuX091UzNfSG9WX2xpOVRBZ0VkRDV6OWxvVzUtZVZqRk5GcVNGMWZiMnYyVnNYXzE3VUxza1doVWxrcm83ZmZyZnhQM0NPZlV3?oc=5",
+          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5",
           "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:06:22 GMT"
+          "published": "Sun, 27 Dec 2026 13:00:25 GMT"
         },
         {
-          "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+          "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:45 GMT"
+          "published": "Sun, 27 Dec 2026 13:13:00 GMT"
         }
       ]
     },
     {
-      "word": "Family",
+      "word": "Ukraine",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight. - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVVVPMjZhNXJLbjZYR3M0VHFSazB5RURnM1Y3SGNqMmx0ZEJYVGFiWGNYeWVGaFRmcm56Y2JPODNvTDlKM20yUGU2RVBfNDE4TE5jaWQ5OGx1RnVZejF1T3VZZV96RzJxcHRTTXVrZVBSaF9C?oc=5",
+          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:00:13 GMT"
+          "published": "Sun, 27 Dec 2026 13:00:25 GMT"
         },
         {
-          "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal” - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
+          "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
           "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:59:13 GMT"
+          "published": "Sun, 27 Dec 2026 13:13:00 GMT"
         }
       ]
     },
     {
-      "word": "Massive",
+      "word": "Children",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
+          "title": "Three children, one woman stabbed to death in Florida - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 08:14:37 GMT"
+          "published": "Sun, 27 Dec 2026 01:29:46 GMT"
+        },
+        {
+          "title": "Doctors worry that children glued to screens during school may be damaging their eyes - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR4UEs3V28teVpVOHR3aDljRHRDUFNzWGQ2VGxtVkdCMmdtM0FaNjJuOHU5RmpvcU1mU1lsSVRSQU5DWC0wVjBBdkRLT2VPQ0g4VDFVTnFVZEJrYzBzbUNUMFdXaFhtTjFkN3U0anV0ajUzczVBWVVyN3ZONGJ4TVY1NWhLRzlwVlR2ZkVsT2x6akx6YTRwV3RuNGE5NjJ2cmpqM1B3?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 12:00:42 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Florida",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Three children, one woman stabbed to death in Florida - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 01:29:46 GMT"
+        },
+        {
+          "title": "How Ron DeSantis changed Florida forever - Politico",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRVFVdElqT3hyZDNZNTFMcTM1SUdhZVQybW1OZUg1YXJzYmZ4MXpVaDQxODJseFJGaXVHa3F1TXR6MGE1bTZ1dmdDS0FUSWZqNXNCMEh3UVVWMXJUbVg3cUZEQlo3Mm5HM3JPTnNDTlU3M0RFRy12R2MtWlJTdF9yM3BFNA?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 15:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Ahead",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 15:53:12 GMT"
+        },
+        {
+          "title": "Commanders' CFL-style play for clutch go-ahead touchdown vs Vikings wows NFL audience - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUI4WVdubEVPU3JaejdvcDVPTHJtck1neHpXaGNXSERhUzhaY2ZycE81M0lRRXFxQ1FRVkd1YktKcDQxMFo4djNSeHN5cmVMaWtDSWNKdHlNa2RGOHI3OXdkVVd6cEhqZ2pXS1dkVjR5ZDZYenNRSjZqalVMdUg5QnRkN3FURkpydHNkQ29wUC04ZDZtS0dhaW5iMlZXRmgydkFVX0ctRXFXZ2xoNVdZU0FlQW9xV3IzcnN3?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 14:52:33 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Million",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million - Variety",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 16:26:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Christmas",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million - Variety",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 16:26:00 GMT"
+        },
+        {
+          "title": "See Alabama Barker's Pricey Gifts From Kardashians in Christmas Haul - Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDh1RjIxMWFZa2dtbXNxaXhVNEpyZTRieFRkejhlckxuQUo4b3loaFo4M0dUV2stNHEtemhlRVFxVW9PTDY0UVZnMENzZ1QtWnZzVmdVRXNqNklhNzhJWjZLSmpfZ3UwVGRfNHItd25OdUpEZHVvYUc0SURzRVNnWXdCODJMRVBrUjlUc3pNT2pkX3Rpb25lbFFNSFNCUkN1aWVLSi16YWZtSUN5ak1R?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 16:15:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "NFL",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Commanders' CFL-style play for clutch go-ahead touchdown vs Vikings wows NFL audience - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUI4WVdubEVPU3JaejdvcDVPTHJtck1neHpXaGNXSERhUzhaY2ZycE81M0lRRXFxQ1FRVkd1YktKcDQxMFo4djNSeHN5cmVMaWtDSWNKdHlNa2RGOHI3OXdkVVd6cEhqZ2pXS1dkVjR5ZDZYenNRSjZqalVMdUg5QnRkN3FURkpydHNkQ29wUC04ZDZtS0dhaW5iMlZXRmgydkFVX0ctRXFXZ2xoNVdZU0FlQW9xV3IzcnN3?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 14:52:33 GMT"
+        },
+        {
+          "title": "NFL playoff picture LIVE updates: Some help for Bills, Broncos would bring big returns - USA Today",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa0xXQzQxQ2VDNjBtYkNHaThDb3JNd3VhNXNyb2ttLWxCZmRFUk04VUhscHRscDdkTlhkTXBUbzFUZ2pJZzllVkJETzFqcXlPbURZM1pIbzNzMDZvYzNpb01sSF9qamktNXNXVE82akxER3lJZ1lUUzFkd2VqUkNQUGF2dkk2VmdBSUEzMmJRRWtfVGp3bXJjX2R3Z0tITWh1THZnSC1SSHNhTXlBcll5SHJaYVBtYmV1WlhvQVM0bUJxYThvLVVXeE5pV1NyU2hyNkhjTnp5S203RWxmTWZkaU96NA?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "top",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Best bets and top prop plays for Sunday night's Jaguars-Cowboys game - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHgtbHRrVF9NUW1WNzBDX2RxUkZpaFhyQlJZS3hEdzBnSEJBOHhScGsxUVVHMXV2YVZNWkM3ZGVnWnBrWFExS0hwRkZCM015c2p1aDBkSzQ1dmF3NEJZNDJXOUZmdGJYQ2prVmd0cmg0aDlfcFZYd1c4ZVdKZnNRWnJRMHJmTy1oRjg4X0JZNzE5N0lhZFdIcFYtdXNiay1HSmVQLWVCeXFNR3dL?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 11:44:00 GMT"
+        },
+        {
+          "title": "Congo Ebola cases top 14,000, government data show - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 08:37:15 GMT"
+        }
+      ]
+    },
+    {
+      "word": "big",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "NFL playoff picture LIVE updates: Some help for Bills, Broncos would bring big returns - USA Today",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa0xXQzQxQ2VDNjBtYkNHaThDb3JNd3VhNXNyb2ttLWxCZmRFUk04VUhscHRscDdkTlhkTXBUbzFUZ2pJZzllVkJETzFqcXlPbURZM1pIbzNzMDZvYzNpb01sSF9qamktNXNXVE82akxER3lJZ1lUUzFkd2VqUkNQUGF2dkk2VmdBSUEzMmJRRWtfVGp3bXJjX2R3Z0tITWh1THZnSC1SSHNhTXlBcll5SHJaYVBtYmV1WlhvQVM0bUJxYThvLVVXeE5pV1NyU2hyNkhjTnp5S203RWxmTWZkaU96NA?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:48:00 GMT"
+        },
+        {
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjBDSmtPMnhnZmtkcG5UZTBWZmJxZkc5cTlZMWwxVWk3SU50UWh3QVNDWUkyVmlMWlJoUk9NRTExQ2d6eXc3RWRoN3JNWUYyaER6cVhGa2E5dTlJTWNBTk1DZkVKbjNBN1JVb1FRRjB5d2ZmdGRUQVdjeDBIMk5DWWs4SWhLR0lVeFRJTmhCU1JBeGtud2ZHcDdfdnItdGRSUG80dGlQUEg?oc=5",
+          "source": "Google News",
+          "published": "Thu, 24 Dec 2026 12:00:10 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Cases",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Congo Ebola cases top 14,000, government data show - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 08:37:15 GMT"
         },
         {
           "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline - The Guardian",
@@ -225,167 +308,21 @@
       ]
     },
     {
-      "word": "Iphone",
+      "word": "Experts",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVBRYmdhSi12NXRJdDZid3o1NWJTd0ozNW41dWw4UHlsdUVPYVZ6YnZwTTFrTDFzOUQwdzlrM20zOGhEcmQ1WEFQR0d2Sl85SEhBYlVPd2JGWU5uR09lR1gxVnhXRGphLUVKLW43WmJ5R2VoUEMxaEF5SGc4dUxibVg5Rm54S2VpSmQ5UmRDNFkxeEVQeGpsdmZNNFkzYjJkYmNLU0cyNG53NFJLRjlrV25Jc2tvT2dxa2J1LXlPcmFSLW5wMDY2NHNScC0?oc=5",
+          "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn - Fox News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
           "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:00:22 GMT"
+          "published": "Sun, 27 Dec 2026 17:10:10 GMT"
         },
-        {
-          "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro? - 9to5Mac",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOajlNVWxnRXE3b2ljaFpMSXFFWnBCbzVpUF9fWDcwZ09PUng5YnQxOEoxZTFkTEQwWGRtNGlBcTRUNzgxckhfUVRFVkp3S2lTcTBBTUdOUG1reV92cjdOVzVub0F5YTZyZ3prSi1qRnIwWTRNWkZwYm1XMGxRRzRiLVI5RQ?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 18:53:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Windows",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Microsoft says replacing Windows 11's Windows 95-era parts isn't \"a vibe coded weekend project,\" because \"break stuff also isn't an option\" - Windows Latest",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3RZdTJuYl9iakMxNFRUUnhmWGxmT0kxdEhqZkNNVnFEb0N1N21UMHpNQS1PNnQxQVdOdnRyd19yOWQ0MlRXZHpTUXZFc2xINGM2OFdZeTR1T2t1QlVRSVVsNi0zb0szREpxZl9nRkxzeHFhdzA5d0N5YlYwLTBaYWczaERSZnZ1b2p4c3hiZWQtRERoODkwR2Z0NDFUblM0OFQ4QnlqZ3VFRDcwTEpYVFhrbVpLNzNzYnRwWEFRM2xXd05ERjc5RUU1Nmc2Rk45RU9YVDUwa3daTWdqY0Z4RUNhVmtnN19WVmZUSHU1Z0dSbk9HNlJKaUNDTzItQ1VLdWQxN0lYX0hidWpJV1lHbWRB?oc=5",
-          "source": "Google News",
-          "published": "Fri, 25 Dec 2026 19:30:05 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Project",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Microsoft says replacing Windows 11's Windows 95-era parts isn't \"a vibe coded weekend project,\" because \"break stuff also isn't an option\" - Windows Latest",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3RZdTJuYl9iakMxNFRUUnhmWGxmT0kxdEhqZkNNVnFEb0N1N21UMHpNQS1PNnQxQVdOdnRyd19yOWQ0MlRXZHpTUXZFc2xINGM2OFdZeTR1T2t1QlVRSVVsNi0zb0szREpxZl9nRkxzeHFhdzA5d0N5YlYwLTBaYWczaERSZnZ1b2p4c3hiZWQtRERoODkwR2Z0NDFUblM0OFQ4QnlqZ3VFRDcwTEpYVFhrbVpLNzNzYnRwWEFRM2xXd05ERjc5RUU1Nmc2Rk45RU9YVDUwa3daTWdqY0Z4RUNhVmtnN19WVmZUSHU1Z0dSbk9HNlJKaUNDTzItQ1VLdWQxN0lYX0hidWpJV1lHbWRB?oc=5",
-          "source": "Google News",
-          "published": "Fri, 25 Dec 2026 19:30:05 GMT"
-        },
-        {
-          "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro? - 9to5Mac",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOajlNVWxnRXE3b2ljaFpMSXFFWnBCbzVpUF9fWDcwZ09PUng5YnQxOEoxZTFkTEQwWGRtNGlBcTRUNzgxckhfUVRFVkp3S2lTcTBBTUdOUG1reV92cjdOVzVub0F5YTZyZ3prSi1qRnIwWTRNWkZwYm1XMGxRRzRiLVI5RQ?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 18:53:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Gives",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal” - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:59:13 GMT"
-        },
-        {
-          "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnhQM3hCQTJodlJrLU5xa01HMVlOMGI1aDhsSFkweDBXZ0RhUUZyc1A0dGNMbFhaU0pPVGNvTnhXSi1UWFV6UXpVdkNPR3pEMHVqdmJrYU0yTUQ0NnhuUzdaN0xtdnRNZFRaVmxjNDlmTHNZOFNCZnR0WGF3dDFnUTVxUVkteWFHS2VQdmlIcUlpNDREdjV6QVkxcnRYczlRNkZtczdn?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 01:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Right",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal” - The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 20:59:13 GMT"
-        },
-        {
-          "title": "Blueface Says ‘None of Them Were Right’ After His Mom Fights His Ex and Her Mother on Christmas - Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRk9DdWpYR095T01ia2VoN2dmeU82UG5WOG9KMC03dEVEOEYtc0duSkptTFdxUzdfSVRONnVxdXduemhuWUdjVFhObGZnTEc2dHhqbmJQb3pHNXVvM2lfc1A0MERIdEtRaEF5YzBKRlN4NHg1QkM4d0dFYnJKQUdkZlc3RDF4Y09ZX2s4MkFSdFhTRVdVR0RITmp4a2RxRUk?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 21:15:12 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Illinois",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl - WRAL",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkdSOWhlNUNDZndrOGItaXNUWDVhRm9femlsSUR5VkVFMmkxa2lqVEs4ZVd2OUVYYThHaGFzT3h5c0pHb2lnalJ3RGFKS2dlTV9FSlBFUjhXa1JPdnhkNHdRN2l0RWVLZHhMR2tvSU8tcFNfcjkxU01mM3UxalJXVlphSEh5RV8tM0gtOVNyOVk5RFoxNFJRS3llUWVYUWhmZ3FqYVZnX2Judm9ETHp3SWtvWHk2bnVJQkpOSGotVmNYdw?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 03:55:23 GMT"
-        },
-        {
-          "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite - Fox News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 02:11:01 GMT"
-        }
-      ]
-    },
-    {
-      "word": "North",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl - WRAL",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkdSOWhlNUNDZndrOGItaXNUWDVhRm9femlsSUR5VkVFMmkxa2lqVEs4ZVd2OUVYYThHaGFzT3h5c0pHb2lnalJ3RGFKS2dlTV9FSlBFUjhXa1JPdnhkNHdRN2l0RWVLZHhMR2tvSU8tcFNfcjkxU01mM3UxalJXVlphSEh5RV8tM0gtOVNyOVk5RFoxNFJRS3llUWVYUWhmZ3FqYVZnX2Judm9ETHp3SWtvWHk2bnVJQkpOSGotVmNYdw?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 03:55:23 GMT"
-        },
-        {
-          "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnhQM3hCQTJodlJrLU5xa01HMVlOMGI1aDhsSFkweDBXZ0RhUUZyc1A0dGNMbFhaU0pPVGNvTnhXSi1UWFV6UXpVdkNPR3pEMHVqdmJrYU0yTUQ0NnhuUzdaN0xtdnRNZFRaVmxjNDlmTHNZOFNCZnR0WGF3dDFnUTVxUVkteWFHS2VQdmlIcUlpNDREdjV6QVkxcnRYczlRNkZtczdn?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 01:41:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Measles",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
         {
           "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline - The Guardian",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5",
           "source": "Google News",
           "published": "Sun, 27 Dec 2026 12:00:00 GMT"
-        },
-        {
-          "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 21:29:10 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Virus",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite - Fox News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 02:11:01 GMT"
-        },
-        {
-          "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5",
-          "source": "Google News",
-          "published": "Sat, 26 Dec 2026 21:29:10 GMT"
         }
       ]
     },
@@ -395,179 +332,62 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         }
       ]
     },
     {
-      "word": "Action",
+      "word": "Trump",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         }
       ]
     },
     {
-      "word": "Flexes",
+      "word": "Administration",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         }
       ]
     },
     {
-      "word": "Muscle",
+      "word": "Conduct",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 10:23:45 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         }
       ]
     },
     {
-      "word": "Israeli",
+      "word": "Operation",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Strike",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Hezbollah",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Bekaa",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Killing",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Group",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Commander",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:59:24 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Netanyahu",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Rallies",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
-        }
-      ]
-    },
-    {
-      "word": "Thousands",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
-          "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
+          "published": "Sun, 27 Dec 2026 16:17:11 GMT"
         }
       ]
     },
@@ -577,75 +397,231 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
     {
-      "word": "Government",
+      "word": "Kills",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
     {
-      "word": "Tel",
+      "word": "Hezbollah",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
     {
-      "word": "Aviv",
+      "word": "Chief",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 11:48:12 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
     {
-      "word": "Serbia",
+      "word": "Major",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:58:00 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
         }
       ]
     },
     {
-      "word": "Votes",
+      "word": "Attack",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
           "source": "Google News",
-          "published": "Sun, 27 Dec 2026 12:58:00 GMT"
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Lebanon",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 14:56:47 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Powerful",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Easter",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Threatens",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "East",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Coast",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Flooding",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Winds",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Snow",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow - NBC News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 18:02:50 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Eisenkot",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Promises",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:13:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "Firm",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5",
+          "source": "Google News",
+          "published": "Sun, 27 Dec 2026 17:13:00 GMT"
         }
       ]
     }
