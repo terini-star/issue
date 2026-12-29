@@ -1,24 +1,68 @@
 {
   "language": "ko",
-  "last_updated": 1798505668.0476625,
+  "last_updated": 1798531225.7485478,
   "count": 40,
   "trends": [
+    {
+      "word": "대통령",
+      "count": 3,
+      "category": "PERSON",
+      "articles": [
+        {
+          "title": "이 대통령, 한준호 행안장관에 ‘계곡 정비·가짜뉴스 대응’ 지시 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53MzUwTzcyNW56aWRfX0VDcEZkaXRSNmstamMwTUFRbGRQMnliX1luOXN4U1pFdU9yckZ0Z1AyN0NrYzBqZzFfLUExQUJ2VWM4WnFGUGFnQjBFWXM?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:42:00 GMT"
+        },
+        {
+          "title": "이 대통령, ‘제주항공 참사’ 2주기에 “깊이 사죄…의혹 끝까지 밝혀낼 것” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HaW1ERC1MVkNVNlFjd1dLa2RtampwTUd0R1J1aVlBVFc5Z0xjNHJubHpIMGphb3hrblQyMWVrS1VuNFpkSm5kUGNPSjBsWDA4eWJVeWNVMFMyZkphQ0NES3pXQ3lDZEZLaWs4?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 01:08:00 GMT"
+        },
+        {
+          "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybWljQUNkdV9IWldlWWR6UnRMMG1Udm53aHBZS3hqYkhWTWgyc2dPeXFfcmlTV3ZDVUpNWGVyYWl5bVBNMjRDNDFIQ2VQRHIzQk5Wb1ZsSkFiSm9DZV8xRlVpT2VUbWRmQ0owOA?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 04:31:40 GMT"
+        }
+      ]
+    },
+    {
+      "word": "국회",
+      "count": 2,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
+        },
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
     {
       "word": "쿠바",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         },
         {
-          "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 - 네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEp6eU5UbzJ1UFNGUHZvR2prT0QwSWF5UW1ROFRvOUNwQlZoOUlSYnF1Nnl3UVJIakR2ZTk1ZWVZM09OclNoSnBSaE0zNDFSbTFOWURrZk4?oc=5",
+          "title": "美 쿠바 공습에도 코스피 1%대↑… 양도세 피해 떠났던 개미 돌아왔다 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUnRfZGN3VTRVRHM3bGYwTHlLbC05TzJUM1N3TndoQlJzbzJOX01ia1pTeGMzUFZRc2lxbWNMRXA5Z1NzaVd2V0Z2Vi1tU0diMHVCREpva0dxZm9sQXNsOUZhaGIxc1pC0gFuQVVfeXFMTllYMUp0MzhKZTJManFsYld2RlZCcGlLZ0dmMjRHbFFLQ182X3ZlcVdtcWpmOVAxaGpsaFBVTkJTNzZXeTRURkR3UEV4a3VOd2VfamhxVFQxanRycjRuLXlKczZJZGFhU0o3cHdMN2c?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:10:42 GMT"
+          "published": "Tue, 29 Dec 2026 02:42:05 GMT"
         }
       ]
     },
@@ -28,397 +72,67 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         },
         {
-          "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 - 네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEp6eU5UbzJ1UFNGUHZvR2prT0QwSWF5UW1ROFRvOUNwQlZoOUlSYnF1Nnl3UVJIakR2ZTk1ZWVZM09OclNoSnBSaE0zNDFSbTFOWURrZk4?oc=5",
+          "title": "美 쿠바 공습에도 코스피 1%대↑… 양도세 피해 떠났던 개미 돌아왔다 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUnRfZGN3VTRVRHM3bGYwTHlLbC05TzJUM1N3TndoQlJzbzJOX01ia1pTeGMzUFZRc2lxbWNMRXA5Z1NzaVd2V0Z2Vi1tU0diMHVCREpva0dxZm9sQXNsOUZhaGIxc1pC0gFuQVVfeXFMTllYMUp0MzhKZTJManFsYld2RlZCcGlLZ0dmMjRHbFFLQ182X3ZlcVdtcWpmOVAxaGpsaFBVTkJTNzZXeTRURkR3UEV4a3VOd2VfamhxVFQxanRycjRuLXlKczZJZGFhU0o3cHdMN2c?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:10:42 GMT"
+          "published": "Tue, 29 Dec 2026 02:42:05 GMT"
         }
       ]
     },
     {
-      "word": "없이",
+      "word": "구축",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
+          "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybWljQUNkdV9IWldlWWR6UnRMMG1Udm53aHBZS3hqYkhWTWgyc2dPeXFfcmlTV3ZDVUpNWGVyYWl5bVBNMjRDNDFIQ2VQRHIzQk5Wb1ZsSkFiSm9DZV8xRlVpT2VUbWRmQ0owOA?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
+          "published": "Tue, 29 Dec 2026 04:31:40 GMT"
         },
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "日 생보사, 해외자산 환 노출 나서 엔화 약세 포지션 구축 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FM1YybWIwZVRwUGJUdVZtbWdsUzNvcnFCX094bDJWNFg5UkZVQmlVV2wzbnJuSHVxZEtNNFdjczlyM0s1TkJycjhqbm1YZ0Nwa2Mxd1VqdFI1cEFPWjZIZFpYTVh6V0k0MXdXR2ZmZDM?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 07:08:04 GMT"
         }
       ]
     },
     {
-      "word": "거부",
+      "word": "역량",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybWljQUNkdV9IWldlWWR6UnRMMG1Udm53aHBZS3hqYkhWTWgyc2dPeXFfcmlTV3ZDVUpNWGVyYWl5bVBNMjRDNDFIQ2VQRHIzQk5Wb1ZsSkFiSm9DZV8xRlVpT2VUbWRmQ0owOA?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 04:31:40 GMT"
         },
         {
-          "title": "방글라 前총리, 귀국 시도했다 발길 돌려…\"당국이 입국 거부\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11MGNiVk5scmRYQXk4c3Z6NFRfcVF1akpWdE14b2dLUjRPdGRURmFlSE5DVC1GYjluajhEaUxkbFpTVjRFWHYyUWYxQXRuZVZZRm9nQTUtMFVLRS1FOVZUdVlaVzhybm5fN19rNXlpdlBON3NiREVVWQ?oc=5",
+          "title": "젤렌스키 \"탄도미사일 자체개발 역량 확보…유럽 2번째·세계 13번째\" - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcUk0SndPb2lubWhMTkJtQWoxOGt4SlpXazhQQkFwVF94Mm1ndTRiV0V0djR2TmRZTnBTcnctcTM5M21LTFpoZ0F3RTVNUlVENnpJ?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 21:51:54 GMT"
+          "published": "Tue, 29 Dec 2026 00:22:42 GMT"
         }
       ]
     },
     {
-      "word": "김민석",
+      "word": "만에",
       "count": 2,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRDlNN0hIeklZVXNMQm0tTGFOVzJMY0RBYWlPZXphSHBQUmZPWTdvMjNuTWZOVkJ4TlpYdzdZemdYblRhSXhKdllHSy0zaEZQNFpveGE5NmdXUzA5anZLcmU3Zlh2b29kMnhPazlJcktLZw?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
-        },
-        {
-          "title": "김민석 징계 기각에 정청래 “아니면 말고 식…납득할 수 없다” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:18:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "사망",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살인의 경계는 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd3l3VXhvdHlqYnBTeTh6SVlRNjJWbEtDY0VaRlh6VlFBWUxMZk8xX1pCUXlRVThac3dQRE9TSUhEZDRYU1d2b20tVVMzWHBGOVJDVWRFZmpfM0hkeXp6OXFUNjFHS2EyankwRDNodlljX0pSVEl4RkhfOGdFYjJhaHJCTVdWYTRwTlBPcWlUSk93ZGJfQkxR0gGrAUFVX3lxTE9oWG90U1U5d1g2QURRR09vcW1DczZZZFJxZ2RfeE1GZXdOUFFLMHd5RzNKVHYzZThGNkNZNV9BLTdVdW9XalBzSjFtUU0xOFpQb2lwVUFMQmI1cThvc1FLdkR4YVZLNGJYQTBWUmUzSWhLTjlxeFU2aFRJbGQ0LThVdk96OVlFek1TbDhhaDBFcjJ6ZGVoOEtQTHF6QjYxY2plU1lRYThJUWVCYw?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "비타민 D, 결핍인 사람에게서만 암 사망 13% 감소 가능성 - 유스연합",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85WTVuVE9XRmtYV1NKUDhMb2NIUnVaUFFocWI5ZnBLa0xNUGJ4bHhlTVAzeXVaRDVMSnBBWDM0NTlXMXR4XzE2SlZISEt5TkUyMTQ0?oc=5",
-          "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:20:32 GMT"
-        }
-      ]
-    },
-    {
-      "word": "환자",
-      "count": 2,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살인의 경계는 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd3l3VXhvdHlqYnBTeTh6SVlRNjJWbEtDY0VaRlh6VlFBWUxMZk8xX1pCUXlRVThac3dQRE9TSUhEZDRYU1d2b20tVVMzWHBGOVJDVWRFZmpfM0hkeXp6OXFUNjFHS2EyankwRDNodlljX0pSVEl4RkhfOGdFYjJhaHJCTVdWYTRwTlBPcWlUSk93ZGJfQkxR0gGrAUFVX3lxTE9oWG90U1U5d1g2QURRR09vcW1DczZZZFJxZ2RfeE1GZXdOUFFLMHd5RzNKVHYzZThGNkNZNV9BLTdVdW9XalBzSjFtUU0xOFpQb2lwVUFMQmI1cThvc1FLdkR4YVZLNGJYQTBWUmUzSWhLTjlxeFU2aFRJbGQ0LThVdk96OVlFek1TbDhhaDBFcjJ6ZGVoOEtQTHF6QjYxY2plU1lRYThJUWVCYw?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "“우울증 환자 뇌 들여다봤더니”… 단백질 짝짓는 방식 달랐다 - 하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZW1ZSjZQMXFja0xWMUhkRDFTWDF2aGlJWS1reDd4QmhvQUtGYzEwclFqVE5fbGFCZ1E4MmMtU0k0ME1halVHMVFlcl9NbmhDMk54b3FKdGMxa3Y0Zl9ueEVLc2FseS0zVUE?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "드론",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "정말",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위협이라면",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "트럼프",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "플로리다",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "있나전문",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "명분",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "의문",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "“쿠바 드론이 정말 위협이라면 트럼프는 왜 플로리다에 있나”···전문가들, 공습 명분에 의문 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM3U1UktaQzQ3dTlQUXVJREJHVUdIR0V4SS02MGpRcFpRNGVIQ051NC1HeXNFMVlzVFFSSzd0c0I1Q0ZLR2tRaXhOMGZBRnlmY3F5eHNiQm82QdIBX0FVX3lxTE9kd3pvSW1PWEgwLWIxblJraWFjbXJkR2g1WGVRRWJ0cW40LV9iTWlvZXpwRGM3MWVFeEFhR1dXRlNGamlnSzBJQ0JES3doT0hzV09nV1kxcXpzaE1zM3c4?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 20:24:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "국회",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "대학생",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "집권당",
-      "count": 1,
-      "category": "ORGANIZATION",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "오판보다",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "수정능력",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "상실",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "위험",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 14:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "대통령",
-      "count": 1,
-      "category": "PERSON",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "공공기관",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "지방",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "국민",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "맡겨주신",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "힘으",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "word": "머뭇거림",
-      "count": 1,
-      "category": "NOUN",
-      "articles": [
-        {
-          "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이” - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
-          "source": "Google News",
-          "published": "Mon, 28 Dec 2026 23:29:00 GMT"
+          "published": "Tue, 29 Dec 2026 04:25:00 GMT"
         }
       ]
     },
@@ -428,49 +142,75 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
         }
       ]
     },
     {
-      "word": "탄핵심판",
+      "word": "측에",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
         }
       ]
     },
     {
-      "word": "재판관",
+      "word": "6개",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
         }
       ]
     },
     {
-      "word": "회피",
+      "word": "탄핵소추",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "사유별",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "보완",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
         }
       ]
     },
@@ -480,88 +220,348 @@
       "category": "NOUN",
       "articles": [
         {
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5",
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
           "source": "Google News",
-          "published": "Mon, 28 Dec 2026 15:47:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:52:00 GMT"
         }
       ]
     },
     {
-      "word": "탄핵소추단",
+      "word": "민주",
       "count": 1,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         }
       ]
     },
     {
-      "word": "의원",
+      "word": "트럼프",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         }
       ]
     },
     {
-      "word": "언급",
+      "word": "탄핵공",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         }
       ]
     },
     {
-      "word": "잘하",
+      "word": "중국",
       "count": 1,
-      "category": "NOUN",
+      "category": "LOCATION",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         }
       ]
     },
     {
-      "word": "분들",
+      "word": "대만",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
         }
       ]
     },
     {
-      "word": "총선",
+      "word": "침공",
       "count": 1,
       "category": "NOUN",
       "articles": [
         {
-          "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야” - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb0wyRmllSWh3Z25IU01ub1lRNzhGdW5mbGRDSDA1YzVFaWZwRmpHcFQzbFl1d1lEVHYzV2F4MjZmQlhMUExQNWFIRGtoN3NzMkFuOWNaLTdjUdIBX0FVX3lxTE9yRTdwY3p5aDlYMXVTek1mUkpVcE02aEt6NDhyQ00zTXlNaExicDRKYTlvelhCVlpFdDZlekItU3dDRzIxX2xTVmIzcUZ6bXdyY2pubnlZWDVrY0NUZEdB?oc=5",
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
           "source": "Google News",
-          "published": "Tue, 29 Dec 2026 00:30:00 GMT"
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "명분",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZm0zZXJ5czBMMkhKcHhsWDRLLThxeE5hdUFja3JnbVZ4NXdvc1FnYU85NTJSTlRfR0VqSkpjUXRyb2p2Qmo5RGVRS1VVRmpRTmxGc2RacWFYb3BEQ09wNU5Qelh0V1dmM1pmd3NfY255dmtqMG1KcmtoaWlMNE9tRVZB?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:56:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "청해아크동명한빛부대",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "파견연장",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "동의안",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "본회",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "통과",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEdEVzUzSHo5OEJZdkNRNDN0eFprWFdqTUpacFF5eG00M0p0aC1vU3Z5Y2k0NGNlMnVTVzJjakdFa1RpNi10Tk1ublNaQUJpMXlrSWVKaU1rSGRLTk1NNHdFR1EtX1hiTms0UmFXakRKeC1yNGFGWDFzQkZBRWxVbFNKSWcyU1JXdDQwTlNRaGI?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 06:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "스텔스",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "증세",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "막아라연봉",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "5천만원",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "직장인",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "세금",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "19만원",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "줄어든다",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:48:00 GMT"
+        }
+      ]
+    },
+    {
+      "word": "공소청",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
+        }
+      ]
+    },
+    {
+      "word": "홈플러스",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
+        }
+      ]
+    },
+    {
+      "word": "사태",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
+        }
+      ]
+    },
+    {
+      "word": "MBK",
+      "count": 1,
+      "category": "ORGANIZATION",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
+        }
+      ]
+    },
+    {
+      "word": "김병주",
+      "count": 1,
+      "category": "LOCATION",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
+        }
+      ]
+    },
+    {
+      "word": "불기소부회장",
+      "count": 1,
+      "category": "NOUN",
+      "articles": [
+        {
+          "title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5",
+          "source": "Google News",
+          "published": "Tue, 29 Dec 2026 05:20:06 GMT"
         }
       ]
     }
